@@ -1,0 +1,98 @@
+levels:
+  - { id: 1, name: Godless,   strength: 0 }
+  - { id: 2, name: Weakest,   strength: 1 }
+  - { id: 3, name: Weak,      strength: 2 }
+  - { id: 4, name: Medium,    strength: 3 }
+  - { id: 5, name: Strong,    strength: 4 }
+  - { id: 6, name: Strongest, strength: 5 }
+  - { id: 7, name: Godly,     strength: 6 }
+groups:
+  - { id:  1, name: Border Worlds, level_id: 5, ships: [bw_elite, bw_elite2, bw_fighter, bw_freighter]}
+  - { id:  2, name: Bounty Hunter, level_id: 4, ships: [bh_elite, bh_elite2, bh_fighter]}
+  - { id:  3, name: Bretonia,      level_id: 3, ships: [br_elite, br_fighter, br_freighter, br_gunboat]}
+  - { id:  4, name: Civilian 1,    level_id: 2, ships: [ge_fighter, ge_fighter2]}
+  - { id:  5, name: Civilian 2,    level_id: 6, ships: [ge_fighter4, ge_fighter5, ge_fighter6]}
+  - { id:  6, name: Corsair,       level_id: 6, ships: [co_elite, co_elite2, co_fighter]}
+  - { id:  7, name: Kusari,        level_id: 4, ships: [ku_elite, ku_fighter, ku_freighter, ku_gunboat]}
+  - { id:  8, name: Liberty,       level_id: 2, ships: [li_elite, li_fighter, li_freighter]}
+  - { id:  9, name: Nomad,         level_id: 4, ships: [no_fighter, no_gunboat]}
+  - { id: 10, name: Order,         level_id: 4, ships: [or_elite]}
+  - { id: 11, name: Pirate,        level_id: 3, ships: [pi_elite, pi_fighter, pi_freighter]}
+  - { id: 12, name: Rheinland,     level_id: 5, ships: [rh_elite, rh_fighter, rh_freighter, rh_gunboat]}
+attributes:
+  - file: DATA\EQUIPMENT\goods.ini
+    section: Good
+    with: nickname = <goods_nickname>
+    match: simple
+    stats:
+      - price = <price>
+  - file: DATA\EQUIPMENT\goods.ini
+    section: Good
+    with: nickname = <nickname>
+    match: exact
+    stats:
+      - addon = shield01_mark<shield_class_pad>_<shield_type_short>, HpShield01, 1
+      - addon = shield02_mark<shield_class_pad>_<shield_type_short>, HpShield01, 1
+      - addon = shield03_mark<shield_class_pad>_<shield_type_short>, HpShield01, 1
+  - file: DATA\EQUIPMENT\loadouts.ini
+    section: Loadout
+    with: archetype = <nickname>
+    match: exact
+    stats:
+      - equip = npc_shield01_mark<shield_class_pad>, HpShield01
+      - equip = npc_shield02_mark<shield_class_pad>, HpShield01
+      - equip = npc_shield03_mark<shield_class_pad>, HpShield01
+  - file: DATA\EQUIPMENT\market_ships.ini
+    section: BaseGood
+    match: exact
+    stats:
+      - marketgood = <marketgood_name>, <rank>, -1, 1, 1, 0, 1, 1
+  - file: DATA\EQUIPMENT\misc_equip.ini
+    section: Power
+    with: nickname = <engine_nickname>
+    match: simple
+    stats:
+      - capacity = <energy_max>
+      - charge_rate = <energy_recovery>
+  - file: DATA\SHIPS\shiparch.ini
+    section: Ship
+    with: nickname = <nickname>
+    match: simple
+    stats:
+      - hit_pts = <hit_pts>
+      - hold_size = <cargo>
+      - nanobot_limit = <bots>
+      - shield_battery_limit = <bats>
+stats:
+  factors:
+    # defines the progression style
+    # lin = linear
+    # exp = exponential
+    # exp100 = exponential rounded to the nearest 100
+    bats: exp
+    bots: exp
+    cargo: exp
+    energy_max: exp100
+    energy_recovery: exp
+    gun_classes: lin
+    hit_pts: exp100
+    price: exp100
+    rank: exp
+    shield_class: lin
+    turret_classes: lin
+  ranges:
+    bats: [0, 150]
+    bots: [0, 150]
+    cargo: [0, 500]
+    energy_max: [200, 30000]
+    energy_recovery: [20, 3000]
+    gun_classes: [1, 10]
+    hit_pts: [200, 30000]
+    price: [0, 2000000000]
+    rank: [0, 38]
+    shield_class: [0, 10]
+    turret_classes: [1, 10]
+  types:
+    gun_classes: list
+    shield_class_pad: rjust shield_class 2 0
+    turret_classes: list
