@@ -1,0 +1,8 @@
+{% for group in MOD.groups %}
+	{% set group_ships = [] %}
+	{% for ship_nickname in group.ships %}
+		{% set ship = get_item_by(STATS.ships.original, 'nickname', ship_nickname) %}
+		{% do group_ships.append(ship.display_name) %}
+	{% endfor %}
+- {{ group.name }} ({{ ', '.join(group_ships) }})
+{% endfor %}

@@ -1,0 +1,15 @@
+{% set group_defaults = [] %}
+{% for group in MOD.groups %}
+	{% do group_defaults.append(group.id ~ ':' ~ group.level_id) %}
+{% endfor %}
+
+<options default="{{ ','.join(group_defaults) }}">
+    {% for group in MOD.groups %}
+        <option id="{{ group.id }}" name="{{ group.name }}">
+            {% for level in MOD.levels %}
+                <item id="{{ level.id }}" name="{{ level.name }}">
+                </item>
+            {% endfor %}
+        </option>
+    {% endfor %}
+</options>

@@ -1,0 +1,20 @@
+{% macro build_infocard_full(stats) %}
+    {% for k, v in get_infocard_items(stats) %}
+        <TEXT>{{ k }}: {{ v }}</TEXT>
+        <PARA/>
+    {% endfor %}
+{% endmacro %}
+
+{% macro build_infocard_parameters() %}
+    {% for k in get_infocard_parameters() %}
+        <TEXT>{{ k }}:</TEXT>
+        <PARA/>
+    {% endfor %}
+{% endmacro %}
+
+{% macro build_infocard_values(stats) %}
+    {% for v in get_infocard_values(stats) %}
+        <TEXT>{{ v }}</TEXT>
+        <PARA/>
+    {% endfor %}
+{% endmacro %}

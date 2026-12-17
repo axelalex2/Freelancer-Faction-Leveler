@@ -1,0 +1,12 @@
+{% from 'templates/mod/ship.xml.jinja' import mod_ship with context %}
+<script>
+{% include 'templates/script/header.xml.jinja' %}
+
+{% include 'templates/mod/ship/infocard/parameters.xml.jinja' %}
+
+{% for group in MOD.groups %}
+	{% for ship_nickname in group.ships %}
+		{{ mod_ship(group, ship_nickname) }}
+	{% endfor %}
+{% endfor %}
+</script>

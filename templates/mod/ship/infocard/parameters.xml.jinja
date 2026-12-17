@@ -1,0 +1,26 @@
+{% from 'templates/mod/ship/infocard/_macros.xml.jinja' import build_infocard_parameters %}
+
+<xmldata name="ship_infocard_parameters">
+    <RDL>
+        <PUSH/>
+        <TRA bold="true"/>
+        <TEXT>Stats</TEXT>
+        <TRA bold="false"/>
+        <PARA/>
+        <PARA/>
+        {{ build_infocard_parameters() }}
+        <POP/>
+    </RDL>
+</xmldata>
+
+<data file="DATA\SHIPS\shiparch.ini" method="sectionreplace" numTimes="0">
+    <section>
+        [Ship]
+    </section>
+    <dest>
+        ids_info2 = 66608
+    </dest>
+    <source>
+        ids_info2 = 0 ;GENERATEXMLRES(ship_infocard_parameters)
+    </source>
+</data>
