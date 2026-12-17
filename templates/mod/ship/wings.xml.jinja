@@ -1,0 +1,13 @@
+{% macro mod_ship_wings(wings_orig, wings_mod, option_id) %}
+	{% for wing_orig in wings_orig %}
+		<data file="DATA\SHIPS\shiparch.ini" method="sectionmodify" options="{{ option_id }}">
+			<section>
+				{{ 'group_' if wing_orig.is_group == '1' }}dmg_obj = {{ wing_orig.dmg_obj }}
+				hit_pts = {{ wing_orig.hit_pts }}
+			</section>
+			<source>
+				hit_pts = {{ wings_mod[loop.index0].hit_pts }}
+			</source>
+		</data>
+	{% endfor %}
+{% endmacro %}

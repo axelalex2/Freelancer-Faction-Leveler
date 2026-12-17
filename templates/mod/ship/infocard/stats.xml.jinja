@@ -1,0 +1,39 @@
+{% from 'templates/mod/ship/infocard/_macros.xml.jinja' import build_infocard_full, build_infocard_values %}
+
+{% macro mod_ship_infocard_stats(ship_orig, ship_new, option_id) %}
+	<xmldata name="{{ ship_orig.nickname }}_{{ option_id }}_infocard_full">
+		<RDL>
+			<PUSH/>
+			<PARA/>
+			<JUST loc="c"/>
+			<TRA bold="true"/>
+			<TEXT>Stats</TEXT>
+			<TRA bold="false"/>
+			<PARA/>
+			<JUST loc="l"/>
+			<PARA/>
+			{{ build_infocard_full(ship_new) }}
+			<POP/>
+		</RDL>
+	</xmldata>
+	<xmldata name="{{ ship_orig.nickname }}_{{ option_id }}_infocard_values">
+		<RDL>
+			<PUSH/>
+			<PARA/>
+			<PARA/>
+			{{ build_infocard_values(ship_new) }}
+			<POP/>
+		</RDL>
+	</xmldata>
+
+	<data file="DATA\SHIPS\shiparch.ini" method="sectionmodify" options="{{ option_id }}">
+		<section>
+			[Ship]
+			ids_name = {{ ship_orig.ids_name }}
+		</section>
+		<source>
+			ids_info = 0 ;GENERATEXMLRES({{ ship_orig.nickname }}_{{ option_id }}_infocard_full)
+			ids_info3 = 0 ;GENERATEXMLRES({{ ship_orig.nickname }}_{{ option_id }}_infocard_values)
+		</source>
+	</data>
+{% endmacro %}

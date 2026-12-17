@@ -1,0 +1,47 @@
+{% macro _hp_type_list(type_prefix, mount_prefix, weapons) %}
+	{% for class in range(10, 0, -1) %}
+		{% set mount_list = [] %}
+		{% for weapon_class in weapons %}
+			{% if weapon_class >= class %}
+				{% do mount_list.append(mount_prefix ~ loop.index) %}
+			{% endif %}
+		{% endfor %}
+		{% if mount_list %}
+			hp_type = {{ type_prefix }}_{{ class }}, {{ ', '.join(mount_list) }}
+		{% endif %}
+	{% endfor %}
+{% endmacro %}
+
+{% macro mod_ship_equip_levels(ship_orig, ship_mod, option_id) %}
+	<data file="DATA\SHIPS\shiparch.ini" method="sectionreplace" options="{{ option_id }}">
+		<section>
+			[Ship]
+			ids_name = {{ ship_orig.ids_name }}
+		</section>
+		{% if ship_orig.gun_classes != [] %}
+			<dest>
+				{{ _hp_type_list('hp_gun_special', 'HpWeapon0', ship_orig.gun_classes) -}}
+			</dest>
+			<source>
+				{{ _hp_type_list('hp_gun_special', 'HpWeapon0', ship_mod.gun_classes) -}}
+			</source>
+		{% endif %}
+		{% if ship_orig.turret_classes != [] %}
+			<dest>
+				{{ _hp_type_list('hp_turret_special', 'HpTurret0', ship_orig.turret_classes) -}}
+			</dest>
+			<source>
+				{{ _hp_type_list('hp_turret_special', 'HpTurret0', ship_mod.turret_classes) -}}
+			</source>
+		{% endif %}
+		{% if ship_orig.shield_class >= 1 %}
+			{% set shield_type = 'hp_' ~ ship_orig.shield_type_long ~ '_shield_special' %}
+			<dest>
+				{{ _hp_type_list(shield_type, 'HpShield0', [ship_orig.shield_class]) -}}
+			</dest>
+			<source>
+				{{ _hp_type_list(shield_type, 'HpShield0', [ship_mod.shield_class]) -}}
+			</source>
+		{% endif %}
+	</data>
+{% endmacro %}

@@ -1,0 +1,44 @@
+{% macro _mod_any_attributes_section_exact(attr_mod, item_orig, item_mod, option_id) %}
+	<data file="{{ attr_mod.file }}" method="sectionreplace" numTimes="0" options="{{ option_id }}">
+		<section>
+			[{{ attr_mod.section }}]
+			{% if attr_mod.with is defined %}
+				{{ attr_mod.with | fill_placeholders(item_orig) }}
+			{% endif %}
+		</section>
+		{% for stat in attr_mod.stats %}
+			<dest>
+				{{ stat | fill_placeholders(item_orig) }}
+			</dest>
+			<source>
+				{{ stat | fill_placeholders(item_mod) }}
+			</source>
+		{% endfor %}
+	</data>
+{% endmacro %}
+
+{% macro _mod_any_attributes_section_simple(attr_mod, item_orig, item_mod, option_id) %}
+	<data file="{{ attr_mod.file }}" method="sectionmodify" options="{{ option_id }}">
+		<section>
+			[{{ attr_mod.section }}]
+			{{ attr_mod.with | fill_placeholders(item_orig) }}
+		</section>
+		<source>
+			{% for stat in attr_mod.stats %}
+				{{ stat | fill_placeholders(item_mod) }}
+			{% endfor %}
+		</source>
+	</data>
+{% endmacro %}
+
+{% macro mod_any_attributes(item_orig, item_mod, option_id) %}
+	{% for attr_mod in MOD.attributes %}
+		{% if attr_mod.match == 'simple' %}
+			{{ _mod_any_attributes_section_simple(attr_mod, item_orig, item_mod, option_id) }}
+		{% elif attr_mod.match == 'exact' %}
+			{{ _mod_any_attributes_section_exact(attr_mod, item_orig, item_mod, option_id) }}
+		{% else %}
+			<!-- ERROR attribute match mode "{{ attr_mod.match }}" is unhandled -->
+		{% endif %}
+	{% endfor %}
+{% endmacro %}
