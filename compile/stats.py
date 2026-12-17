@@ -1,0 +1,66 @@
+def _apply_stat_type(item: dict, stat_name: str, type: str):
+    if type == 'list':
+        value = item[stat_name].strip()
+        if value == '':
+            return []
+        return value.split(',')
+
+    if type.startswith('rjust'):
+        _, stat_from, size, char = type.split(' ')
+        return item[stat_from].rjust(int(size), char)
+# def _apply_stat_type()
+
+def apply_stat_types(mod, items: list[dict]) -> list[dict]:
+    for stat_name, type in mod['stats']['types'].items():
+        for item in items:
+            item[stat_name] = _apply_stat_type(item, stat_name, type)
+    # for stat_type in mod['stats']['types']
+    return items
+# def apply_stat_types()
+
+STAT_PROG_STYLES = {
+    'lin':    lambda o,b,s:           o + b *s,
+    'exp':    lambda o,b,s:           o * b**s,
+    'exp100': lambda o,b,s: 100*round(o * b**s / 100.0),
+}
+
+def _calc_stat_mod(stat_orig, stat_balance, prog_style: str, steps: int):
+    if isinstance(stat_orig, list):
+        return [_calc_stat_mod(so, stat_balance, prog_style, steps) for so in stat_orig]
+
+    stat_orig = int(stat_orig)
+    if stat_orig < 0:
+        return stat_orig
+
+    return int(round(STAT_PROG_STYLES[prog_style](stat_orig, float(stat_balance), int(steps))))
+# def _calc_stat_mod()
+
+def _fit_in_range(stat_mod, range):
+    if isinstance(stat_mod, list):
+        return [_fit_in_range(sm, range) for sm in stat_mod]
+
+    return max(range[0], min(stat_mod, range[1]))
+# def _fit_in_range()
+
+def calc_stat(mod, item_orig, level_orig, balances, level_mod) -> dict:
+    item_mod = item_orig
+    steps = level_mod['strength'] - level_orig['strength']
+    for stat_name, prog_style in mod['stats']['factors'].items():
+        if stat_name not in item_orig:
+            continue
+        
+        stat_mod = _calc_stat_mod(item_orig[stat_name], balances[stat_name], prog_style, steps)
+        item_mod[stat_name] = _fit_in_range(stat_mod, mod['stats']['ranges'][stat_name])
+
+    return item_mod
+# def calc_stat()
+
+def calc_stats(mod, items_orig, level_orig, balances, level_mod) -> list[dict]:
+    return [calc_stat(mod, item_orig, level_orig, balances, level_mod) for item_orig in items_orig]
+
+def fill_placeholders(stat: str, item_stats: dict) -> str:
+    for key, value in item_stats.items():
+        stat = stat.replace(f'<{key}>', str(value))
+
+    return stat
+# def fill_placeholders()
