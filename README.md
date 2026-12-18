@@ -1,0 +1,89 @@
+# Freelancer Faction Leveler
+
+This python repository is the basis of the Freelancer Faction Leveler Mod,
+which can rebalance the strength of all major factions.
+Selection is based off of the different ship progressions in the game, e.g. Bounty Hunter ships are a single group.
+
+You need at least version 1.4 of the Freelancer Mod Manager (FLMM) to run this mod.
+Full builds of the mod can be found [here](https://github.com/axelalex2/Freelancer-Faction-Leveler/releases).
+
+## Currently supported
+
+- Playable ships, plus Nomad Fighters and all Gunboats.
+    - Armor
+    - Cargo
+    - Energy levels
+    - Equipment mount classes (guns, turrets, shield)
+    - # Nanobots/Batteries
+    - Price
+    - Rank requirement
+    - Wing strength
+
+Standard ship equipment when buying and NPCs ship stats (not Weapons) adjust accordingly.
+
+Not yet supported:
+- Weapons
+
+Not (yet) included:
+- Ship handling
+
+Unchanged:
+- additional equipment
+    - M, CM, CD/T
+    - Missiles
+    - Shields
+    - Thrusters
+- Battleships and Cruisers (they already are equally strong across factions)
+- Civilian Transports, Trains etc.
+
+Known Issues:
+- Wings of Pirate ships are unadjusted relative to the ships `hit_pts` (they are not uniquely identifiable)
+
+## Repo Structure
+
+| file/folder     | description                                                          |
+|-----------------|----------------------------------------------------------------------|
+| `build/`        | output folder of `script.xml`                                        |
+| `compile/`      | python backend to build the `script.xml`                             |
+| `ini_original/` | original & readable FL-INIs, relevant for this mod                   |
+| `stats/`        | CSV files defining the original and rebalance stats                  |
+| `templates/`    | jinja2 template files used to generate `script.xml`                  |
+| `tests/`        | tests for the python backend                                         |
+| `tools/`        | python scripts to collect data from FL-INIs quickly                  |
+| `compile.py`    | main script to build `script.xml`                                    |
+| `ini_info.md`   | information to understand FL-INIs more easily                        |
+| `mod.yaml`      | main config to level the factions and apply balances to INI settings |
+
+The `mod.yaml` defines:
+- strength levels
+- major factions
+- INI changes of simple attributes
+- stat factors, ranges and types.
+
+For factors, there are only 3 options: `lin`, `exp` and `exp100`.
+The last is `exp` but rounding to the next 100.
+
+Ranges define the absolute lower and upper bound for all stats,
+as to not make the stats unreasonable (e.g. `hit_pts = 0`, which either means instant destruction or invincibility),
+or even break the game by data overflows/underflows.
+
+Types define how different stat fields should be handled,
+e.g. the amount of guns and turrets is dynamic for different ships,
+so they received the `list` type.
+Supported types are defined in the function `compile.stats._apply_stat_type()`.
+
+If you want to balance the ships yourself,
+you can edit the `balances.csv` files in the `stats/*` folders.
+
+## Building
+
+To build the `script.xml` for the FLMM, simple execute the `compile.py` with python3.
+
+To run the unittests, execute `python -m unittest`.
+
+To run one of the tool scripts, execute it as a module, e.g. `python -m tools.list_weapon_groups`
+
+## Contribute
+
+If you found a bug, find some issue in the balancing or want to contribute yourself to the development,
+feel free to do so by opening issues or create pull requests.
