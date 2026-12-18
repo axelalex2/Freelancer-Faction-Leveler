@@ -31,8 +31,8 @@
 	</data>
 {% endmacro %}
 
-{% macro mod_any_attributes(item_orig, item_mod, option_id) %}
-	{% for attr_mod in MOD.attributes %}
+{% macro mod_any_attributes(config, item_orig, item_mod, option_id) %}
+	{% for attr_mod in config.attributes %}
 		{% if attr_mod.match == 'simple' %}
 			{{ _mod_any_attributes_section_simple(attr_mod, item_orig, item_mod, option_id) }}
 		{% elif attr_mod.match == 'exact' %}

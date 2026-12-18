@@ -4,12 +4,13 @@ import compile.stats
 import compile.yaml
 from datetime import datetime
 
-def render_xml_script(mod, stats):
+def render_xml_script(config_main, config_ships, stats):
     today = datetime.today()
     today_long = today.strftime('%Y-%m-%d %H:%M:%S.%f')
 
     variables = {
-        'MOD': mod,
+        'CONFIG_MAIN': config_main,
+        'CONFIG_SHIPS': config_ships,
         'STATS': stats,
         'TODAY_LONG': today_long,
     }
@@ -23,9 +24,10 @@ def render_xml_script(mod, stats):
         file.write(render)
 # def render_xml_script()
 
-mod = compile.yaml.get_yaml_from_file('mod.yaml')
+config_main = compile.yaml.get_yaml_from_file('config/main.yaml')
+config_ships = compile.yaml.get_yaml_from_file('config/ships.yaml')
 ships_original = compile.csv.get_csv_from_file('stats/ships/original.csv')
-ships_original = compile.stats.apply_stat_types(mod, ships_original)
+ships_original = compile.stats.apply_stat_types(config_ships, ships_original)
 
 stats = {
     'ships': {
@@ -35,4 +37,4 @@ stats = {
     },
 }
 
-render_xml_script(mod, stats)
+render_xml_script(config_main, config_ships, stats)
