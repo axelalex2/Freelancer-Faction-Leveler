@@ -3,27 +3,7 @@ import csv
 from os import path
 import re
 
-file = path.dirname(__file__) + '/../ini_original/DATA/EQUIPMENT/weapon_equip.ini'
-config = compile.ini.get_from_file(file)
-
-gun_stats = {}
-mine_stats = {}
-missile_stats = {}
-
-def parse_any(stats: dict, section: dict, params: dict) -> dict:
-    section_name = section['name'].lower()
-    if section_name not in params:
-        return stats
-
-    for param in params[section_name]:
-        if param not in section['config']:
-            stats[section_name + '_' + param] = '-'
-        else:
-            stats[section_name + '_' + param] = section['config'][param][0]
-
-    return stats
-
-gun_type_aliases = {
+WEAPON_TYPE_ALIASES = {
     'cruise_disruptor': 'missile',
     'gun': 'gun',
     # needs to be listed separately and before 'mine', otherwise miner_turrets are considered mines
@@ -34,7 +14,8 @@ gun_type_aliases = {
     'torpedo': 'gun',
     'turret': 'gun',
 }
-gun_type_params = {
+
+WEAPON_TYPE_PARAMS = {
     'gun': {
         'gun':  [
             'nickname', 'ids_name', 'ids_info', 'hit_pts',
@@ -82,38 +63,83 @@ gun_type_params = {
     },
 }
 
-gun_type = None
+def determine_weapon_type(nickname: str) -> str:
+    weapon_type_ind = re.search('|'.join(WEAPON_TYPE_ALIASES.keys()), nickname)
+    if weapon_type_ind is None:
+        raise ValueError(f'Could not determine weapon_type_ind of "{nickname}"')
+
+    return WEAPON_TYPE_ALIASES[weapon_type_ind[0]]
+# def determine_weapon_type()
+
+def parse_any(stats: dict, section: dict, params: dict) -> dict:
+    section_name = section['name'].lower()
+    if section_name not in params:
+        return stats
+
+    for param in params[section_name]:
+        if param not in section['config']:
+            stats[section_name + '_' + param] = '-'
+        else:
+            stats[section_name + '_' + param] = section['config'][param][0]
+
+    return stats
+# def parse_any()
+
+gun_stats = {}
+mine_stats = {}
+missile_stats = {}
+
+weapon_type = None
 nickname = None
 current_stats = {}
 
-for section in reversed(config):
+# --- general stats ---
+equip_file = path.dirname(__file__) + '/../ini_original/DATA/EQUIPMENT/weapon_equip.ini'
+equip_config = compile.ini.get_from_file(equip_file)
+
+for section in reversed(equip_config):
     if section['name'] in ['Gun', 'MineDropper']:
-        if gun_type is not None:
-            exec(f'{gun_type}_stats[nickname] = current_stats')
+        if weapon_type is not None:
+            exec(f'{weapon_type}_stats[nickname] = current_stats')
 
         nickname = section['config']['nickname'][0]
-        gun_type_ind = re.search('|'.join(gun_type_aliases.keys()), nickname)
-        if gun_type_ind is None:
-            raise ValueError(f'Could not determine gun_type_ind of "{nickname}"')
-        gun_type = gun_type_aliases[gun_type_ind[0]]
-
+        weapon_type = determine_weapon_type(nickname)
         current_stats = {}
     # if section['name'] == 'Gun'
 
-    if gun_type is not None:
-        current_stats = parse_any(current_stats, section, gun_type_params[gun_type])
-# for section in reversed(config)
+    if weapon_type is not None:
+        current_stats = parse_any(current_stats, section, WEAPON_TYPE_PARAMS[weapon_type])
+# for section in reversed(equip_config)
 
-if gun_type is not None:
-    exec(f'{gun_type}_stats[nickname] = current_stats')
+if weapon_type is not None:
+    exec(f'{weapon_type}_stats[nickname] = current_stats')
+# --- general stats ---
+
+# --- market stats ---
+good_file = path.dirname(__file__) + '/../ini_original/DATA/EQUIPMENT/weapon_good.ini'
+good_config = compile.ini.get_from_file(good_file)
+
+for section in good_config:
+    nickname = section['config']['nickname'][0]
+    weapon_type = determine_weapon_type(nickname)
+    if nickname.endswith('_ammo'):
+        nickname = nickname.removesuffix('_ammo')
+        exec(f"{weapon_type}_stats[nickname]['ammo_price'] = section['config']['price'][0]")
+    else:
+        exec(f"{weapon_type}_stats[nickname]['weapon_price'] = section['config']['price'][0]")
+        exec(f"{weapon_type}_stats[nickname]['good_ids_name'] = section['config']['ids_name'][0]")
+        exec(f"{weapon_type}_stats[nickname]['good_ids_info'] = section['config']['ids_info'][0]")
+# --- market stats ---
 
 def write_csv(file_name: str, gun_params: dict, stats: dict):
     fields = [s + '_' + p  for s, section_params in gun_params.items() for p in section_params]
+    fields = fields + ['ammo_price', 'weapon_price', 'good_ids_name', 'good_ids_info']
+    fields.sort()
     with open(file_name, 'w') as file:
         writer = csv.DictWriter(file, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         writer.writerows(stats.values())
 
-write_csv('guns_original.csv', gun_type_params['gun'], gun_stats)
-write_csv('mines_original.csv', gun_type_params['mine'], mine_stats)
-write_csv('missiles_original.csv', gun_type_params['missile'], missile_stats)
+write_csv('stats/weapons/guns/original.csv', WEAPON_TYPE_PARAMS['gun'], gun_stats)
+write_csv('stats/weapons/mines/original.csv', WEAPON_TYPE_PARAMS['mine'], mine_stats)
+write_csv('stats/weapons/missiles/original.csv', WEAPON_TYPE_PARAMS['missile'], missile_stats)
