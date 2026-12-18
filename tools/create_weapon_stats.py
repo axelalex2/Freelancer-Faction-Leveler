@@ -1,6 +1,5 @@
 import compile.ini
 import csv
-from os import path
 import re
 
 WEAPON_TYPE_ALIASES = {
@@ -94,8 +93,7 @@ nickname = None
 current_stats = {}
 
 # --- general stats ---
-equip_file = path.dirname(__file__) + '/../ini_original/DATA/EQUIPMENT/weapon_equip.ini'
-equip_config = compile.ini.get_from_file(equip_file)
+equip_config = compile.ini.get_from_file('ini_original/DATA/EQUIPMENT/weapon_equip.ini')
 
 for section in reversed(equip_config):
     if section['name'] in ['Gun', 'MineDropper']:
@@ -115,9 +113,8 @@ if weapon_type is not None:
     exec(f'{weapon_type}_stats[nickname] = current_stats')
 # --- general stats ---
 
-# --- market stats ---
-good_file = path.dirname(__file__) + '/../ini_original/DATA/EQUIPMENT/weapon_good.ini'
-good_config = compile.ini.get_from_file(good_file)
+# --- prices ---
+good_config = compile.ini.get_from_file('ini_original/DATA/EQUIPMENT/weapon_good.ini')
 
 for section in good_config:
     nickname = section['config']['nickname'][0]
@@ -129,16 +126,46 @@ for section in good_config:
         exec(f"{weapon_type}_stats[nickname]['weapon_price'] = section['config']['price'][0]")
         exec(f"{weapon_type}_stats[nickname]['good_ids_name'] = section['config']['ids_name'][0]")
         exec(f"{weapon_type}_stats[nickname]['good_ids_info'] = section['config']['ids_info'][0]")
-# --- market stats ---
+# for section in good_config
+# --- prices ---
+
+# --- buy requirements ---
+market_config = compile.ini.get_from_file('ini_original/DATA/EQUIPMENT/market_misc.ini')
+
+for section in market_config:
+    if 'MarketGood' not in section['config']:
+        continue
+
+    for market_good_line in section['config']['MarketGood']:
+        nickname, rank, trust, _ = market_good_line.split(', ', 3)
+        try:
+            weapon_type = determine_weapon_type(nickname)
+            if nickname.endswith('_ammo'):
+                nickname = nickname.removesuffix('_ammo')
+                exec(f"{weapon_type}_stats[nickname]['ammo_rank'] = rank")
+                exec(f"{weapon_type}_stats[nickname]['ammo_trust'] = trust")
+            else:
+                exec(f"{weapon_type}_stats[nickname]['weapon_rank'] = rank")
+                exec(f"{weapon_type}_stats[nickname]['weapon_trust'] = trust")
+        except ValueError:
+            pass
+# for section in market_config
+# --- buy requirements ---
 
 def write_csv(file_name: str, gun_params: dict, stats: dict):
     fields = [s + '_' + p  for s, section_params in gun_params.items() for p in section_params]
-    fields = fields + ['ammo_price', 'weapon_price', 'good_ids_name', 'good_ids_info']
+    fields = fields + [
+        'ammo_price', 'ammo_rank', 'ammo_trust',
+        'weapon_price', 'weapon_rank', 'weapon_trust',
+        'good_ids_name', 'good_ids_info'
+    ]
     fields.sort()
+
     with open(file_name, 'w') as file:
         writer = csv.DictWriter(file, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         writer.writerows(stats.values())
+# def write_csv()
 
 write_csv('stats/weapons/guns/original.csv', WEAPON_TYPE_PARAMS['gun'], gun_stats)
 write_csv('stats/weapons/mines/original.csv', WEAPON_TYPE_PARAMS['mine'], mine_stats)
