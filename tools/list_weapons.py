@@ -2,44 +2,84 @@ import compile.ini
 from os import path
 import re
 
-loadouts_file = path.dirname(__file__) + '/../ini_original/DATA/EQUIPMENT/weapon_equip.ini'
-config = compile.ini.get_from_file(loadouts_file)
+file = path.dirname(__file__) + '/../ini_original/DATA/EQUIPMENT/weapon_equip.ini'
+config = compile.ini.get_from_file(file)
 
-cruise_disruptors = {}
 guns = {}
 mines = {}
 missiles = {}
-torpedos = {}
-turrets = {}
 
-def parse_cruise_disruptor(stats: dict, section: dict) -> dict:
+def parse_any(stats: dict, section: dict, params: dict) -> dict:
+    section_name = section['name'].lower()
+    if section_name not in params:
+        return stats
+
+    for param in params[section_name]:
+        if param not in section['config']:
+            stats[section_name + '_' + param] = '-'
+        else:
+            stats[section_name + '_' + param] = section['config'][param][0]
+
     return stats
 
-def parse_gun(stats: dict, section: dict) -> dict:
-    return stats
-
-def parse_mine(stats: dict, section: dict) -> dict:
-    return stats
-
-def parse_missile(stats: dict, section: dict) -> dict:
-    return stats
-
-def parse_torpedo(stats: dict, section: dict) -> dict:
-    return stats
-
-def parse_turret(stats: dict, section: dict) -> dict:
-    return stats
-
-gun_type = None
 gun_type_aliases = {
-    'cruise_disruptor': 'cruise_disruptor',
+    'cruise_disruptor': 'missile',
     'gun': 'gun',
     'mine': 'mine',
     'missile': 'missile',
     'mlauncher': 'missile',
-    'torpedo': 'torpedo',
-    'turret': 'turret',
+    'torpedo': 'gun',
+    'turret': 'gun',
 }
+gun_type_params = {
+    'gun': {
+        'gun':  [
+            'nickname', 'ids_name', 'ids_info', 'hit_pts',
+            'volume', 'mass', 'power_usage', 'refire_delay',
+            'muzzle_velocity', 'toughness', 'flash_radius', 'turn_rate',
+        ],
+        'munition': [
+            'nickname', 'hp_type', 'hit_pts', 'hull_damage',
+            'energy_damage', 'lifetime', 'mass', 'volume',
+        ],
+    },
+    'mine': {
+        'minedropper':  [
+            'nickname', 'ids_name', 'ids_info', 'hit_pts', 'volume',
+            'mass', 'power_usage', 'refire_delay', 'muzzle_velocity', 'toughness',
+        ],
+        'mine': [
+            'nickname', 'units_per_container', 'hit_pts', 'detonation_dist',
+            'lifetime', 'ids_name', 'ids_info', 'mass', 'volume',
+            'owner_safe_time', 'linear_drag', 'seek_dist','top_speed', 'acceleration',
+        ],
+        'explosion': [
+            'nickname', 'lifetime', 'strength', 'radius',
+            'hull_damage', 'energy_damage', 'impulse'
+        ],
+    },
+    'missile': {
+        'gun':  [
+            'nickname', 'ids_name', 'ids_info', 'hit_pts',
+            'volume', 'mass', 'power_usage', 'refire_delay',
+            'muzzle_velocity', 'toughness', 'turn_rate',
+        ],
+        'munition': [
+            'nickname', 'hp_type', 'hit_pts', 'detonation_dist',
+            'lifetime', 'time_to_lock', 'seeker_range', 'seeker_fov_deg',
+            'max_angular_velocity', 'mass', 'volume',
+        ],
+        'explosion': [
+            'nickname', 'lifetime', 'strength', 'radius',
+            'hull_damage', 'energy_damage', 'impulse'
+        ],
+        'motor': [
+            'nickname', 'lifetime', 'accel', 'delay'
+        ]
+    },
+}
+
+gun_type = None
 nickname = None
 stats = {}
 
@@ -57,7 +97,8 @@ for section in reversed(config):
         stats = {}
     # if section['name'] == 'Gun'
 
-    exec(f'stats = parse_{gun_type}(stats, section)')
+    if gun_type is not None:
+        stats = parse_any(stats, section, gun_type_params[gun_type])
 # for section in reversed(config)
 
 if gun_type is not None:
