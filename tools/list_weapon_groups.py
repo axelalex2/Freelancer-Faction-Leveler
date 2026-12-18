@@ -11,7 +11,6 @@ def parse_loadout_config(filename: str):
 			continue
 
 		loadout = section['config']
-		nickname = loadout['nickname'][0]
 		ship = loadout['archetype'][0]
 		if 'equip' not in loadout:
 			continue

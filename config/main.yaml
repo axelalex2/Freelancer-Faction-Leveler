@@ -1,0 +1,21 @@
+levels:
+  - { id: 1, name: Godless,   strength: 0 }
+  - { id: 2, name: Weakest,   strength: 1 }
+  - { id: 3, name: Weak,      strength: 2 }
+  - { id: 4, name: Medium,    strength: 3 }
+  - { id: 5, name: Strong,    strength: 4 }
+  - { id: 6, name: Strongest, strength: 5 }
+  - { id: 7, name: Godly,     strength: 6 }
+groups:
+  - { id:  1, name: Border Worlds, short: bw,  level_id: 5 }
+  - { id:  2, name: Bounty Hunter, short: bh,  level_id: 4 }
+  - { id:  3, name: Bretonia,      short: br,  level_id: 3 }
+  - { id:  4, name: Civilian 1,    short: cv1, level_id: 2 }
+  - { id:  5, name: Civilian 2,    short: cv2, level_id: 6 }
+  - { id:  6, name: Corsair,       short: co,  level_id: 6 }
+  - { id:  7, name: Kusari,        short: ku,  level_id: 4 }
+  - { id:  8, name: Liberty,       short: li,  level_id: 2 }
+  - { id:  9, name: Nomad,         short: no,  level_id: 4 }
+  - { id: 10, name: Order,         short: or,  level_id: 4 }
+  - { id: 11, name: Pirate,        short: pi,  level_id: 3 }
+  - { id: 12, name: Rheinland,     short: rh,  level_id: 5 }
