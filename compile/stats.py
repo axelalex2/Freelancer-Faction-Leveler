@@ -8,6 +8,8 @@ def _apply_stat_type(item: dict, stat_name: str, type: str):
     if type.startswith('rjust'):
         _, stat_from, size, char = type.split(' ')
         return item[stat_from].rjust(int(size), char)
+
+    raise ValueError(f'No stat type {type} supported')
 # def _apply_stat_type()
 
 def apply_stat_types(mod, items: list[dict]) -> list[dict]:

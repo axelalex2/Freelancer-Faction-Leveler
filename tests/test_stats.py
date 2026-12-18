@@ -2,6 +2,11 @@ import compile.stats
 import unittest
 
 class TestStats(unittest.TestCase):
+    def test_apply_stat_type_ValueError(self):
+        with self.assertRaises(ValueError):
+            compile.stats._apply_stat_type({}, '', 'dict')
+    # def test_apply_stat_type_ValueError()
+
     def test_apply_stat_types(self):
         mod = {'stats': {'types': {
             'a': 'list',
