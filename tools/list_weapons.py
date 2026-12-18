@@ -1,13 +1,14 @@
 import compile.ini
+import csv
 from os import path
 import re
 
 file = path.dirname(__file__) + '/../ini_original/DATA/EQUIPMENT/weapon_equip.ini'
 config = compile.ini.get_from_file(file)
 
-guns = {}
-mines = {}
-missiles = {}
+gun_stats = {}
+mine_stats = {}
+missile_stats = {}
 
 def parse_any(stats: dict, section: dict, params: dict) -> dict:
     section_name = section['name'].lower()
@@ -25,6 +26,8 @@ def parse_any(stats: dict, section: dict, params: dict) -> dict:
 gun_type_aliases = {
     'cruise_disruptor': 'missile',
     'gun': 'gun',
+    # needs to be listed separately and before 'mine', otherwise miner_turrets are considered mines
+    'miner_turret': 'gun',
     'mine': 'mine',
     'missile': 'missile',
     'mlauncher': 'missile',
@@ -81,25 +84,36 @@ gun_type_params = {
 
 gun_type = None
 nickname = None
-stats = {}
+current_stats = {}
 
 for section in reversed(config):
-    if section['name'] == 'Gun':
+    if section['name'] in ['Gun', 'MineDropper']:
         if gun_type is not None:
-            exec(f'{gun_type}s[nickname] = stats')
+            exec(f'{gun_type}_stats[nickname] = current_stats')
 
         nickname = section['config']['nickname'][0]
         gun_type_ind = re.search('|'.join(gun_type_aliases.keys()), nickname)
         if gun_type_ind is None:
             raise ValueError(f'Could not determine gun_type_ind of "{nickname}"')
-        
         gun_type = gun_type_aliases[gun_type_ind[0]]
-        stats = {}
+
+        current_stats = {}
     # if section['name'] == 'Gun'
 
     if gun_type is not None:
-        stats = parse_any(stats, section, gun_type_params[gun_type])
+        current_stats = parse_any(current_stats, section, gun_type_params[gun_type])
 # for section in reversed(config)
 
 if gun_type is not None:
-    exec(f'{gun_type}s[nickname] = stats')
+    exec(f'{gun_type}_stats[nickname] = current_stats')
+
+def write_csv(file_name: str, gun_params: dict, stats: dict):
+    fields = [s + '_' + p  for s, section_params in gun_params.items() for p in section_params]
+    with open(file_name, 'w') as file:
+        writer = csv.DictWriter(file, fieldnames=fields, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(stats.values())
+
+write_csv('guns_original.csv', gun_type_params['gun'], gun_stats)
+write_csv('mines_original.csv', gun_type_params['mine'], mine_stats)
+write_csv('missiles_original.csv', gun_type_params['missile'], missile_stats)
