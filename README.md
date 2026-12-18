@@ -14,7 +14,7 @@ Full builds of the mod can be found [here](https://github.com/axelalex2/Freelanc
     - Cargo
     - Energy levels
     - Equipment mount classes (guns, turrets, shield)
-    - # Nanobots/Batteries
+    - \# Nanobots/Batteries
     - Price
     - Rank requirement
     - Wing strength
@@ -28,7 +28,7 @@ Not (yet) included:
 - Ship handling
 
 Unchanged:
-- additional equipment
+- Additional equipment
     - M, CM, CD/T
     - Missiles
     - Shields
