@@ -21,7 +21,9 @@
 		<!-- {{ ship_orig.display_name }} - {{ level_mod.name }} -->
 		{{ mod_any_attributes(CONFIG.ships[config_name], ship_orig, ship_mod, option_id) }}
 		{{ mod_ship_equip_levels(ship_orig, ship_mod, option_id) }}
-		{{ mod_ship_infocard_stats(ship_orig, ship_mod, option_id) }}
 		{{ mod_ship_wings(wings_orig, wings_mod, option_id) }}
+		{% if config_name == 'player' %}
+			{{ mod_ship_infocard_stats(ship_orig, ship_mod, option_id) }}
+		{% endif %}
 	{% endfor %}
 {% endmacro %}
