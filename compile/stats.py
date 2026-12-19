@@ -1,13 +1,11 @@
+import re
+
 def _apply_stat_type(item: dict, stat_name: str, type: str):
     if type == 'list':
         value = item[stat_name].strip()
         if value == '':
             return []
         return value.split(',')
-
-    if type.startswith('rjust'):
-        _, stat_from, size, char = type.split(' ')
-        return item[stat_from].rjust(int(size), char)
 
     raise ValueError(f'No stat type {type} supported')
 # def _apply_stat_type()
@@ -61,6 +59,16 @@ def calc_stats(mod, items_orig, level_orig, balances, level_mod) -> list[dict]:
     return [calc_stat(mod, item_orig, level_orig, balances, level_mod) for item_orig in items_orig]
 
 def fill_placeholders(stat: str, item_stats: dict) -> str:
+    if '<shield_class>' in stat:
+        print(stat, item_stats)
+
+    matches: list[str] = re.findall('<[^>]*<[^<]+>[^<]*>', stat)
+    for match in matches:
+        match = match[1:-1]
+        actual_stat = re.split('<|>', match)[1]
+        eval_line = match.replace(f'<{actual_stat}>', 'item_stats[actual_stat]')
+        stat = stat.replace(f'<{match}>', eval(eval_line))
+
     for key, value in item_stats.items():
         stat = stat.replace(f'<{key}>', str(value))
 

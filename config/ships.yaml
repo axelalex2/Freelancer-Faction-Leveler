@@ -23,17 +23,17 @@ attributes:
     with: nickname = <nickname>
     match: exact
     stats:
-      - addon = shield01_mark<shield_class_pad>_<shield_type_short>, HpShield01, 1
-      - addon = shield02_mark<shield_class_pad>_<shield_type_short>, HpShield01, 1
-      - addon = shield03_mark<shield_class_pad>_<shield_type_short>, HpShield01, 1
+      - addon = shield01_mark<str(<shield_class>).rjust(2, '0')>_<shield_type_short>, HpShield01, 1
+      - addon = shield02_mark<str(<shield_class>).rjust(2, '0')>_<shield_type_short>, HpShield01, 1
+      - addon = shield03_mark<str(<shield_class>).rjust(2, '0')>_<shield_type_short>, HpShield01, 1
   - file: DATA\EQUIPMENT\loadouts.ini
     section: Loadout
     with: archetype = <nickname>
     match: exact
     stats:
-      - equip = npc_shield01_mark<shield_class_pad>, HpShield01
-      - equip = npc_shield02_mark<shield_class_pad>, HpShield01
-      - equip = npc_shield03_mark<shield_class_pad>, HpShield01
+      - equip = npc_shield01_mark<str(<shield_class>).rjust(2, '0')>, HpShield01
+      - equip = npc_shield02_mark<str(<shield_class>).rjust(2, '0')>, HpShield01
+      - equip = npc_shield03_mark<str(<shield_class>).rjust(2, '0')>, HpShield01
   - file: DATA\EQUIPMENT\market_ships.ini
     section: BaseGood
     match: exact
@@ -82,5 +82,4 @@ stats:
     turret_classes: [1, 10]
   types:
     gun_classes: list
-    shield_class_pad: rjust shield_class 2 0
     turret_classes: list

@@ -8,16 +8,13 @@ class TestStats(unittest.TestCase):
     # def test_apply_stat_type_ValueError()
 
     def test_apply_stat_types(self):
-        mod = {'stats': {'types': {
-            'a': 'list',
-            'B': 'rjust b 3 0'
-        }}}
+        mod = {'stats': {'types': {'a': 'list'}}}
 
         items = [
-            {'a': '1,2,3', 'b': '123'},
-            {'a': '4,5',   'b':  '45'},
-            {'a': '6',     'b':   '6'},
-            {'a': '',      'b':    ''},
+            {'a': '1,2,3'},
+            {'a': '4,5'},
+            {'a': '6'},
+            {'a': ''},
         ]
 
         result = compile.stats.apply_stat_types(mod, items)
@@ -25,10 +22,10 @@ class TestStats(unittest.TestCase):
         self.assertIsInstance(result, list)
         self.assertEqual(len(result), 4)
 
-        self.assertEqual(result[0], {'a': ['1', '2', '3'], 'b': '123', 'B': '123'})
-        self.assertEqual(result[1], {'a': ['4', '5'],      'b':  '45', 'B': '045'})
-        self.assertEqual(result[2], {'a': ['6'],           'b':   '6', 'B': '006'})
-        self.assertEqual(result[3], {'a': [],              'b':    '', 'B': '000'})
+        self.assertEqual(result[0], {'a': ['1', '2', '3']})
+        self.assertEqual(result[1], {'a': ['4', '5']})
+        self.assertEqual(result[2], {'a': ['6']})
+        self.assertEqual(result[3], {'a': []})
     # def test_apply_stat_types()
 
     def test_calc_stat_mod(self):
@@ -119,13 +116,14 @@ class TestStats(unittest.TestCase):
     # def test_fit_in_range()
 
     def test_fill_placeholders(self):
-        stat = 'abc = <def>, <ghi>'
+        stat = "abc = <def>, <ghi>, <str(<pad>).ljust(3, '0')>"
         item_stats = {
             'abc': 123,
             'def': 456,
+            'pad': 1
         }
 
         result = compile.stats.fill_placeholders(stat, item_stats)
-        self.assertEqual(result, 'abc = 456, <ghi>')
+        self.assertEqual(result, 'abc = 456, <ghi>, 100')
     # def test_fill_placeholders()
 # class TestStats()
