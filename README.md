@@ -41,22 +41,24 @@ Known Issues:
 
 ## Repo Structure
 
-| file/folder     | description                                                          |
-|-----------------|----------------------------------------------------------------------|
-| `build/`        | output folder of `script.xml`                                        |
-| `compile/`      | python backend to build the `script.xml`                             |
-| `ini_original/` | original & readable FL-INIs, relevant for this mod                   |
-| `stats/`        | CSV files defining the original and rebalance stats                  |
-| `templates/`    | jinja2 template files used to generate `script.xml`                  |
-| `tests/`        | tests for the python backend                                         |
-| `tools/`        | python scripts to collect data from FL-INIs quickly                  |
-| `compile.py`    | main script to build `script.xml`                                    |
-| `ini_info.md`   | information to understand FL-INIs more easily                        |
-| `mod.yaml`      | main config to level the factions and apply balances to INI settings |
+| file/folder     | description                                                 |
+|-----------------|-------------------------------------------------------------|
+| `build/`        | output folder of `script.xml`                               |
+| `compile/`      | python backend to build the `script.xml`                    |
+| `config/`       | holds config yamls define levels, groups and INI attributes |
+| `ini_original/` | original & readable FL-INIs, relevant for this mod          |
+| `stats/`        | CSV files defining the original and rebalance stats         |
+| `templates/`    | jinja2 template files used to generate `script.xml`         |
+| `tests/`        | tests for the python backend                                |
+| `tools/`        | python scripts to collect data from FL-INIs quickly         |
+| `compile.py`    | main script to build `script.xml`                           |
 
-The `mod.yaml` defines:
+The `config/main.yaml` defines:
 - strength levels
 - major factions
+
+Other configs, like `config/ships.yaml` define:
+- the relation of groups to the items
 - INI changes of simple attributes
 - stat factors, ranges and types.
 
@@ -82,6 +84,10 @@ To build the `script.xml` for the FLMM, simple execute the `compile.py` with pyt
 To run the unittests, execute `python -m unittest`.
 
 To run one of the tool scripts, execute it as a module, e.g. `python -m tools.list_weapon_groups`
+
+## Tools
+
+For information on how the INI files are actually structured, visit [The Starport](https://the-starport.com/wiki/ini-editing/).
 
 ## Contribute
 

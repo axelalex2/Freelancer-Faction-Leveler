@@ -1,24 +1,16 @@
-levels:
-  - { id: 1, name: Godless,   strength: 0 }
-  - { id: 2, name: Weakest,   strength: 1 }
-  - { id: 3, name: Weak,      strength: 2 }
-  - { id: 4, name: Medium,    strength: 3 }
-  - { id: 5, name: Strong,    strength: 4 }
-  - { id: 6, name: Strongest, strength: 5 }
-  - { id: 7, name: Godly,     strength: 6 }
 groups:
-  - { id:  1, name: Border Worlds, level_id: 5, ships: [bw_elite, bw_elite2, bw_fighter, bw_freighter]}
-  - { id:  2, name: Bounty Hunter, level_id: 4, ships: [bh_elite, bh_elite2, bh_fighter]}
-  - { id:  3, name: Bretonia,      level_id: 3, ships: [br_elite, br_fighter, br_freighter, br_gunboat]}
-  - { id:  4, name: Civilian 1,    level_id: 2, ships: [ge_fighter, ge_fighter2]}
-  - { id:  5, name: Civilian 2,    level_id: 6, ships: [ge_fighter4, ge_fighter5, ge_fighter6]}
-  - { id:  6, name: Corsair,       level_id: 6, ships: [co_elite, co_elite2, co_fighter]}
-  - { id:  7, name: Kusari,        level_id: 4, ships: [ku_elite, ku_fighter, ku_freighter, ku_gunboat]}
-  - { id:  8, name: Liberty,       level_id: 2, ships: [li_elite, li_fighter, li_freighter]}
-  - { id:  9, name: Nomad,         level_id: 4, ships: [no_fighter, no_gunboat]}
-  - { id: 10, name: Order,         level_id: 4, ships: [or_elite]}
-  - { id: 11, name: Pirate,        level_id: 3, ships: [pi_elite, pi_fighter, pi_freighter]}
-  - { id: 12, name: Rheinland,     level_id: 5, ships: [rh_elite, rh_fighter, rh_freighter, rh_gunboat]}
+  bw:  [bw_elite, bw_elite2, bw_fighter, bw_freighter]
+  bh:  [bh_elite, bh_elite2, bh_fighter]
+  br:  [br_elite, br_fighter, br_freighter, br_gunboat]
+  cv1: [ge_fighter, ge_fighter2]
+  cv2: [ge_fighter4, ge_fighter5, ge_fighter6]
+  co:  [co_elite, co_elite2, co_fighter]
+  ku:  [ku_elite, ku_fighter, ku_freighter, ku_gunboat]
+  li:  [li_elite, li_fighter, li_freighter]
+  no:  [no_fighter, no_gunboat]
+  or:  [or_elite]
+  pi:  [pi_elite, pi_fighter, pi_freighter]
+  rh:  [rh_elite, rh_fighter, rh_freighter, rh_gunboat]
 attributes:
   - file: DATA\EQUIPMENT\goods.ini
     section: Good
@@ -65,10 +57,6 @@ attributes:
       - shield_battery_limit = <bats>
 stats:
   factors:
-    # defines the progression style
-    # lin = linear
-    # exp = exponential
-    # exp100 = exponential rounded to the nearest 100
     bats: exp
     bots: exp
     cargo: exp
