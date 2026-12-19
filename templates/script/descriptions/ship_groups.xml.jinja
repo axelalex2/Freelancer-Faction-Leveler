@@ -1,11 +1,12 @@
-{% for config_name in CONFIG.ships.keys() %}
-	{% for group_short, group_ship_nicks in CONFIG.ships[config_name].groups.items() %}
-		{% set group = get_item_by(CONFIG.main.groups, 'short', group_short) %}
-		{% set group_ship_names = [] %}
+{% for group in CONFIG.main.groups %}
+	{% set group_ship_names = [] %}
+	{% for config_name in CONFIG.ships.keys() %}
+		{% set group_ship_nicks = CONFIG.ships[config_name].groups[group.short] %}
 		{% for ship_nickname in group_ship_nicks %}
 			{% set ship = get_item_by(STATS.ships[config_name].original, 'nickname', ship_nickname) %}
 			{% do group_ship_names.append(ship.display_name) %}
 		{% endfor %}
-	- {{ group.name }} ({{ ', '.join(group_ship_names) }})
 	{% endfor %}
+	{% do group_ship_names.sort() %}
+	- {{ group.name }} ({{ ', '.join(group_ship_names) }})
 {% endfor %}
