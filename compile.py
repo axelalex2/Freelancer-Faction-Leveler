@@ -3,6 +3,7 @@ import compile.jinja
 import compile.stats
 import compile.yaml
 from datetime import datetime
+import re
 
 def render_xml_script(config, stats):
     today = datetime.today()
@@ -17,6 +18,7 @@ def render_xml_script(config, stats):
     jinja = compile.jinja.setup_environment()
     template = jinja.get_template('templates/script.xml.jinja')
     render = template.render(variables)
+    render = re.sub(r"\n\n+", "\n\n", render)
     render = "\n".join([line.strip() for line in render.split("\n")])
 
     with open('build/script.xml', 'w') as file:
