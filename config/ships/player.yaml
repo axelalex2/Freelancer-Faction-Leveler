@@ -20,7 +20,7 @@ attributes:
       - price = <price>
   - file: DATA\EQUIPMENT\goods.ini
     section: Good
-    with: nickname = <nickname>
+    with: nickname = <goods_nickname>
     match: exact
     stats:
       - addon = shield01_mark<str(<shield_class>).rjust(2, '0')>_<shield_type_short>, HpShield01, 1
