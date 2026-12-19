@@ -81,5 +81,6 @@ stats:
     shield_class: [0, 10]
     turret_classes: [1, 10]
   types:
-    gun_classes: list
-    turret_classes: list
+    gun_classes: list[int]
+    shield_class: int
+    turret_classes: list[int]

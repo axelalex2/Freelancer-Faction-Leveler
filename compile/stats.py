@@ -2,11 +2,14 @@ import copy
 import re
 
 def _apply_stat_type(item: dict, stat_name: str, type: str):
-    if type == 'list':
+    if type == 'int':
+        return int(item[stat_name])
+
+    if type == 'list[int]':
         value = item[stat_name].strip()
         if value == '':
             return []
-        return value.split(',')
+        return [int(e) for e in value.split(',')]
 
     raise ValueError(f'No stat type {type} supported')
 # def _apply_stat_type()
@@ -60,9 +63,6 @@ def calc_stats(mod, items_orig, level_orig, balances, level_mod) -> list[dict]:
     return [calc_stat(mod, item_orig, level_orig, balances, level_mod) for item_orig in items_orig]
 
 def fill_placeholders(stat: str, item_stats: dict) -> str:
-    if '<shield_class>' in stat:
-        print(stat, item_stats)
-
     matches: list[str] = re.findall('<[^>]*<[^<]+>[^<]*>', stat)
     for match in matches:
         match = match[1:-1]

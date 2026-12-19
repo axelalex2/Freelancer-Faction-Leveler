@@ -8,13 +8,13 @@ class TestStats(unittest.TestCase):
     # def test_apply_stat_type_ValueError()
 
     def test_apply_stat_types(self):
-        mod = {'stats': {'types': {'a': 'list'}}}
+        mod = {'stats': {'types': {'a': 'int', 'b': 'list[int]'}}}
 
         items = [
-            {'a': '1,2,3'},
-            {'a': '4,5'},
-            {'a': '6'},
-            {'a': ''},
+            {'a': '1', 'b': '1,2,3'},
+            {'a': '2', 'b': '4,5'},
+            {'a': '3', 'b': '6'},
+            {'a': '4', 'b': ''},
         ]
 
         result = compile.stats.apply_stat_types(mod, items)
@@ -22,10 +22,10 @@ class TestStats(unittest.TestCase):
         self.assertIsInstance(result, list)
         self.assertEqual(len(result), 4)
 
-        self.assertEqual(result[0], {'a': ['1', '2', '3']})
-        self.assertEqual(result[1], {'a': ['4', '5']})
-        self.assertEqual(result[2], {'a': ['6']})
-        self.assertEqual(result[3], {'a': []})
+        self.assertEqual(result[0], {'a': 1, 'b': [1, 2, 3]})
+        self.assertEqual(result[1], {'a': 2, 'b': [4, 5]})
+        self.assertEqual(result[2], {'a': 3, 'b': [6]})
+        self.assertEqual(result[3], {'a': 4, 'b': []})
     # def test_apply_stat_types()
 
     def test_calc_stat_mod(self):
