@@ -1,13 +1,15 @@
+import copy
+import re
+
 def _apply_stat_type(item: dict, stat_name: str, type: str):
-    if type == 'list':
+    if type == 'int':
+        return int(item[stat_name])
+
+    if type == 'list[int]':
         value = item[stat_name].strip()
         if value == '':
             return []
-        return value.split(',')
-
-    if type.startswith('rjust'):
-        _, stat_from, size, char = type.split(' ')
-        return item[stat_from].rjust(int(size), char)
+        return [int(e) for e in value.split(',')]
 
     raise ValueError(f'No stat type {type} supported')
 # def _apply_stat_type()
@@ -45,7 +47,7 @@ def _fit_in_range(stat_mod, range):
 # def _fit_in_range()
 
 def calc_stat(mod, item_orig, level_orig, balances, level_mod) -> dict:
-    item_mod = item_orig
+    item_mod = copy.deepcopy(item_orig)
     steps = level_mod['strength'] - level_orig['strength']
     for stat_name, prog_style in mod['stats']['factors'].items():
         if stat_name not in item_orig:
@@ -61,6 +63,13 @@ def calc_stats(mod, items_orig, level_orig, balances, level_mod) -> list[dict]:
     return [calc_stat(mod, item_orig, level_orig, balances, level_mod) for item_orig in items_orig]
 
 def fill_placeholders(stat: str, item_stats: dict) -> str:
+    matches: list[str] = re.findall('<[^>]*<[^<]+>[^<]*>', stat)
+    for match in matches:
+        match = match[1:-1]
+        actual_stat = re.split('<|>', match)[1]
+        eval_line = match.replace(f'<{actual_stat}>', 'item_stats[actual_stat]')
+        stat = stat.replace(f'<{match}>', eval(eval_line))
+
     for key, value in item_stats.items():
         stat = stat.replace(f'<{key}>', str(value))
 

@@ -71,7 +71,7 @@ or even break the game by data overflows/underflows.
 
 Types define how different stat fields should be handled,
 e.g. the amount of guns and turrets is dynamic for different ships,
-so they received the `list` type.
+so they received the `list[int]` type.
 Supported types are defined in the function `compile.stats._apply_stat_type()`.
 
 If you want to balance the ships yourself,
