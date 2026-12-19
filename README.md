@@ -9,7 +9,7 @@ Full builds of the mod can be found [here](https://github.com/axelalex2/Freelanc
 
 ## Currently supported
 
-- Playable ships, plus Nomad Fighters and all Gunboats.
+- Playable ships
     - Armor
     - Cargo
     - Energy levels
@@ -18,6 +18,8 @@ Full builds of the mod can be found [here](https://github.com/axelalex2/Freelanc
     - Price
     - Rank requirement
     - Wing strength
+- Nomad Fighters & all Gunboats
+    - Armor
 
 Standard ship equipment when buying and NPCs ship stats (not Weapons) adjust accordingly.
 

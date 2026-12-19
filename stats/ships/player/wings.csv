@@ -15,12 +15,6 @@ br_elite,br_elite_dmg_tail_cap,0,823
 br_fighter,br_fighter_dmg_tail_cap,0,665
 br_freighter,br_freighter_dmg_port_wing_cap,0,367
 br_freighter,br_freighter_dmg_star_wing_cap,0,367
-br_gunboat,b_gunship_port_eng_cap,0,3500
-br_gunboat,b_gunship_port_wing_cap,1,3500
-br_gunboat,b_gunship_starboard_eng_cap,0,3500
-br_gunboat,b_gunship_starboard_wing_cap,1,3500
-br_gunboat,b_gunship_tail_cap,0,3500
-br_gunboat,b_gunship_tower_cap,0,3500
 bw_elite,ew_dmg_portwing01_cap,0,817
 bw_elite,ew_dmg_portwing02_cap,0,817
 bw_elite,ew_dmg_starwing01_cap,0,817
@@ -66,14 +60,6 @@ ku_fighter,ku_fighter_dmg_wing_port_cap,0,350
 ku_fighter,ku_fighter_dmg_wing_starboard_cap,0,350
 ku_freighter,ku_freighter_dmg_port_wing_cap,0,450
 ku_freighter,ku_freighter_dmg_starboard_wing_cap,0,450
-ku_gunboat,ku_gunboat_dmg_front_cap,1,9000
-ku_gunboat,ku_gunboat_dmg_port_eng_cap,0,9000
-ku_gunboat,ku_gunboat_dmg_port_spike_cap,0,9000
-ku_gunboat,ku_gunboat_dmg_port_wing_cap,0,9000
-ku_gunboat,ku_gunboat_dmg_star_eng_cap,0,9000
-ku_gunboat,ku_gunboat_dmg_star_spike_cap,0,9000
-ku_gunboat,ku_gunboat_dmg_star_wing_cap,0,9000
-ku_gunboat,ku_gunboat_dmg_tower_cap,0,9000
 li_elite,li_elite_dmg_port_wing_cap,0,267
 li_elite,li_elite_dmg_Spoiler_cap,0,400
 li_elite,li_elite_dmg_star_wing_cap,0,267
@@ -90,6 +76,3 @@ rh_fighter,rh_fighter_dmg_port_wing_cap,0,750
 rh_fighter,rh_fighter_dmg_starboard_wing_cap,0,750
 rh_freighter,rh_freighter_dmg_port_side_panel_cap,0,967
 rh_freighter,rh_freighter_dmg_starboard_side_panel_cap,0,967
-rh_gunboat,rh_gunship_dmg_engine_cap,0,10500
-rh_gunboat,rh_gunship_dmg_front_cap,1,10500
-rh_gunboat,rh_gunship_dmg_tower_cap,0,10500
