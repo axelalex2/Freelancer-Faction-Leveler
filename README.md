@@ -13,7 +13,8 @@ Full builds of the mod can be found [here](https://github.com/axelalex2/Freelanc
     - Armor
     - Cargo
     - Energy levels
-    - Equipment mount classes (guns, turrets, shield)
+    - Equipment mount classes (Guns, Turrets, Shield)
+    - Infocards
     - \# Nanobots/Batteries
     - Price
     - Rank requirement
