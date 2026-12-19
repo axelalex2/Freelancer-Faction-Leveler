@@ -82,15 +82,20 @@ class TestStats(unittest.TestCase):
                 'param_100': [400, 800],
             }
         }}
+        balances = {'param_lin': 1, 'param_exp': 2, 'param_100': 2}
+
+        item_orig = {'param_lin': 4, 'param_exp': 6, 'param_100': 600}
+        result = compile.stats.calc_stat(mod, item_orig, {'strength': 1}, balances, {'strength': 1})
+        self.assertEqual(result, item_orig)
+        self.assertIsNot(result, item_orig)
 
         items_orig = [
-            {'param_txt': 'under', 'param_lin': '1', 'param_exp': '1', 'param_100': '174'},
-            {'param_txt': 'minim', 'param_lin': '2', 'param_exp': '2', 'param_100': '175'},
-            {'param_txt': 'middl', 'param_lin': '3', 'param_exp': '3', 'param_100': '300'},
-            {'param_txt': 'maxim', 'param_lin': '4', 'param_exp': '4', 'param_100': '424'},
-            {'param_txt': 'above', 'param_lin': '5', 'param_exp': '5', 'param_100': '425'},
+            {'param_txt': 'under', 'param_lin': 1, 'param_exp': 1, 'param_100': 174},
+            {'param_txt': 'minim', 'param_lin': 2, 'param_exp': 2, 'param_100': 175},
+            {'param_txt': 'middl', 'param_lin': 3, 'param_exp': 3, 'param_100': 300},
+            {'param_txt': 'maxim', 'param_lin': 4, 'param_exp': 4, 'param_100': 424},
+            {'param_txt': 'above', 'param_lin': 5, 'param_exp': 5, 'param_100': 425},
         ]
-        balances = {'param_lin': '1', 'param_exp': '2', 'param_100': '2'}
 
         result = compile.stats.calc_stats(mod, items_orig, {'strength': 1}, balances, {'strength': 2})
         expected = [

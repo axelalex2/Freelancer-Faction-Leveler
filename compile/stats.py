@@ -1,3 +1,4 @@
+import copy
 import re
 
 def _apply_stat_type(item: dict, stat_name: str, type: str):
@@ -43,7 +44,7 @@ def _fit_in_range(stat_mod, range):
 # def _fit_in_range()
 
 def calc_stat(mod, item_orig, level_orig, balances, level_mod) -> dict:
-    item_mod = item_orig
+    item_mod = copy.deepcopy(item_orig)
     steps = level_mod['strength'] - level_orig['strength']
     for stat_name, prog_style in mod['stats']['factors'].items():
         if stat_name not in item_orig:
