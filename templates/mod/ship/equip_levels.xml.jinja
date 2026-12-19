@@ -13,9 +13,9 @@
 {% endmacro %}
 
 {% macro mod_ship_equip_levels(ship_orig, ship_mod, option_id) %}
-	{% set has_guns = ship_orig.gun_classes != [] %}
-	{% set has_turrets = ship_orig.turret_classes != [] %}
-	{% set has_shield = ship_orig.shield_class >= 1 %}
+	{% set has_guns = ship_orig.gun_classes is defined and ship_orig.gun_classes != [] %}
+	{% set has_turrets = ship_orig.turret_classes is defined and ship_orig.turret_classes != [] %}
+	{% set has_shield = ship_orig.shield_class is defined and ship_orig.shield_class >= 1 %}
 	{% if has_guns or has_turrets or has_shield %}
 		<data file="DATA\SHIPS\shiparch.ini" method="sectionreplace" options="{{ option_id }}">
 			<section>

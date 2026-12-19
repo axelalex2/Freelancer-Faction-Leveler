@@ -4,13 +4,12 @@ import compile.stats
 import compile.yaml
 from datetime import datetime
 
-def render_xml_script(config_main, config_ships, stats):
+def render_xml_script(config, stats):
     today = datetime.today()
     today_long = today.strftime('%Y-%m-%d %H:%M:%S.%f')
 
     variables = {
-        'CONFIG_MAIN': config_main,
-        'CONFIG_SHIPS': config_ships,
+        'CONFIG': config,
         'STATS': stats,
         'TODAY_LONG': today_long,
     }
@@ -24,17 +23,28 @@ def render_xml_script(config_main, config_ships, stats):
         file.write(render)
 # def render_xml_script()
 
-config_main = compile.yaml.get_yaml_from_file('config/main.yaml')
-config_ships = compile.yaml.get_yaml_from_file('config/ships.yaml')
-ships_original = compile.csv.get_csv_from_file('stats/ships/original.csv')
-ships_original = compile.stats.apply_stat_types(config_ships, ships_original)
-
-stats = {
+config = {
+    'main': compile.yaml.get_yaml_from_file('config/main.yaml'),
     'ships': {
-        'balances': compile.csv.get_csv_from_file('stats/ships/balances.csv'),
-        'original': ships_original,
-        'wings': compile.csv.get_csv_from_file('stats/ships/wings.csv'),
+        'gunboats': compile.yaml.get_yaml_from_file('config/ships/gunboats.yaml'),
+        'player':   compile.yaml.get_yaml_from_file('config/ships/player.yaml'),
     },
 }
+stats = {
+    'ships': {
+        'gunboats': {
+            'balances': compile.csv.get_csv_from_file('stats/ships/gunboats/balances.csv'),
+            'original': compile.csv.get_csv_from_file('stats/ships/gunboats/original.csv'),
+            'wings':    compile.csv.get_csv_from_file('stats/ships/gunboats/wings.csv'),
+        },
+        'player': {
+            'balances': compile.csv.get_csv_from_file('stats/ships/player/balances.csv'),
+            'original': compile.csv.get_csv_from_file('stats/ships/player/original.csv'),
+            'wings':    compile.csv.get_csv_from_file('stats/ships/player/wings.csv'),
+        },
+    }
+}
 
-render_xml_script(config_main, config_ships, stats)
+stats['ships']['player']['original'] = compile.stats.apply_stat_types(config['ships']['player'], stats['ships']['player']['original'])
+
+render_xml_script(config, stats)
