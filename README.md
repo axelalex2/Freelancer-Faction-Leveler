@@ -17,7 +17,6 @@ Full builds of the mod can be found [here](https://github.com/axelalex2/Freelanc
     - Infocards
     - \# Nanobots/Batteries
     - Price
-    - Rank requirement
     - Wing strength
 - Nomad Fighters & all Gunboats
     - Armor
@@ -25,6 +24,7 @@ Full builds of the mod can be found [here](https://github.com/axelalex2/Freelanc
 Not yet supported:
 - Weapons
 - Standard ship equipment when buying
+- Rank requirement
 - NPCs ship stats (not Weapons) adjust accordingly.
 
 Not (yet) included:
