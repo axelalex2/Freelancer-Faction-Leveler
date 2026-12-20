@@ -12,39 +12,39 @@
 	{% endfor %}
 {% endmacro %}
 
-{% macro mod_ship_equip_levels(ship_orig, ship_mod, option_id) %}
-	{% set has_guns = ship_orig.gun_classes is defined and ship_orig.gun_classes != [] %}
-	{% set has_turrets = ship_orig.turret_classes is defined and ship_orig.turret_classes != [] %}
-	{% set has_shield = ship_orig.shield_class is defined and ship_orig.shield_class >= 1 %}
-	{% if has_guns or has_turrets or has_shield %}
+{% macro mod_ship_equip_levels(ship, ship_mod_stats, option_id) %}
+	{% set has_guns = ship.stats.gun_max_classes is defined and ship.stats.gun_max_classes != [] %}
+	{% set has_shield = ship.stats.shield_max_class is defined and ship.stats.shield_max_class >= 1 %}
+	{% set has_turrets = ship.stats.turret_max_classes is defined and ship.stats.turret_max_classes != [] %}
+	{% if has_guns or has_shield or has_turrets %}
 		<data file="DATA\SHIPS\shiparch.ini" method="sectionreplace" options="{{ option_id }}">
 			<section>
 				[Ship]
-				ids_name = {{ ship_orig.ids_name }}
+				ids_name = {{ ship.ids.name }}
 			</section>
 			{% if has_guns %}
 				<dest>
-					{{ _hp_type_list('hp_gun_special', 'HpWeapon0', ship_orig.gun_classes) -}}
+					{{ _hp_type_list('hp_gun_special', 'HpWeapon0', ship.stats.gun_max_classes) -}}
 				</dest>
 				<source>
-					{{ _hp_type_list('hp_gun_special', 'HpWeapon0', ship_mod.gun_classes) -}}
+					{{ _hp_type_list('hp_gun_special', 'HpWeapon0', ship_mod_stats.gun_max_classes) -}}
+				</source>
+			{% endif %}
+			{% if has_shield %}
+				{% set shield_type = 'hp_' ~ ship.attributes.shield_type_long ~ '_shield_special' %}
+				<dest>
+					{{ _hp_type_list(shield_type, 'HpShield0', [ship.stats.shield_max_class]) -}}
+				</dest>
+				<source>
+					{{ _hp_type_list(shield_type, 'HpShield0', [ship_mod_stats.shield_max_class]) -}}
 				</source>
 			{% endif %}
 			{% if has_turrets %}
 				<dest>
-					{{ _hp_type_list('hp_turret_special', 'HpTurret0', ship_orig.turret_classes) -}}
+					{{ _hp_type_list('hp_turret_special', 'HpTurret0', ship.stats.turret_max_classes) -}}
 				</dest>
 				<source>
-					{{ _hp_type_list('hp_turret_special', 'HpTurret0', ship_mod.turret_classes) -}}
-				</source>
-			{% endif %}
-			{% if has_shield %}
-				{% set shield_type = 'hp_' ~ ship_orig.shield_type_long ~ '_shield_special' %}
-				<dest>
-					{{ _hp_type_list(shield_type, 'HpShield0', [ship_orig.shield_class]) -}}
-				</dest>
-				<source>
-					{{ _hp_type_list(shield_type, 'HpShield0', [ship_mod.shield_class]) -}}
+					{{ _hp_type_list('hp_turret_special', 'HpTurret0', ship_mod_stats.turret_max_classes) -}}
 				</source>
 			{% endif %}
 		</data>
