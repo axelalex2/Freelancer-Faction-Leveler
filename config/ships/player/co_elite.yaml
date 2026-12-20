@@ -1,0 +1,66 @@
+ids:
+  name: 237020
+  info: 66545
+names:
+  display: Centurion
+  engine: co_elite_power01
+  hull: coe_hull
+  nick: co_elite
+  package: coe_package
+config:
+  group_short: co
+  market_bases: [Bw02_01_base]
+attributes:
+  add_equip: [M, CM, CD/T]
+  shield_type_long: elite
+  shield_type_short: hf
+balances:
+  bats: 1.28
+  bots: 1.28
+  cargo: 1.19
+  energy_max: 1.35
+  energy_recovery: 1.35
+  gun_max_classes: 1
+  hit_pts: 1.37
+  price: 1.77
+  rank: 1.40
+  shield_max_class: 1
+  turret_max_classes: 0
+stats:
+  bats: 55
+  bots: 55
+  cargo: 45
+  drag_pitch: 41000
+  drag_roll: 41000
+  drag_yaw: 141000
+  energy_max: 8900
+  energy_recovery: 890
+  gun_max_classes: [9, 9, 9, 9, 8, 8]
+  hit_pts: 9200
+  inertia_pitch: 8400
+  inertia_roll: 8400
+  inertia_yaw: 8400
+  mass: 150
+  nudge_force: 30000
+  price: 388000
+  rank: 28
+  shield_max_class: 9
+  steering_pitch: 43000
+  steering_roll: 43000
+  steering_yaw: 230000
+  strafe_force: 20000
+  strafe_power_usage: 2
+  turret_max_classes: []
+wings:
+  - parameter: dmg_obj
+    name: corsair_btm_fin_cap
+    hit_pts: 575
+  - parameter: dmg_obj
+    name: corsair_top_fin_cap
+    hit_pts: 2913
+  - parameter: dmg_obj
+    name: corsair_wing_port_cap
+    hit_pts: 2300
+  - parameter: dmg_obj
+    name: corsair_wing_star_cap
+    hit_pts: 2300

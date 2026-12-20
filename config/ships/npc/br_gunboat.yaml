@@ -1,0 +1,31 @@
+ids:
+  name: 237010
+  info: 66514
+names:
+  display: Bretonia Gunboat
+  nick: br_gunboat
+config:
+  group_short: br
+balances:
+  hit_pts: 1.62
+stats:
+  hit_pts: 3500
+wings:
+  - parameter: dmg_obj
+    name: b_gunship_port_eng_cap
+    hit_pts: 3500
+  - parameter: group_dmg_obj
+    name: b_gunship_port_wing_cap
+    hit_pts: 3500
+  - parameter: dmg_obj
+    name: b_gunship_starboard_eng_cap
+    hit_pts: 3500
+  - parameter: group_dmg_obj
+    name: b_gunship_starboard_wing_cap
+    hit_pts: 3500
+  - parameter: dmg_obj
+    name: b_gunship_tail_cap
+    hit_pts: 3500
+  - parameter: dmg_obj
+    name: b_gunship_tower_cap
+    hit_pts: 3500

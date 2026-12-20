@@ -1,0 +1,13 @@
+ids:
+  name: 237040
+  info: 66580
+names:
+  display: Nomad Gunboat
+  nick: no_gunboat
+config:
+  group_short: no
+balances:
+  hit_pts: 1.23
+stats:
+  hit_pts: 10000
+wings: []

@@ -1,0 +1,63 @@
+ids:
+  name: 237051
+  info: 66598
+names:
+  display: Valkyrie
+  engine: rh_elite_power01
+  hull: re_hull
+  nick: rh_elite
+  package: re_package
+config:
+  group_short: rh
+  market_bases: [Rh02_02_base]
+attributes:
+  add_equip: [M, CM, CD/T]
+  shield_type_long: elite
+  shield_type_short: hf
+balances:
+  bats: 1.30
+  bots: 1.30
+  cargo: 1.24
+  energy_max: 1.40
+  energy_recovery: 1.40
+  gun_max_classes: 1
+  hit_pts: 1.40
+  price: 2.10
+  rank: 1.30
+  shield_max_class: 1
+  turret_max_classes: 1
+stats:
+  bats: 38
+  bots: 38
+  cargo: 50
+  drag_pitch: 41000
+  drag_roll: 41000
+  drag_yaw: 141000
+  energy_max: 5400
+  energy_recovery: 545
+  gun_max_classes: [8, 8, 7, 7, 8]
+  hit_pts: 5800
+  inertia_pitch: 8400
+  inertia_roll: 8400
+  inertia_yaw: 8400
+  mass: 150
+  nudge_force: 30000
+  price: 172000
+  rank: 22
+  shield_max_class: 8
+  steering_pitch: 43000
+  steering_roll: 43000
+  steering_yaw: 230000
+  strafe_force: 20000
+  strafe_power_usage: 2
+  turret_max_classes: [8]
+wings:
+  - parameter: dmg_obj
+    name: rh_elite_dmg_port_wing_cap
+    hit_pts: 967
+  - parameter: dmg_obj
+    name: rh_elite_dmg_starboard_wing_cap
+    hit_pts: 967
+  - parameter: dmg_obj
+    name: rh_elite_dmg_tail_cap
+    hit_pts: 1837

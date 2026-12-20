@@ -1,0 +1,66 @@
+ids:
+  name: 237019
+  info: 66539
+names:
+  display: Eagle
+  engine: ge_fighter6_power01
+  hull: gf6_hull
+  nick: ge_fighter6
+  package: gf6_package
+config:
+  group_short: cv2
+  market_bases: [Ew04_01_base]
+attributes:
+  add_equip: [M, CM, CD/T]
+  shield_type_long: elite
+  shield_type_short: hf
+balances:
+  bats: 1.28
+  bots: 1.28
+  cargo: 1.16
+  energy_max: 1.33
+  energy_recovery: 1.33
+  gun_max_classes: 1
+  hit_pts: 1.33
+  price: 1.74
+  rank: 1.26
+  shield_max_class: 1
+  turret_max_classes: 1
+stats:
+  bats: 63
+  bots: 63
+  cargo: 70
+  drag_pitch: 41000
+  drag_roll: 41000
+  drag_yaw: 35000
+  energy_max: 10400
+  energy_recovery: 1040
+  gun_max_classes: [10, 10, 10, 10, 9, 9]
+  hit_pts: 9900
+  inertia_pitch: 8400
+  inertia_roll: 8400
+  inertia_yaw: 1000
+  mass: 150
+  nudge_force: 30000
+  price: 505000
+  rank: 30
+  shield_max_class: 10
+  steering_pitch: 55000
+  steering_roll: 55000
+  steering_yaw: 48000
+  strafe_force: 20000
+  strafe_power_usage: 2
+  turret_max_classes: [10]
+wings:
+  - parameter: dmg_obj
+    name: cv_fighter4_port_wing_cap
+    hit_pts: 2475
+  - parameter: dmg_obj
+    name: cv_fighter4_star_wing_cap
+    hit_pts: 2475
+  - parameter: dmg_obj
+    name: cv_fighter5_btm_wing_cap
+    hit_pts: 619
+  - parameter: dmg_obj
+    name: cv_fighter5_top_wing_cap
+    hit_pts: 3135

@@ -1,0 +1,22 @@
+ids:
+  name: 237054
+  info: 66607
+names:
+  display: Rheinland Gunboat
+  nick: rh_gunboat
+config:
+  group_short: rh
+balances:
+  hit_pts: 1.43
+stats:
+  hit_pts: 10500
+wings:
+  - parameter: dmg_obj
+    name: rh_gunship_dmg_engine_cap
+    hit_pts: 10500
+  - parameter: group_dmg_obj
+    name: rh_gunship_dmg_front_cap
+    hit_pts: 10500
+  - parameter: dmg_obj
+    name: rh_gunship_dmg_tower_cap
+    hit_pts: 10500

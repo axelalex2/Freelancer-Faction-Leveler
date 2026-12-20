@@ -1,0 +1,57 @@
+ids:
+  name: 237008
+  info: 66508
+names:
+  display: Cavalier
+  engine: br_fighter_power01
+  hull: bf_hull
+  nick: br_fighter
+  package: bf_package
+config:
+  group_short: br
+  market_bases: [Br01_01_base, Br03_01_base, Br04_01_base, Br05_01_base]
+attributes:
+  add_equip: [M, CM, CD]
+  shield_type_long: fighter
+  shield_type_short: lf
+balances:
+  bats: 1.23
+  bots: 1.23
+  cargo: 1.14
+  energy_max: 1.35
+  energy_recovery: 1.35
+  gun_max_classes: 1
+  hit_pts: 1.25
+  price: 1.70
+  rank: 1.50
+  shield_max_class: 1
+  turret_max_classes: 0
+stats:
+  bats: 15
+  bots: 15
+  cargo: 30
+  drag_pitch: 15000
+  drag_roll: 15000
+  drag_yaw: 35000
+  energy_max: 2100
+  energy_recovery: 213
+  gun_max_classes: [5, 5, 4, 4]
+  hit_pts: 2100
+  inertia_pitch: 2800
+  inertia_roll: 2800
+  inertia_yaw: 1000
+  mass: 100
+  nudge_force: 30000
+  price: 22000
+  rank: 6
+  shield_max_class: 5
+  steering_pitch: 18000
+  steering_roll: 18000
+  steering_yaw: 58000
+  strafe_force: 20000
+  strafe_power_usage: 2
+  turret_max_classes: []
+wings:
+  - parameter: dmg_obj
+    name: br_fighter_dmg_tail_cap
+    hit_pts: 665

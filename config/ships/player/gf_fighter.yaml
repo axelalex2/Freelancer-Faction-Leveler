@@ -1,0 +1,60 @@
+ids:
+  name: 237015
+  info: 66527
+names:
+  display: Starflier
+  engine: ge_fighter_power01
+  hull: gf1_hull
+  nick: ge_fighter
+  package: gf1_package
+config:
+  group_short: cv1
+  market_bases: []
+attributes:
+  add_equip: [M, CM]
+  shield_type_long: fighter
+  shield_type_short: lf
+balances:
+  bats: 1.29
+  bots: 1.29
+  cargo: 1.19
+  energy_max: 1.37
+  energy_recovery: 1.37
+  gun_max_classes: 1
+  hit_pts: 1.35
+  price: 1.97
+  rank: 1.42
+  shield_max_class: 1
+  turret_max_classes: 0
+stats:
+  bats: 10
+  bots: 10
+  cargo: 20
+  drag_pitch: 15000
+  drag_roll: 15000
+  drag_yaw: 35000
+  energy_max: 1000
+  energy_recovery: 95
+  gun_max_classes: [2, 2, 3]
+  hit_pts: 1100
+  inertia_pitch: 3800
+  inertia_roll: 3800
+  inertia_yaw: 1000
+  mass: 100
+  nudge_force: 30000
+  price: 6000
+  rank: 0
+  shield_max_class: 3
+  steering_pitch: 25000
+  steering_roll: 25000
+  steering_yaw: 58000
+  strafe_force: 20000
+  strafe_power_usage: 2
+  turret_max_classes: []
+wings:
+  - parameter: dmg_obj
+    name: cv_dmg_port_wing01_cap
+    hit_pts: 138
+  - parameter: dmg_obj
+    name: cv_dmg_starboard_wing01_cap
+    hit_pts: 138
