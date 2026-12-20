@@ -1,6 +1,6 @@
 {% from 'templates/mod/ship/infocard/_macros.xml.jinja' import build_infocard_full, build_infocard_values %}
 
-{% macro mod_ship_infocard_stats(ship, ship_mod, option_id) %}
+{% macro mod_ship_infocard_stats(ship, ship_mod_stats, option_id) %}
 	<xmldata name="{{ ship.names.nick }}_{{ option_id }}_infocard_full">
 		<RDL>
 			<PUSH/>
@@ -13,6 +13,8 @@
 			<JUST loc="l"/>
 			<PARA/>
 			{{ build_infocard_full(ship_mod_stats) -}}
+			<TEXT>Additional Equipment: {{ ', '.join(ship.attributes.add_equip) }}</TEXT>
+			<PARA/>
 			<POP/>
 		</RDL>
 	</xmldata>
@@ -22,6 +24,8 @@
 			<PARA/>
 			<PARA/>
 			{{ build_infocard_values(ship_mod_stats) -}}
+			<TEXT>{{ ', '.join(ship.attributes.add_equip) }}</TEXT>
+			<PARA/>
 			<POP/>
 		</RDL>
 	</xmldata>
@@ -29,7 +33,7 @@
 	<data file="DATA\SHIPS\shiparch.ini" method="sectionmodify" options="{{ option_id }}">
 		<section>
 			[Ship]
-			ids_name = {{ ship.ids_name }}
+			ids_name = {{ ship.ids.name }}
 		</section>
 		<source>
 			ids_info = 0 ;GENERATEXMLRES({{ ship.names.nick }}_{{ option_id }}_infocard_full)

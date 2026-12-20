@@ -23,7 +23,7 @@
 		{{ mod_ship_wings(ship.wings, wings_mod_stats, option_id) }}
 		
 		{% if ship.ids.info3 is defined %}
-			{{ mod_ship_infocard_stats(shishipp_orig, ship_mod_stats, option_id) }}
+			{{ mod_ship_infocard_stats(ship, ship_mod_stats, option_id) }}
 		{% endif %}
 
 		{% if ship.config.market_bases is defined %}
