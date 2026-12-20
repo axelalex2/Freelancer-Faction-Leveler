@@ -3,9 +3,12 @@
 	{% do group_defaults.append(group.id ~ ':' ~ group.level_id) %}
 {% endfor %}
 
-<options default="{{ ','.join(group_defaults) }}">
+<options>
     {% for group in CONFIG.main.groups %}
         <option id="{{ group.id }}" name="{{ group.name }}">
+            {% set default_level = get_item_by(CONFIG.main.levels, 'id', group.level_id) %}
+            <item id="0" name="Default ({{ default_level.name }})">
+            </item>
             {% for level in CONFIG.main.levels %}
                 <item id="{{ level.id }}" name="{{ level.name }}">
                 </item>
