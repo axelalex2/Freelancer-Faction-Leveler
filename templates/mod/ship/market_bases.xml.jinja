@@ -1,0 +1,19 @@
+{% macro mod_ship_market_bases(market_bases, ship_orig, ship_mod, option_id) %}
+    {% set selling_bases = market_bases[ship_orig.marketgood_name] | default([]) %}
+    {% if selling_bases != [] %}
+        <data file="DATA\EQUIPMENT\market_ships.ini" method="sectionreplace" options="{{ option_id }}">
+            {% for base in selling_bases %}
+            <section>
+                [BaseGood]
+                base = {{ base }}
+            </section>
+            <dest>
+                marketgood = {{ ship_orig.marketgood_name }}, {{ ship_orig.rank }}, -1, 1, 1, 0, 1, 1
+            </dest>
+            <source>
+                marketgood = {{ ship_mod.marketgood_name }}, {{ ship_mod.rank }}, -1, 1, 1, 0, 1, 1
+            </source>
+            {% endfor %}
+        </data>
+    {% endif %}
+{% endmacro %}

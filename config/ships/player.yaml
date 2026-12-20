@@ -34,11 +34,6 @@ attributes:
 #      - equip = npc_shield01_mark<str(<shield_class>).rjust(2, '0')>, HpShield01
 #      - equip = npc_shield02_mark<str(<shield_class>).rjust(2, '0')>, HpShield01
 #      - equip = npc_shield03_mark<str(<shield_class>).rjust(2, '0')>, HpShield01
-#  - file: DATA\EQUIPMENT\market_ships.ini
-#    section: BaseGood
-#    match: exact
-#    stats:
-#      - marketgood = <marketgood_name>, <rank>, -1, 1, 1, 0, 1, 1
   - file: DATA\EQUIPMENT\misc_equip.ini
     section: Power
     with: nickname = <engine_nickname>
@@ -55,7 +50,7 @@ attributes:
       - hold_size = <cargo>
       - nanobot_limit = <bots>
       - shield_battery_limit = <bats>
-bases:
+market_bases:
   be_package: [Br01_03_base, Br03_03_base, Br04_03_base, Br05_04_base]
   bf_package: [Br01_01_base, Br03_01_base, Br04_01_base, Br05_01_base]
   bfr_package: [Br01_01_base, Br03_01_base, Br04_01_base]

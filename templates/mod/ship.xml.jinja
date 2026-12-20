@@ -2,6 +2,7 @@
 	{% from 'templates/mod/any/attributes.xml.jinja' import mod_any_attributes %}
 	{% from 'templates/mod/ship/equip_levels.xml.jinja' import mod_ship_equip_levels %}
 	{% from 'templates/mod/ship/infocard/stats.xml.jinja' import mod_ship_infocard_stats %}
+	{% from 'templates/mod/ship/market_bases.xml.jinja' import mod_ship_market_bases %}
 	{% from 'templates/mod/ship/wings.xml.jinja' import mod_ship_wings %}
 
 	{% set balances = get_item_by(STATS.ships[config_name].balances, 'nickname', ship_nickname) %}
@@ -22,8 +23,10 @@
 		{{ mod_any_attributes(CONFIG.ships[config_name], ship_orig, ship_mod, option_id) }}
 		{{ mod_ship_equip_levels(ship_orig, ship_mod, option_id) }}
 		{{ mod_ship_wings(wings_orig, wings_mod, option_id) }}
+		
 		{% if config_name == 'player' %}
 			{{ mod_ship_infocard_stats(ship_orig, ship_mod, option_id) }}
+			{{ mod_ship_market_bases(CONFIG.ships[config_name].market_bases, ship_orig, ship_mod, option_id) }}
 		{% endif %}
 	{% endfor %}
 {% endmacro %}
