@@ -28,16 +28,16 @@ def render_xml_script(config, stats):
 config = {
     'main': compile.yaml.get_yaml_from_file('config/main.yaml'),
     'ships': {
-        'gunboats': compile.yaml.get_yaml_from_file('config/ships/gunboats.yaml'),
+        'npc': compile.yaml.get_yaml_from_file('config/ships/npc.yaml'),
         'player':   compile.yaml.get_yaml_from_file('config/ships/player.yaml'),
     },
 }
 stats = {
     'ships': {
-        'gunboats': {
-            'balances': compile.csv.get_csv_from_file('stats/ships/gunboats/balances.csv'),
-            'original': compile.csv.get_csv_from_file('stats/ships/gunboats/original.csv'),
-            'wings':    compile.csv.get_csv_from_file('stats/ships/gunboats/wings.csv'),
+        'npc': {
+            'balances': compile.csv.get_csv_from_file('stats/ships/npc/balances.csv'),
+            'original': compile.csv.get_csv_from_file('stats/ships/npc/original.csv'),
+            'wings':    compile.csv.get_csv_from_file('stats/ships/npc/wings.csv'),
         },
         'player': {
             'balances': compile.csv.get_csv_from_file('stats/ships/player/balances.csv'),
