@@ -22,10 +22,10 @@ Full builds of the mod can be found [here](https://github.com/axelalex2/Freelanc
 - Nomad Fighters & all Gunboats
     - Armor
 
-Standard ship equipment when buying and NPCs ship stats (not Weapons) adjust accordingly.
-
 Not yet supported:
 - Weapons
+- Standard ship equipment when buying
+- NPCs ship stats (not Weapons) adjust accordingly.
 
 Not (yet) included:
 - Ship handling
