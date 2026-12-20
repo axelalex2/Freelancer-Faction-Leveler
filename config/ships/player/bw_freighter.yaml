@@ -7,7 +7,7 @@ names:
   engine: bw_freighter_power01
   hull: bwfr_hull
   nick: bw_freighter
-  package: bwf_package
+  package: bwfr_package
 config:
   group_short: bw
   market_bases: [Iw03_02_base]
