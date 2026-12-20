@@ -1,44 +1,44 @@
-{% macro _mod_any_attributes_section_exact(attr_mod, item_orig, item_mod, option_id) %}
-	<data file="{{ attr_mod.file }}" method="sectionreplace" numTimes="0" options="{{ option_id }}">
+{% macro _mod_any_attributes_section_exact(config_attr, item, item_mod_stats, option_id) %}
+	<data file="{{ config_attr.file }}" method="sectionreplace" numTimes="0" options="{{ option_id }}">
 		<section>
-			[{{ attr_mod.section }}]
-			{% if attr_mod.with is defined %}
-				{{ attr_mod.with | fill_placeholders(item_orig) }}
+			[{{ config_attr.section }}]
+			{% if config_attr.with is defined %}
+				{{ config_attr.with | fill_placeholders(item.ids) | fill_placeholders(item.names) }}
 			{% endif %}
 		</section>
-		{% for stat in attr_mod.stats %}
+		{% for stat in config_attr.stats %}
 			<dest>
-				{{ stat | fill_placeholders(item_orig) }}
+				{{ stat | fill_placeholders(item.stats) }}
 			</dest>
 			<source>
-				{{ stat | fill_placeholders(item_mod) }}
+				{{ stat | fill_placeholders(item_mod_stats) }}
 			</source>
 		{% endfor %}
 	</data>
 {% endmacro %}
 
-{% macro _mod_any_attributes_section_simple(attr_mod, item_orig, item_mod, option_id) %}
-	<data file="{{ attr_mod.file }}" method="sectionmodify" options="{{ option_id }}">
+{% macro _mod_any_attributes_section_simple(config_attr, item, item_mod_stats, option_id) %}
+	<data file="{{ config_attr.file }}" method="sectionmodify" options="{{ option_id }}">
 		<section>
-			[{{ attr_mod.section }}]
-			{{ attr_mod.with | fill_placeholders(item_orig) }}
+			[{{ config_attr.section }}]
+			{{ config_attr.with | fill_placeholders(item.ids) | fill_placeholders(item.names) }}
 		</section>
 		<source>
-			{% for stat in attr_mod.stats %}
-				{{ stat | fill_placeholders(item_mod) }}
+			{% for stat in config_attr.stats %}
+				{{ stat | fill_placeholders(item_mod_stats) }}
 			{% endfor %}
 		</source>
 	</data>
 {% endmacro %}
 
-{% macro mod_any_attributes(config, item_orig, item_mod, option_id) %}
-	{% for attr_mod in config.attributes %}
-		{% if attr_mod.match == 'simple' %}
-			{{ _mod_any_attributes_section_simple(attr_mod, item_orig, item_mod, option_id) }}
-		{% elif attr_mod.match == 'exact' %}
-			{{ _mod_any_attributes_section_exact(attr_mod, item_orig, item_mod, option_id) }}
+{% macro mod_any_attributes(config_item_main, item, item_mod_stats_stats, option_id) %}
+	{% for config_attr in config_item_main.attributes %}
+		{% if config_attr.match == 'simple' %}
+			{{ _mod_any_attributes_section_simple(config_attr, item, item_mod_stats_stats, option_id) }}
+		{% elif config_attr.match == 'exact' %}
+			{{ _mod_any_attributes_section_exact(config_attr, item, item_mod_stats_stats, option_id) }}
 		{% else %}
-			<!-- ERROR attribute match mode "{{ attr_mod.match }}" is unhandled -->
+			<!-- ERROR attribute match mode "{{ config_attr.match }}" is unhandled -->
 		{% endif %}
 	{% endfor %}
 {% endmacro %}

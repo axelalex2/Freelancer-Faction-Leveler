@@ -4,12 +4,9 @@
 
 {% include 'templates/mod/ship/infocard/parameters.xml.jinja' %}
 
-{% for config_name in CONFIG.ships.keys() %}
-	{% for group_short, group_ship_nicks in CONFIG.ships[config_name].groups.items() %}
-		{% set group = get_item_by(CONFIG.main.groups, 'short', group_short) %}
-		{% for ship_nickname in group_ship_nicks %}
-			{{ mod_ship(config_name, group, ship_nickname) }}
-		{% endfor %}
+{% for ship_category, ship_configs in ITEMS.ships.items() %}
+	{% for ship in ship_configs.values() %}
+		{{ mod_ship(CONFIG.ships[ship_category], ship) }}
 	{% endfor %}
 {% endfor %}
 </script>

@@ -3,7 +3,7 @@
 		<data file="DATA\SHIPS\shiparch.ini" method="sectionmodify" options="{{ option_id }}">
 			<section>
 				[CollisionGroup]
-				{{ 'group_' if wing_orig.is_group == '1' }}dmg_obj = {{ wing_orig.dmg_obj }}
+				{{ wing_orig.parameter }} = {{ wing_orig.name }}
 				hit_pts = {{ wing_orig.hit_pts }}
 			</section>
 			<source>

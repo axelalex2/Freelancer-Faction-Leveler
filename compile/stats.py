@@ -46,21 +46,21 @@ def _fit_in_range(stat_mod, range):
     return max(range[0], min(stat_mod, range[1]))
 # def _fit_in_range()
 
-def calc_stat(mod, item_orig, level_orig, balances, level_mod) -> dict:
-    item_mod = copy.deepcopy(item_orig)
+def calc_stat(mod, item_stats, level_orig, balances, level_mod) -> dict:
+    item_mod_stats = copy.deepcopy(item_stats)
     steps = level_mod['strength'] - level_orig['strength']
     for stat_name, prog_style in mod['stats']['factors'].items():
-        if stat_name not in item_orig:
+        if stat_name not in item_stats or stat_name not in balances:
             continue
         
-        stat_mod = _calc_stat_mod(item_orig[stat_name], balances[stat_name], prog_style, steps)
-        item_mod[stat_name] = _fit_in_range(stat_mod, mod['stats']['ranges'][stat_name])
+        stat_mod = _calc_stat_mod(item_stats[stat_name], balances[stat_name], prog_style, steps)
+        item_mod_stats[stat_name] = _fit_in_range(stat_mod, mod['stats']['ranges'][stat_name])
 
-    return item_mod
+    return item_mod_stats
 # def calc_stat()
 
-def calc_stats(mod, items_orig, level_orig, balances, level_mod) -> list[dict]:
-    return [calc_stat(mod, item_orig, level_orig, balances, level_mod) for item_orig in items_orig]
+def calc_stats(mod, items_stats, level_orig, balances, level_mod) -> list[dict]:
+    return [calc_stat(mod, item_stats, level_orig, balances, level_mod) for item_stats in items_stats]
 
 def fill_placeholders(stat: str, item_stats: dict) -> str:
     matches: list[str] = re.findall('<[^>]*<[^<]+>[^<]*>', stat)

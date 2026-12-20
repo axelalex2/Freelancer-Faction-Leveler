@@ -1,17 +1,15 @@
-import compile.csv
 import compile.jinja
-import compile.stats
 import compile.yaml
 from datetime import datetime
 import re
 
-def render_xml_script(config, stats):
+def render_xml_script(config, items):
     today = datetime.today()
     today_long = today.strftime('%Y-%m-%d %H:%M:%S.%f')
 
     variables = {
         'CONFIG': config,
-        'STATS': stats,
+        'ITEMS': items,
         'TODAY_LONG': today_long,
     }
 
@@ -28,25 +26,15 @@ def render_xml_script(config, stats):
 config = {
     'main': compile.yaml.get_yaml_from_file('config/main.yaml'),
     'ships': {
-        'npc': compile.yaml.get_yaml_from_file('config/ships/npc.yaml'),
-        'player':   compile.yaml.get_yaml_from_file('config/ships/player.yaml'),
+        'npc':    compile.yaml.get_yaml_from_file('config/ships/npc.yaml'),
+        'player': compile.yaml.get_yaml_from_file('config/ships/player.yaml'),
     },
 }
-stats = {
+items = {
     'ships': {
-        'npc': {
-            'balances': compile.csv.get_csv_from_file('stats/ships/npc/balances.csv'),
-            'original': compile.csv.get_csv_from_file('stats/ships/npc/original.csv'),
-            'wings':    compile.csv.get_csv_from_file('stats/ships/npc/wings.csv'),
-        },
-        'player': {
-            'balances': compile.csv.get_csv_from_file('stats/ships/player/balances.csv'),
-            'original': compile.csv.get_csv_from_file('stats/ships/player/original.csv'),
-            'wings':    compile.csv.get_csv_from_file('stats/ships/player/wings.csv'),
-        },
-    }
+        'npc':    compile.yaml.get_yamls_from_folder('config/ships/npc/'),
+        'player': compile.yaml.get_yamls_from_folder('config/ships/player/'),
+    },
 }
 
-stats['ships']['player']['original'] = compile.stats.apply_stat_types(config['ships']['player'], stats['ships']['player']['original'])
-
-render_xml_script(config, stats)
+render_xml_script(config, items)

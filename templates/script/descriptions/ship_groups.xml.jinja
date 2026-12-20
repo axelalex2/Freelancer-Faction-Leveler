@@ -1,10 +1,10 @@
 {% for group in CONFIG.main.groups %}
 	{% set group_ship_names = [] %}
-	{% for config_name in CONFIG.ships.keys() %}
-		{% set group_ship_nicks = CONFIG.ships[config_name].groups[group.short] %}
-		{% for ship_nickname in group_ship_nicks %}
-			{% set ship = get_item_by(STATS.ships[config_name].original, 'nickname', ship_nickname) %}
-			{% do group_ship_names.append(ship.display_name) %}
+	{% for ship_configs in ITEMS.ships.values() %}
+		{% for ship in ship_configs.values() %}
+			{% if ship.config.group_short == group.short %}
+				{% do group_ship_names.append(ship.names.display) %}
+			{% endif %}
 		{% endfor %}
 	{% endfor %}
 	{% do group_ship_names.sort() %}
