@@ -1,0 +1,61 @@
+ids:
+  name: 237053
+  info: 66604
+  info3: 66606
+names:
+  display: Humpback
+  engine: rh_freighter_power01
+  hull: rfr_hull
+  nick: rh_freighter
+  package: rfr_package
+config:
+  group_short: rh
+  market_bases: [Bw10_01_base, Rh01_01_base, Rh02_01_base, Rh03_01_base, Rh04_01_base]
+attributes:
+  add_equip: [M, CM]
+  shield_type_long: freighter
+  shield_type_short: fr
+balances:
+  bats: 1.20
+  bots: 1.20
+  cargo: 1.20
+  energy_max: 1.20
+  energy_recovery: 1.20
+  gun_max_classes: 1
+  hit_pts: 1.30
+  price: 1.80
+  rank: 1.35
+  shield_max_class: 1
+  turret_max_classes: 1
+stats:
+  bats: 33
+  bots: 33
+  cargo: 250
+  drag_pitch: 60000
+  drag_roll: 60000
+  drag_yaw: 60000
+  energy_max: 4700
+  energy_recovery: 465
+  gun_max_classes: [7, 7]
+  hit_pts: 5800
+  inertia_pitch: 16800
+  inertia_roll: 16800
+  inertia_yaw: 16800
+  mass: 300
+  nudge_force: 30000
+  price: 152000
+  rank: 20
+  shield_max_class: 7
+  steering_pitch: 24000
+  steering_roll: 24000
+  steering_yaw: 104000
+  strafe_force: 20000
+  strafe_power_usage: 2
+  turret_max_classes: [6, 7, 7, 7, 6, 6]
+wings:
+  - parameter: dmg_obj
+    name: rh_freighter_dmg_port_side_panel_cap
+    hit_pts: 967
+  - parameter: dmg_obj
+    name: rh_freighter_dmg_starboard_side_panel_cap
+    hit_pts: 967

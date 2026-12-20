@@ -1,0 +1,55 @@
+ids:
+  name: 237044
+  info: 66585
+  info3: 66587
+names:
+  display: Wolfhound
+  engine: pi_elite_power01
+  hull: pe_hull
+  nick: pi_elite
+  package: pe_package
+config:
+  group_short: pi
+  market_bases: [Br05_05_base, Iw04_02_base]
+attributes:
+  add_equip: [M, CM, CD/T]
+  shield_type_long: elite
+  shield_type_short: hf
+balances:
+  bats: 1.30
+  bots: 1.30
+  cargo: 1.20
+  energy_max: 1.40
+  energy_recovery: 1.40
+  gun_max_classes: 1
+  hit_pts: 1.40
+  price: 1.80
+  rank: 1.36
+  shield_max_class: 1
+  turret_max_classes: 1
+stats:
+  bats: 26
+  bots: 26
+  cargo: 40
+  drag_pitch: 41000
+  drag_roll: 41000
+  drag_yaw: 141000
+  energy_max: 3400
+  energy_recovery: 345
+  gun_max_classes: [5, 5, 6, 6, 6]
+  hit_pts: 3600
+  inertia_pitch: 8400
+  inertia_roll: 8400
+  inertia_yaw: 8400
+  mass: 150
+  nudge_force: 30000
+  price: 63200
+  rank: 13
+  shield_max_class: 6
+  steering_pitch: 43000
+  steering_roll: 43000
+  steering_yaw: 230000
+  strafe_force: 20000
+  strafe_power_usage: 2
+  turret_max_classes: [6]
+wings: []

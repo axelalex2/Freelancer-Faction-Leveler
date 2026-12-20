@@ -25,7 +25,7 @@ Full builds of the mod can be found [here](https://github.com/axelalex2/Freelanc
 Not yet supported:
 - Weapons
 - Standard ship equipment when buying
-- NPCs ship stats (not Weapons) adjust accordingly.
+- NPCs ship stats (not Weapons) adjust accordingly
 
 Not (yet) included:
 - Ship handling
@@ -44,17 +44,16 @@ Known Issues:
 
 ## Repo Structure
 
-| file/folder     | description                                                 |
-|-----------------|-------------------------------------------------------------|
-| `build/`        | output folder of `script.xml`                               |
-| `compile/`      | python backend to build the `script.xml`                    |
-| `config/`       | holds config yamls define levels, groups and INI attributes |
-| `ini_original/` | original & readable FL-INIs, relevant for this mod          |
-| `stats/`        | CSV files defining the original and rebalance stats         |
-| `templates/`    | jinja2 template files used to generate `script.xml`         |
-| `tests/`        | tests for the python backend                                |
-| `tools/`        | python scripts to collect data from FL-INIs quickly         |
-| `compile.py`    | main script to build `script.xml`                           |
+| file/folder     | description                                                   |
+|-----------------|---------------------------------------------------------------|
+| `build/`        | output folder of `script.xml`                                 |
+| `compile/`      | python backend to build the `script.xml`                      |
+| `config/`       | holds config yamls define levels, groups, ship stats and more |
+| `ini_original/` | original & readable FL-INIs, relevant for this mod            |
+| `templates/`    | jinja2 template files used to generate `script.xml`           |
+| `tests/`        | tests for the python backend                                  |
+| `tools/`        | python scripts to collect data from FL-INIs quickly           |
+| `compile.py`    | main script to build `script.xml`                             |
 
 The `config/main.yaml` defines:
 - strength levels
@@ -78,7 +77,7 @@ so they received the `list[int]` type.
 Supported types are defined in the function `compile.stats._apply_stat_type()`.
 
 If you want to balance the ships yourself,
-you can edit the `balances.csv` files in the `stats/*` folders.
+you can edit the ship config yamls in the `config/ships/*` folders.
 
 ## Building
 

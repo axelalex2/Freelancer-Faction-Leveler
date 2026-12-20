@@ -1,0 +1,67 @@
+ids:
+  name: 237003
+  info: 66494
+  info3: 66496
+names:
+  display: Hammerhead
+  engine: bh_elite2_power01
+  hull: bhe2_hull
+  nick: bh_elite2
+  package: bhe2_package
+config:
+  group_short: bh
+  market_bases: [Bw03_01_base]
+attributes:
+  add_equip: [M, CM, CD/T]
+  shield_type_long: elite
+  shield_type_short: hf
+balances:
+  bats: 1.25
+  bots: 1.25
+  cargo: 1.90
+  energy_max: 1.30
+  energy_recovery: 1.30
+  gun_max_classes: 1
+  hit_pts: 1.33
+  price: 1.70
+  rank: 1.21
+  shield_max_class: 1
+  turret_max_classes: 1
+stats:
+  bats: 49
+  bots: 49
+  cargo: 70
+  drag_pitch: 41000
+  drag_roll: 41000
+  drag_yaw: 141000
+  energy_max: 7400
+  energy_recovery: 750
+  gun_max_classes: [9, 9, 9, 9, 8, 8]
+  hit_pts: 7900
+  inertia_pitch: 8400
+  inertia_roll: 8400
+  inertia_yaw: 8400
+  mass: 150
+  nudge_force: 30000
+  price: 298000
+  rank: 26
+  shield_max_class: 6
+  steering_pitch: 55000
+  steering_roll: 55000
+  steering_yaw: 143000
+  strafe_force: 20000
+  strafe_power_usage: 2
+  turret_max_classes: [9]
+wings:
+  - parameter: dmg_obj
+    name: bh_fighter_dmg_btmfin_cap
+    hit_pts: 1975
+  - parameter: dmg_obj
+    name: bh_fighter_dmg_port_wing_cap
+    hit_pts: 1317
+  - parameter: dmg_obj
+    name: bh_fighter_dmg_star_wing_cap
+    hit_pts: 1317
+  - parameter: dmg_obj
+    name: bh_fighter_dmg_topfin_cap
+    hit_pts: 494

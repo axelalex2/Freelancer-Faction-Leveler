@@ -1,0 +1,61 @@
+ids:
+  name: 237029
+  info: 66561
+  info3: 66563
+names:
+  display: Drone
+  engine: ku_freighter_power01
+  hull: kfr_hull
+  nick: ku_freighter
+  package: kfr_package
+config:
+  group_short: ku
+  market_bases: [Ku01_01_base, Ku02_04_base]
+attributes:
+  add_equip: [M, CM]
+  shield_type_long: freighter
+  shield_type_short: fr
+balances:
+  bats: 1.30
+  bots: 1.30
+  cargo: 1.32
+  energy_max: 1.20
+  energy_recovery: 1.20
+  gun_max_classes: 1
+  hit_pts: 1.40
+  price: 1.95
+  rank: 1.56
+  shield_max_class: 1
+  turret_max_classes: 1
+stats:
+  bats: 23
+  bots: 23
+  cargo: 175
+  drag_pitch: 60000
+  drag_roll: 60000
+  drag_yaw: 60000
+  energy_max: 2700
+  energy_recovery: 265
+  gun_max_classes: [6, 6]
+  hit_pts: 3600
+  inertia_pitch: 16800
+  inertia_roll: 16800
+  inertia_yaw: 16800
+  mass: 300
+  nudge_force: 30000
+  price: 53400
+  rank: 10
+  shield_max_class: 6
+  steering_pitch: 54000
+  steering_roll: 54000
+  steering_yaw: 104000
+  strafe_force: 20000
+  strafe_power_usage: 2
+  turret_max_classes: [6, 6, 6, 5, 5, 5]
+wings:
+  - parameter: dmg_obj
+    name: ku_freighter_dmg_port_wing_cap
+    hit_pts: 450
+  - parameter: dmg_obj
+    name: ku_freighter_dmg_starboard_wing_cap
+    hit_pts: 450

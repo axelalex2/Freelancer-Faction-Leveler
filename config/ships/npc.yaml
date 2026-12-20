@@ -14,7 +14,7 @@ groups:
 attributes:
   - file: DATA\SHIPS\shiparch.ini
     section: Ship
-    with: nickname = <nickname>
+    with: nickname = <nick>
     match: simple
     stats:
       - hit_pts = <hit_pts>

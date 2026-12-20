@@ -1,8 +1,8 @@
 INFOCARD_PARAMETERS_FN = {
     '# Guns/Turrets':
-        lambda s: '/'.join([str(len(s[p])) for p in ['gun_classes', 'turret_classes']]),
+        lambda s: '/'.join([str(len(s[p])) for p in ['gun_max_classes', 'turret_max_classes']]),
     'Max. Class Guns/Turrets/Shield':
-        lambda s: '/'.join([str(max(s[p])) if s[p] else '-' for p in ['gun_classes', 'turret_classes']] + [str(s['shield_class'])]),
+        lambda s: '/'.join([str(max(s[p])) if s[p] else '-' for p in ['gun_max_classes', 'turret_max_classes']] + [str(s['shield_max_class'])]),
     'Armor':
         lambda s: s['hit_pts'],
     'Max. Nanobots/Batteries':
@@ -11,8 +11,6 @@ INFOCARD_PARAMETERS_FN = {
         lambda s: f'{s['energy_max']} (+ {s['energy_recovery']}/s)',
     'Cargo Space':
         lambda s: s['cargo'],
-    'Additional Equipment':
-        lambda s: s['add_equip'],
 }
 
 def get_infocard_items(s: dict) -> list[tuple[str, str]]:

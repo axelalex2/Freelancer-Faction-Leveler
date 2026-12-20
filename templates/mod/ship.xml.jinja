@@ -1,32 +1,33 @@
-{% macro mod_ship(config_name, group, ship_nickname) %}
+{% macro mod_ship(config_ship_main, ship) %}
 	{% from 'templates/mod/any/attributes.xml.jinja' import mod_any_attributes %}
 	{% from 'templates/mod/ship/equip_levels.xml.jinja' import mod_ship_equip_levels %}
 	{% from 'templates/mod/ship/infocard/stats.xml.jinja' import mod_ship_infocard_stats %}
 	{% from 'templates/mod/ship/market_bases.xml.jinja' import mod_ship_market_bases %}
 	{% from 'templates/mod/ship/wings.xml.jinja' import mod_ship_wings %}
 
-	{% set balances = get_item_by(STATS.ships[config_name].balances, 'nickname', ship_nickname) %}
+	{% set group = get_item_by(CONFIG.main.groups, 'short', ship.config.group_short) %}
 	{% set level_orig = get_item_by(CONFIG.main.levels, 'id', group.level_id) %}
-	{% set ship_orig = get_item_by(STATS.ships[config_name].original, 'nickname', ship_nickname) %}
-	{% set wings_orig = get_items_by(STATS.ships[config_name].wings, 'nickname', ship_nickname) %}
 
 	{% for level_mod in CONFIG.main.levels %}
 		{% if level_mod == level_orig %}
 			{% continue %}
 		{% endif %}
 
-		{% set ship_mod = calc_stat(CONFIG.ships[config_name], ship_orig, level_orig, balances, level_mod) %}
-		{% set wings_mod = calc_stats(CONFIG.ships[config_name], wings_orig, level_orig, balances, level_mod) %}
+		{% set ship_mod_stats = calc_stat(config_ship_main, ship.stats, level_orig, ship.balances, level_mod) %}
+		{% set wings_mod_stats = calc_stats(config_ship_main, ship.wings, level_orig, ship.balances, level_mod) %}
 		{% set option_id = group.id ~ ':' ~ level_mod.id %}
 
-		<!-- {{ ship_orig.display_name }} - {{ level_mod.name }} -->
-		{{ mod_any_attributes(CONFIG.ships[config_name], ship_orig, ship_mod, option_id) }}
-		{{ mod_ship_equip_levels(ship_orig, ship_mod, option_id) }}
-		{{ mod_ship_wings(wings_orig, wings_mod, option_id) }}
+		<!-- {{ ship.names.display }} - {{ level_mod.name }} -->
+		{{ mod_any_attributes(config_ship_main, ship, ship_mod_stats, option_id) }}
+		{{ mod_ship_equip_levels(ship, ship_mod_stats, option_id) }}
+		{{ mod_ship_wings(ship.wings, wings_mod_stats, option_id) }}
 		
-		{% if config_name == 'player' %}
-			{{ mod_ship_infocard_stats(ship_orig, ship_mod, option_id) }}
-			{{ mod_ship_market_bases(CONFIG.ships[config_name].market_bases, ship_orig, ship_mod, option_id) }}
+		{% if ship.ids.info3 is defined %}
+			{{ mod_ship_infocard_stats(ship, ship_mod_stats, option_id) }}
+		{% endif %}
+
+		{% if ship.config.market_bases is defined %}
+			{{ mod_ship_market_bases(ship, ship_mod_stats, option_id) }}
 		{% endif %}
 	{% endfor %}
 {% endmacro %}
