@@ -1,74 +1,75 @@
-ids:
-  name: 237021
-  info: 66542
-  info3: 66544
-names:
-  display: Titan
-  engine: co_elite2_power01
-  hull: coe2_hull
-  nick: co_elite2
-  package: coe2_package
-config:
+mod:
   group_short: co
+  balances:
+    bats: 1.26
+    bots: 1.26
+    cargo: 1.13
+    energy_max: 1.30
+    energy_recovery: 1.30
+    gun_max_classes: 1
+    hit_pts: 1.34
+    price: 1.69
+    rank: 1.20
+    shield_max_class: 1
+    turret_max_classes: 1
+original:
+  ids:
+    name: 237021
+    info: 66542
+    info3: 66544
+  names:
+    display: Titan
+    engine: co_elite2_power01
+    hull: coe2_hull
+    nick: co_elite2
+    package: coe2_package
+  attributes:
+    add_equip: [M, CM, CD/T]
+    shield_type_long: elite
+    shield_type_short: hf
+  default_equip:
+    shield: shield01_mark08_hf
+  loadouts:
+    - name: fc_c_co_elite2_loadout01
+      shield: npc_shield03_mark10
+    - name: fc_c_co_elite2_loadout02
+      shield: npc_shield03_mark10
   market_bases: [Ew03_01_base, Hi02_01_base]
-attributes:
-  add_equip: [M, CM, CD/T]
-  shield_type_long: elite
-  shield_type_short: hf
-balances:
-  bats: 1.26
-  bots: 1.26
-  cargo: 1.13
-  energy_max: 1.30
-  energy_recovery: 1.30
-  gun_max_classes: 1
-  hit_pts: 1.34
-  price: 1.69
-  rank: 1.20
-  shield_max_class: 1
-  turret_max_classes: 1
-default_equip:
-  shield: shield01_mark08_hf
-loadouts:
-  - name: fc_c_co_elite2_loadout01
-    shield: npc_shield03_mark10
-  - name: fc_c_co_elite2_loadout02
-    shield: npc_shield03_mark10
-stats:
-  bats: 71
-  bots: 71
-  cargo: 70
-  drag_pitch: 41000
-  drag_roll: 41000
-  drag_yaw: 141000
-  energy_max: 11900
-  energy_recovery: 1190
-  gun_max_classes: [10, 10, 10, 10, 9, 9]
-  hit_pts: 12600
-  inertia_pitch: 8400
-  inertia_roll: 8400
-  inertia_yaw: 8400
-  mass: 150
-  nudge_force: 30000
-  price: 658000
-  rank: 32
-  shield_max_class: 10
-  steering_pitch: 43000
-  steering_roll: 43000
-  steering_yaw: 143000
-  strafe_force: 20000
-  strafe_power_usage: 2
-  turret_max_classes: [10]
-wings:
-  - parameter: dmg_obj
-    name: corsair_btm_fin_cap
-    hit_pts: 788
-  - parameter: dmg_obj
-    name: corsair_dmg_port_heavywing_cap
-    hit_pts: 3150
-  - parameter: dmg_obj
-    name: corsair_dmg_star_heavywing_cap
-    hit_pts: 3150
-  - parameter: dmg_obj
-    name: corsair_top_fin_cap
-    hit_pts: 3990
+  stats:
+    bats: 71
+    bots: 71
+    cargo: 70
+    drag_pitch: 41000
+    drag_roll: 41000
+    drag_yaw: 141000
+    energy_max: 11900
+    energy_recovery: 1190
+    gun_max_classes: [10, 10, 10, 10, 9, 9]
+    hit_pts: 12600
+    inertia_pitch: 8400
+    inertia_roll: 8400
+    inertia_yaw: 8400
+    mass: 150
+    nudge_force: 30000
+    price: 658000
+    rank: 32
+    shield_max_class: 10
+    steering_pitch: 43000
+    steering_roll: 43000
+    steering_yaw: 143000
+    strafe_force: 20000
+    strafe_power_usage: 2
+    turret_max_classes: [10]
+  wings:
+    - parameter: dmg_obj
+      name: corsair_btm_fin_cap
+      hit_pts: 788
+    - parameter: dmg_obj
+      name: corsair_dmg_port_heavywing_cap
+      hit_pts: 3150
+    - parameter: dmg_obj
+      name: corsair_dmg_star_heavywing_cap
+      hit_pts: 3150
+    - parameter: dmg_obj
+      name: corsair_top_fin_cap
+      hit_pts: 3990

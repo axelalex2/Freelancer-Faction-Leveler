@@ -1,109 +1,110 @@
-ids:
-  name: 237033
-  info: 66567
-  info3: 66569
-names:
-  display: Defender
-  engine: li_elite_power01
-  hull: le_hull
-  nick: li_elite
-  package: le_package
-config:
+mod:
   group_short: li
+  balances:
+    bats: 1.30
+    bots: 1.30
+    cargo: 1.14
+    energy_max: 1.40
+    energy_recovery: 1.40
+    gun_max_classes: 1
+    hit_pts: 1.40
+    price: 2.10
+    rank: 1.81
+    shield_max_class: 1
+    turret_max_classes: 1
+original:
+  ids:
+    name: 237033
+    info: 66567
+    info3: 66569
+  names:
+    display: Defender
+    engine: li_elite_power01
+    hull: le_hull
+    nick: li_elite
+    package: le_package
+  attributes:
+    add_equip: [M, CM, CD/T]
+    shield_type_long: elite
+    shield_type_short: hf
+  default_equip:
+    shield: shield01_mark02_hf
+  loadouts:
+    - name: li_n_li_elite_loadout01
+      shield: npc_shield01_mark03
+    - name: li_n_li_elite_loadout02
+      shield: npc_shield01_mark04
+    - name: li_n_li_elite_loadout03
+      shield: npc_shield01_mark06
+#    - name: SETSCENE_M03_Navy_Fighter
+#      shield: npc_shield01_mark05
+#    - name: MSN01a_Liberty_Cruiser_Escort
+#      shield: npc_shield01_mark01
+#    - name: MSN01b_Liberty_Heavy
+#      shield: npc_shield01_mark01
+#    - name: MSN01b_Liberty_Bomber
+#      shield: npc_shield01_mark01
+#    - name: MSN03_Liberty_Cruiser_Escort
+#      shield: npc_shield01_mark02
+#    - name: MSN04_King
+#      shield: shield01_mark02_hf
+#    - name: MSN04_Kings_Escort
+#      shield: shield01_mark02_hf
+#    - name: MSN04_Nomad_Liberty_Heavy_Fighter_Aggressor
+#      shield: npc_shield01_mark04
+#    - name: MSN04_Nomad_Liberty_Heavy_Fighter_Pursuer
+#      shield: npc_shield01_mark04
+#    - name: MSN04_Nomad_Liberty_Heavy_Fighter_Station_Attacker
+#      shield: npc_shield01_mark04
+#    - name: MSN04_Liberty_Navy_Heavy_Fighter_Easy
+#      shield: npc_shield01_mark02
+#    - name: MSN04_Liberty_Navy_Heavy_Fighter_Medium
+#      shield: npc_shield01_mark02
+#    - name: MSN04_Liberty_Navy_Heavy_Fighter_Difficult
+#      shield: npc_shield01_mark03
+#    - name: MSN11_Liberty_Heavy_Fighter
+#      shield: npc_shield01_mark06
+#    - name: MSN11_Nomad_Liberty_Heavy_Fighter
+#      shield: npc_shield01_mark06
+#    - name: MSN11_Nomad_Liberty_Heavy_Fighter_Ace
+#      shield: npc_shield01_mark06
+#    - name: MSN11_Nomad_Liberty_Heavy_Fighter_Leader
+#      shield: npc_shield01_mark06
+#    - name: MSN11_Nomad_Liberty_Heavy_Fighter_Prototype
+#      shield: npc_shield01_mark06
   market_bases: [Li01_03_base, Li02_03_base, Li03_02_base, Li04_03_base]
-attributes:
-  add_equip: [M, CM, CD/T]
-  shield_type_long: elite
-  shield_type_short: hf
-balances:
-  bats: 1.30
-  bots: 1.30
-  cargo: 1.14
-  energy_max: 1.40
-  energy_recovery: 1.40
-  gun_max_classes: 1
-  hit_pts: 1.40
-  price: 2.10
-  rank: 1.81
-  shield_max_class: 1
-  turret_max_classes: 1
-default_equip:
-  shield: shield01_mark02_hf
-loadouts:
-  - name: li_n_li_elite_loadout01
-    shield: npc_shield01_mark03
-  - name: li_n_li_elite_loadout02
-    shield: npc_shield01_mark04
-  - name: li_n_li_elite_loadout03
-    shield: npc_shield01_mark06
-#  - name: SETSCENE_M03_Navy_Fighter
-#    shield: npc_shield01_mark05
-#  - name: MSN01a_Liberty_Cruiser_Escort
-#    shield: npc_shield01_mark01
-#  - name: MSN01b_Liberty_Heavy
-#    shield: npc_shield01_mark01
-#  - name: MSN01b_Liberty_Bomber
-#    shield: npc_shield01_mark01
-#  - name: MSN03_Liberty_Cruiser_Escort
-#    shield: npc_shield01_mark02
-#  - name: MSN04_King
-#    shield: shield01_mark02_hf
-#  - name: MSN04_Kings_Escort
-#    shield: shield01_mark02_hf
-#  - name: MSN04_Nomad_Liberty_Heavy_Fighter_Aggressor
-#    shield: npc_shield01_mark04
-#  - name: MSN04_Nomad_Liberty_Heavy_Fighter_Pursuer
-#    shield: npc_shield01_mark04
-#  - name: MSN04_Nomad_Liberty_Heavy_Fighter_Station_Attacker
-#    shield: npc_shield01_mark04
-#  - name: MSN04_Liberty_Navy_Heavy_Fighter_Easy
-#    shield: npc_shield01_mark02
-#  - name: MSN04_Liberty_Navy_Heavy_Fighter_Medium
-#    shield: npc_shield01_mark02
-#  - name: MSN04_Liberty_Navy_Heavy_Fighter_Difficult
-#    shield: npc_shield01_mark03
-#  - name: MSN11_Liberty_Heavy_Fighter
-#    shield: npc_shield01_mark06
-#  - name: MSN11_Nomad_Liberty_Heavy_Fighter
-#    shield: npc_shield01_mark06
-#  - name: MSN11_Nomad_Liberty_Heavy_Fighter_Ace
-#    shield: npc_shield01_mark06
-#  - name: MSN11_Nomad_Liberty_Heavy_Fighter_Leader
-#    shield: npc_shield01_mark06
-#  - name: MSN11_Nomad_Liberty_Heavy_Fighter_Prototype
-#    shield: npc_shield01_mark06
-stats:
-  bats: 14
-  bots: 14
-  cargo: 30
-  drag_pitch: 40000
-  drag_roll: 40000
-  drag_yaw: 141000
-  energy_max: 1500
-  energy_recovery: 157
-  gun_max_classes: [4, 4, 3, 3, 3]
-  hit_pts: 1600
-  inertia_pitch: 8400
-  inertia_roll: 8400
-  inertia_yaw: 8400
-  mass: 150
-  nudge_force: 30000
-  price: 10400
-  rank: 2
-  shield_max_class: 4
-  steering_pitch: 50000
-  steering_roll: 50000
-  steering_yaw: 230000
-  strafe_force: 20000
-  strafe_power_usage: 2
-  turret_max_classes: [4]
-wings:
-  - parameter: dmg_obj
-    name: li_elite_dmg_port_wing_cap
-    hit_pts: 267
-  - parameter: dmg_obj
-    name: li_elite_dmg_Spoiler_cap
-    hit_pts: 400
-  - parameter: dmg_obj
-    name: li_elite_dmg_star_wing_cap
-    hit_pts: 267
+  stats:
+    bats: 14
+    bots: 14
+    cargo: 30
+    drag_pitch: 40000
+    drag_roll: 40000
+    drag_yaw: 141000
+    energy_max: 1500
+    energy_recovery: 157
+    gun_max_classes: [4, 4, 3, 3, 3]
+    hit_pts: 1600
+    inertia_pitch: 8400
+    inertia_roll: 8400
+    inertia_yaw: 8400
+    mass: 150
+    nudge_force: 30000
+    price: 10400
+    rank: 2
+    shield_max_class: 4
+    steering_pitch: 50000
+    steering_roll: 50000
+    steering_yaw: 230000
+    strafe_force: 20000
+    strafe_power_usage: 2
+    turret_max_classes: [4]
+  wings:
+    - parameter: dmg_obj
+      name: li_elite_dmg_port_wing_cap
+      hit_pts: 267
+    - parameter: dmg_obj
+      name: li_elite_dmg_Spoiler_cap
+      hit_pts: 400
+    - parameter: dmg_obj
+      name: li_elite_dmg_star_wing_cap
+      hit_pts: 267

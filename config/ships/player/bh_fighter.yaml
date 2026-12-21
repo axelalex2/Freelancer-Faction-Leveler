@@ -1,74 +1,75 @@
-ids:
-  name: 237004
-  info: 66500
-  info3: 66502
-names:
-  display: Piranha
-  engine: bh_fighter_power01
-  hull: bhf_hull
-  nick: bh_fighter
-  package: bhf_package
-config:
+mod:
   group_short: bh
+  balances:
+    bats: 1.15
+    bots: 1.15
+    cargo: 1.10
+    energy_max: 1.30
+    energy_recovery: 1.30
+    gun_max_classes: 1
+    hit_pts: 1.20
+    price: 1.70
+    rank: 1.65
+    shield_max_class: 1
+    turret_max_classes: 0
+original:
+  ids:
+    name: 237004
+    info: 66500
+    info3: 66502
+  names:
+    display: Piranha
+    engine: bh_fighter_power01
+    hull: bhf_hull
+    nick: bh_fighter
+    package: bhf_package
+  attributes:
+    add_equip: [M, CM, CD]
+    shield_type_long: fighter
+    shield_type_short: lf
+  default_equip:
+    shield: shield01_mark02_lf
+  loadouts:
+    - name: gd_bh_bh_fighter_loadout01
+      shield: npc_shield02_mark02
+    - name: gd_bh_bh_fighter_loadout02
+      shield: npc_shield02_mark03
+    - name: MSN04_Bounty_Hunter_Easy
+      shield: npc_shield02_mark02
+#    - name: MSN04_Bounty_Hunter_Medium
+#      shield: npc_shield02_mark02
+#    - name: MSN04_Bounty_Hunter_Difficult
+#      shield: npc_shield02_mark02
   market_bases: [Br01_01_base, Br02_03_base, Br02_04_base, Br03_01_base, Br04_01_base]
-attributes:
-  add_equip: [M, CM, CD]
-  shield_type_long: fighter
-  shield_type_short: lf
-balances:
-  bats: 1.15
-  bots: 1.15
-  cargo: 1.10
-  energy_max: 1.30
-  energy_recovery: 1.30
-  gun_max_classes: 1
-  hit_pts: 1.20
-  price: 1.70
-  rank: 1.65
-  shield_max_class: 1
-  turret_max_classes: 0
-default_equip:
-  shield: shield01_mark02_lf
-loadouts:
-  - name: gd_bh_bh_fighter_loadout01
-    shield: npc_shield02_mark02
-  - name: gd_bh_bh_fighter_loadout02
-    shield: npc_shield02_mark03
-  - name: MSN04_Bounty_Hunter_Easy
-    shield: npc_shield02_mark02
-#  - name: MSN04_Bounty_Hunter_Medium
-#    shield: npc_shield02_mark02
-#  - name: MSN04_Bounty_Hunter_Difficult
-#    shield: npc_shield02_mark02
-stats:
-  bats: 15
-  bots: 15
-  cargo: 35
-  drag_pitch: 15000
-  drag_roll: 15000
-  drag_yaw: 35000
-  energy_max: 1800
-  energy_recovery: 183
-  gun_max_classes: [4, 4, 3, 3]
-  hit_pts: 1800
-  inertia_pitch: 2800
-  inertia_roll: 2800
-  inertia_yaw: 1000
-  mass: 100
-  nudge_force: 30000
-  price: 15300
-  rank: 4
-  shield_max_class: 4
-  steering_pitch: 18000
-  steering_roll: 18000
-  steering_yaw: 58000
-  strafe_force: 20000
-  strafe_power_usage: 2
-  turret_max_classes: []
-wings:
-  - parameter: dmg_obj
-    name: bh_fighter_dmg_btmfin_cap
-    hit_pts: 570
-  - parameter: dmg_obj
-    name: bh_fighter_dmg_topfin_cap
-    hit_pts: 225
+  stats:
+    bats: 15
+    bots: 15
+    cargo: 35
+    drag_pitch: 15000
+    drag_roll: 15000
+    drag_yaw: 35000
+    energy_max: 1800
+    energy_recovery: 183
+    gun_max_classes: [4, 4, 3, 3]
+    hit_pts: 1800
+    inertia_pitch: 2800
+    inertia_roll: 2800
+    inertia_yaw: 1000
+    mass: 100
+    nudge_force: 30000
+    price: 15300
+    rank: 4
+    shield_max_class: 4
+    steering_pitch: 18000
+    steering_roll: 18000
+    steering_yaw: 58000
+    strafe_force: 20000
+    strafe_power_usage: 2
+    turret_max_classes: []
+  wings:
+    - parameter: dmg_obj
+      name: bh_fighter_dmg_btmfin_cap
+      hit_pts: 570
+    - parameter: dmg_obj
+      name: bh_fighter_dmg_topfin_cap
+      hit_pts: 225

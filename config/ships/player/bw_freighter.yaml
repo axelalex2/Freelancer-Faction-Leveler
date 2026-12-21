@@ -1,70 +1,71 @@
-ids:
-  name: 237014
-  info: 66524
-  info3: 66526
-names:
-  display: Dromedary
-  engine: bw_freighter_power01
-  hull: bwfr_hull
-  nick: bw_freighter
-  package: bwfr_package
-config:
+mod:
   group_short: bw
+  balances:
+    bats: 1.30
+    bots: 1.30
+    cargo: 1.31
+    energy_max: 1.20
+    energy_recovery: 1.20
+    gun_max_classes: 1
+    hit_pts: 1.70
+    price: 3.13
+    rank: 1.95
+    shield_max_class: 1
+    turret_max_classes: 1
+original:
+  ids:
+    name: 237014
+    info: 66524
+    info3: 66526
+  names:
+    display: Dromedary
+    engine: bw_freighter_power01
+    hull: bwfr_hull
+    nick: bw_freighter
+    package: bwfr_package
+  attributes:
+    add_equip: [M, CM]
+    shield_type_long: freighter
+    shield_type_short: fr
+  default_equip:
+    shield: shield01_mark04_fr
+  loadouts:
+    - name: gd_z_bw_freighter_loadout01
+      shield: npc_shield02_mark04
+    - name: gd_z_bw_freighter_loadout02
+      shield: npc_shield02_mark06
+    - name: gd_z_bw_freighter_loadout03
+      shield: npc_shield02_mark08
   market_bases: [Iw03_02_base]
-attributes:
-  add_equip: [M, CM]
-  shield_type_long: freighter
-  shield_type_short: fr
-balances:
-  bats: 1.30
-  bots: 1.30
-  cargo: 1.31
-  energy_max: 1.20
-  energy_recovery: 1.20
-  gun_max_classes: 1
-  hit_pts: 1.70
-  price: 3.13
-  rank: 1.95
-  shield_max_class: 1
-  turret_max_classes: 1
-default_equip:
-  shield: shield01_mark04_fr
-loadouts:
-  - name: gd_z_bw_freighter_loadout01
-    shield: npc_shield02_mark04
-  - name: gd_z_bw_freighter_loadout02
-    shield: npc_shield02_mark06
-  - name: gd_z_bw_freighter_loadout03
-    shield: npc_shield02_mark08
-stats:
-  bats: 23
-  bots: 23
-  cargo: 275
-  drag_pitch: 60000
-  drag_roll: 60000
-  drag_yaw: 60000
-  energy_max: 2900
-  energy_recovery: 290
-  gun_max_classes: [5, 6, 6]
-  hit_pts: 3600
-  inertia_pitch: 16800
-  inertia_roll: 16800
-  inertia_yaw: 16800
-  mass: 300
-  nudge_force: 30000
-  price: 53400
-  rank: 10
-  shield_max_class: 6
-  steering_pitch: 54000
-  steering_roll: 54000
-  steering_yaw: 54000
-  strafe_force: 20000
-  strafe_power_usage: 2
-  turret_max_classes: [5, 6, 6, 5, 6]
-wings:
-  - parameter: dmg_obj
-    name: ew_freighter_dmg_port_wing_cap
-    hit_pts: 600
-  - parameter: dmg_obj
-    name: ew_freighter_dmg_starboard_wing_cap
-    hit_pts: 600
+  stats:
+    bats: 23
+    bots: 23
+    cargo: 275
+    drag_pitch: 60000
+    drag_roll: 60000
+    drag_yaw: 60000
+    energy_max: 2900
+    energy_recovery: 290
+    gun_max_classes: [5, 6, 6]
+    hit_pts: 3600
+    inertia_pitch: 16800
+    inertia_roll: 16800
+    inertia_yaw: 16800
+    mass: 300
+    nudge_force: 30000
+    price: 53400
+    rank: 10
+    shield_max_class: 6
+    steering_pitch: 54000
+    steering_roll: 54000
+    steering_yaw: 54000
+    strafe_force: 20000
+    strafe_power_usage: 2
+    turret_max_classes: [5, 6, 6, 5, 6]
+  wings:
+    - parameter: dmg_obj
+      name: ew_freighter_dmg_port_wing_cap
+      hit_pts: 600
+    - parameter: dmg_obj
+      name: ew_freighter_dmg_starboard_wing_cap
+      hit_pts: 600

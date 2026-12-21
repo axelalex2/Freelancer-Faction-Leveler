@@ -1,131 +1,132 @@
-ids:
-  name: 237051
-  info: 66598
-  info3: 66600
-names:
-  display: Valkyrie
-  engine: rh_elite_power01
-  hull: re_hull
-  nick: rh_elite
-  package: re_package
-config:
+mod:
   group_short: rh
+  balances:
+    bats: 1.30
+    bots: 1.30
+    cargo: 1.24
+    energy_max: 1.40
+    energy_recovery: 1.40
+    gun_max_classes: 1
+    hit_pts: 1.40
+    price: 2.10
+    rank: 1.30
+    shield_max_class: 1
+    turret_max_classes: 1
+original:
+  ids:
+    name: 237051
+    info: 66598
+    info3: 66600
+  names:
+    display: Valkyrie
+    engine: rh_elite_power01
+    hull: re_hull
+    nick: rh_elite
+    package: re_package
+  attributes:
+    add_equip: [M, CM, CD/T]
+    shield_type_long: elite
+    shield_type_short: hf
+  default_equip:
+    shield: shield01_mark06_hf
+  loadouts:
+    - name: rh_n_rh_elite_loadout01
+      shield: npc_shield02_mark06
+#    - name: MSN01a_Donau_Escort
+#      shield: npc_shield02_mark07
+#    - name: MSN03_Nomad_Rheinland_Bomber
+#      shield: npc_shield02_mark02
+#    - name: MSN03_Nomad_Rheinland_Gunboat_Escort
+#      shield: npc_shield02_mark02
+#    - name: MSN03_Nomad_Rheinland_Gunboat_Escort_Leader
+#      shield: npc_shield02_mark02
+#    - name: MSN03_Nomad_Rheinland_Heavy_Fighter
+#      shield: npc_shield02_mark02
+#    - name: MSN03_Nomad_Rheinland_Heavy_Fighter_nocloak
+#      shield: npc_shield02_mark02
+#    - name: MSN04_Rheinland_Heavy_Fighter_Easy
+#      shield: npc_shield02_mark02
+#    - name: MSN04_Rheinland_Heavy_Fighter_Medium
+#      shield: npc_shield02_mark02
+#    - name: MSN04_Rheinland_Heavy_Fighter_Difficult
+#      shield: npc_shield02_mark02
+#    - name: MSN05_Interceptor
+#      shield: npc_shield02_mark03
+#    - name: MSN05_Interceptor_Leader
+#      shield: npc_shield02_mark03
+#    - name: MSN05_Traitor
+#      shield: npc_shield02_mark03
+#    - name: MSN05_Nomad_Rheinland_Heavy_Fighter_Cloak
+#      shield: npc_shield02_mark03
+#    - name: MSN05_Nomad_Rheinland_Heavy_Fighter_Cloak_Leader
+#      shield: npc_shield02_mark03
+#    - name: MSN06_Nomad_Rheinland_Gunboat_Escort
+#      shield: npc_shield02_mark03
+#    - name: MSN06_Nomad_Rhienland_Heavy_Fighter
+#      shield: npc_shield02_mark03
+#    - name: MSN06_Nomad_Rhienland_Heavy_Fighter_Leader
+#      shield: npc_shield02_mark03
+#    - name: MSN07_Nomad_Rheinland_Heavy_Fighter
+#      shield: npc_shield02_mark04
+#    - name: MSN07_Nomad_Rheinland_Heavy_Fighter_Leader
+#      shield: npc_shield02_mark04
+#    - name: MSN10_Nomad_Rheinland_Heavy_Fighter
+#      shield: npc_shield02_mark05
+#    - name: MSN10_Nomad_Rheinland_Heavy_Fighter_Ace
+#      shield: npc_shield02_mark05
+#    - name: MSN10_Nomad_Rheinland_Heavy_Fighter_Leader
+#      shield: npc_shield02_mark05
+#    - name: MSN10_Von_Claussen
+#      shield: shield02_mark06_hf
+#    - name: MSN10_Botzler
+#      shield: shield02_mark05_hf
+#    - name: MSN10_Rheinland_Heavy_Ace
+#      shield: npc_shield02_mark05
+#    - name: MSN10_Rheinland_Heavy_Difficult
+#      shield: npc_shield02_mark05
+#    - name: MSN11_Nomad_Rheinland_Heavy_Fighter
+#      shield: npc_shield02_mark06
+#    - name: MSN11_Nomad_Rheinland_Heavy_Fighter_Ace
+#      shield: npc_shield02_mark06
+#    - name: MSN11_Nomad_Rheinland_Heavy_Fighter_Leader
+#      shield: npc_shield02_mark06
+#    - name: MSN12_Von_Claussen
+#      shield: shield02_mark06_hf
+#    - name: MSN13_Von_Claussen
+#      shield: shield02_mark07_hf
   market_bases: [Rh02_02_base]
-attributes:
-  add_equip: [M, CM, CD/T]
-  shield_type_long: elite
-  shield_type_short: hf
-balances:
-  bats: 1.30
-  bots: 1.30
-  cargo: 1.24
-  energy_max: 1.40
-  energy_recovery: 1.40
-  gun_max_classes: 1
-  hit_pts: 1.40
-  price: 2.10
-  rank: 1.30
-  shield_max_class: 1
-  turret_max_classes: 1
-default_equip:
-  shield: shield01_mark06_hf
-loadouts:
-  - name: rh_n_rh_elite_loadout01
-    shield: npc_shield02_mark06
-#  - name: MSN01a_Donau_Escort
-#    shield: npc_shield02_mark07
-#  - name: MSN03_Nomad_Rheinland_Bomber
-#    shield: npc_shield02_mark02
-#  - name: MSN03_Nomad_Rheinland_Gunboat_Escort
-#    shield: npc_shield02_mark02
-#  - name: MSN03_Nomad_Rheinland_Gunboat_Escort_Leader
-#    shield: npc_shield02_mark02
-#  - name: MSN03_Nomad_Rheinland_Heavy_Fighter
-#    shield: npc_shield02_mark02
-#  - name: MSN03_Nomad_Rheinland_Heavy_Fighter_nocloak
-#    shield: npc_shield02_mark02
-#  - name: MSN04_Rheinland_Heavy_Fighter_Easy
-#    shield: npc_shield02_mark02
-#  - name: MSN04_Rheinland_Heavy_Fighter_Medium
-#    shield: npc_shield02_mark02
-#  - name: MSN04_Rheinland_Heavy_Fighter_Difficult
-#    shield: npc_shield02_mark02
-#  - name: MSN05_Interceptor
-#    shield: npc_shield02_mark03
-#  - name: MSN05_Interceptor_Leader
-#    shield: npc_shield02_mark03
-#  - name: MSN05_Traitor
-#    shield: npc_shield02_mark03
-#  - name: MSN05_Nomad_Rheinland_Heavy_Fighter_Cloak
-#    shield: npc_shield02_mark03
-#  - name: MSN05_Nomad_Rheinland_Heavy_Fighter_Cloak_Leader
-#    shield: npc_shield02_mark03
-#  - name: MSN06_Nomad_Rheinland_Gunboat_Escort
-#    shield: npc_shield02_mark03
-#  - name: MSN06_Nomad_Rhienland_Heavy_Fighter
-#    shield: npc_shield02_mark03
-#  - name: MSN06_Nomad_Rhienland_Heavy_Fighter_Leader
-#    shield: npc_shield02_mark03
-#  - name: MSN07_Nomad_Rheinland_Heavy_Fighter
-#    shield: npc_shield02_mark04
-#  - name: MSN07_Nomad_Rheinland_Heavy_Fighter_Leader
-#    shield: npc_shield02_mark04
-#  - name: MSN10_Nomad_Rheinland_Heavy_Fighter
-#    shield: npc_shield02_mark05
-#  - name: MSN10_Nomad_Rheinland_Heavy_Fighter_Ace
-#    shield: npc_shield02_mark05
-#  - name: MSN10_Nomad_Rheinland_Heavy_Fighter_Leader
-#    shield: npc_shield02_mark05
-#  - name: MSN10_Von_Claussen
-#    shield: shield02_mark06_hf
-#  - name: MSN10_Botzler
-#    shield: shield02_mark05_hf
-#  - name: MSN10_Rheinland_Heavy_Ace
-#    shield: npc_shield02_mark05
-#  - name: MSN10_Rheinland_Heavy_Difficult
-#    shield: npc_shield02_mark05
-#  - name: MSN11_Nomad_Rheinland_Heavy_Fighter
-#    shield: npc_shield02_mark06
-#  - name: MSN11_Nomad_Rheinland_Heavy_Fighter_Ace
-#    shield: npc_shield02_mark06
-#  - name: MSN11_Nomad_Rheinland_Heavy_Fighter_Leader
-#    shield: npc_shield02_mark06
-#  - name: MSN12_Von_Claussen
-#    shield: shield02_mark06_hf
-#  - name: MSN13_Von_Claussen
-#    shield: shield02_mark07_hf
-stats:
-  bats: 38
-  bots: 38
-  cargo: 50
-  drag_pitch: 41000
-  drag_roll: 41000
-  drag_yaw: 141000
-  energy_max: 5400
-  energy_recovery: 545
-  gun_max_classes: [8, 8, 7, 7, 8]
-  hit_pts: 5800
-  inertia_pitch: 8400
-  inertia_roll: 8400
-  inertia_yaw: 8400
-  mass: 150
-  nudge_force: 30000
-  price: 172000
-  rank: 22
-  shield_max_class: 8
-  steering_pitch: 43000
-  steering_roll: 43000
-  steering_yaw: 230000
-  strafe_force: 20000
-  strafe_power_usage: 2
-  turret_max_classes: [8]
-wings:
-  - parameter: dmg_obj
-    name: rh_elite_dmg_port_wing_cap
-    hit_pts: 967
-  - parameter: dmg_obj
-    name: rh_elite_dmg_starboard_wing_cap
-    hit_pts: 967
-  - parameter: dmg_obj
-    name: rh_elite_dmg_tail_cap
-    hit_pts: 1837
+  stats:
+    bats: 38
+    bots: 38
+    cargo: 50
+    drag_pitch: 41000
+    drag_roll: 41000
+    drag_yaw: 141000
+    energy_max: 5400
+    energy_recovery: 545
+    gun_max_classes: [8, 8, 7, 7, 8]
+    hit_pts: 5800
+    inertia_pitch: 8400
+    inertia_roll: 8400
+    inertia_yaw: 8400
+    mass: 150
+    nudge_force: 30000
+    price: 172000
+    rank: 22
+    shield_max_class: 8
+    steering_pitch: 43000
+    steering_roll: 43000
+    steering_yaw: 230000
+    strafe_force: 20000
+    strafe_power_usage: 2
+    turret_max_classes: [8]
+  wings:
+    - parameter: dmg_obj
+      name: rh_elite_dmg_port_wing_cap
+      hit_pts: 967
+    - parameter: dmg_obj
+      name: rh_elite_dmg_starboard_wing_cap
+      hit_pts: 967
+    - parameter: dmg_obj
+      name: rh_elite_dmg_tail_cap
+      hit_pts: 1837

@@ -1,13 +1,14 @@
-ids:
-  name: 237040
-  info: 66580
-names:
-  display: Nomad Gunboat
-  nick: no_gunboat
-config:
+mod:
   group_short: no
-balances:
-  hit_pts: 1.23
-stats:
-  hit_pts: 10000
-wings: []
+  balances:
+    hit_pts: 1.23
+original:
+  ids:
+    name: 237040
+    info: 66580
+  names:
+    display: Nomad Gunboat
+    nick: no_gunboat
+  stats:
+    hit_pts: 10000
+  wings: []
