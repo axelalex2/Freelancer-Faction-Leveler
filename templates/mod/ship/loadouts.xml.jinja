@@ -1,6 +1,6 @@
 {% macro mod_ship_loadouts(ship, level_orig, level_mod, option_id) %}
-    <data file="DATA\SHIPS\loadouts.ini" method="sectionreplace" option="{{ option_id }}">
-        {% for loadout in ship.loadouts %}
+    {% for loadout in ship.loadouts %}
+        <data file="DATA\SHIPS\loadouts.ini" method="sectionreplace" option="{{ option_id }}">
             <section>
                 [Loadout]
                 nickname = {{ loadout.name }}
@@ -15,6 +15,6 @@
                 {% set shield_mod = loadout.shield[:i] ~ (shield_mod_level | string).rjust(2, '0') ~ loadout.shield[i+2:] %}
                 equip = {{ shield_mod }}, HpShield01
             </source>
-        {% endfor %}
-    </data>
+        </data>
+    {% endfor %}
 {% endmacro %}
