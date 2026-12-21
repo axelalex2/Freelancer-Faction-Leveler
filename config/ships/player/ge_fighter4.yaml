@@ -48,14 +48,14 @@ loadouts:
     shield: npc_shield01_mark06
   - name: fc_fa_ge_fighter4_loadout01
     shield: npc_shield01_mark05
-  - name: MSN07_Tobias
-    shield: shield01_mark04_hf
-  - name: MSN07_Tobias_Escort
-    shield: npc_shield01_mark04
-  - name: MSN06_GMG
-    shield: npc_shield01_mark03
-  - name: MSN06_Quintaine_Escort
-    shield: npc_shield01_mark03
+#  - name: MSN07_Tobias
+#    shield: shield01_mark04_hf
+#  - name: MSN07_Tobias_Escort
+#    shield: npc_shield01_mark04
+#  - name: MSN06_GMG
+#    shield: npc_shield01_mark03
+#  - name: MSN06_Quintaine_Escort
+#    shield: npc_shield01_mark03
 stats:
   bats: 26
   bots: 26

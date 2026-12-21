@@ -42,8 +42,8 @@ loadouts:
     shield: npc_shield01_mark04
   - name: fc_fa_ge_fighter2_loadout01
     shield: npc_shield01_mark04
-  - name: MSN04_IMG
-    shield: npc_shield01_mark03
+#  - name: MSN04_IMG
+#    shield: npc_shield01_mark03
 stats:
   bats: 15
   bots: 15

@@ -38,20 +38,20 @@ loadouts:
     shield: npc_shield02_mark02
   - name: fc_lr_pi_fighter_loadout02s
     shield: npc_shield02_mark03
-  - name: MSN01a_Liberty_Rogue
-    shield: npc_shield01_mark01
-  - name: MSN01b_Liberty_Rogue
-    shield: npc_shield01_mark01
-  - name: MSN01b_Liberty_Rogue_Defender
-    shield: npc_shield01_mark01
-  - name: MSN01b_Liberty_Rogue_Defender_Leader
-    shield: npc_shield01_mark01
-  - name: MSN01b_Liberty_Rogue_Leader
-    shield: npc_shield01_mark01
-  - name: MSN01b_Liberty_Rogue_Scout
-    shield: npc_shield01_mark01
-  - name: MSN02_Ashcroft_Escort
-    shield: npc_shield01_mark01
+#  - name: MSN01a_Liberty_Rogue
+#    shield: npc_shield01_mark01
+#  - name: MSN01b_Liberty_Rogue
+#    shield: npc_shield01_mark01
+#  - name: MSN01b_Liberty_Rogue_Defender
+#    shield: npc_shield01_mark01
+#  - name: MSN01b_Liberty_Rogue_Defender_Leader
+#    shield: npc_shield01_mark01
+#  - name: MSN01b_Liberty_Rogue_Leader
+#    shield: npc_shield01_mark01
+#  - name: MSN01b_Liberty_Rogue_Scout
+#    shield: npc_shield01_mark01
+#  - name: MSN02_Ashcroft_Escort
+#    shield: npc_shield01_mark01
 stats:
   bats: 14
   bots: 14

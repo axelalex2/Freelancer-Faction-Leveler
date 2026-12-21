@@ -34,10 +34,10 @@ loadouts:
     shield: npc_shield02_mark03
   - name: MSN04_Bounty_Hunter_Easy
     shield: npc_shield02_mark02
-  - name: MSN04_Bounty_Hunter_Medium
-    shield: npc_shield02_mark02
-  - name: MSN04_Bounty_Hunter_Difficult
-    shield: npc_shield02_mark02
+#  - name: MSN04_Bounty_Hunter_Medium
+#    shield: npc_shield02_mark02
+#  - name: MSN04_Bounty_Hunter_Difficult
+#    shield: npc_shield02_mark02
 stats:
   bats: 15
   bots: 15

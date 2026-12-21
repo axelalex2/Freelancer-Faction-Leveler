@@ -40,8 +40,8 @@ loadouts:
     shield: npc_shield02_mark01
   - name: fc_gc_ge_fighter_loadout01
     shield: npc_shield01_mark02
-  - name: MSN04_Trents_Friend_Escort
-    shield: npc_shield01_mark03
+#  - name: MSN04_Trents_Friend_Escort
+#    shield: npc_shield01_mark03
 stats:
   bats: 10
   bots: 10

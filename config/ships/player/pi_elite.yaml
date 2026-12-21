@@ -38,8 +38,8 @@ loadouts:
     shield: npc_shield02_mark06
   - name: fc_m_pi_elite_loadout01
     shield: npc_shield01_mark04
-  - name: MSN02_Ashcroft
-    shield: npc_shield01_mark02
+#  - name: MSN02_Ashcroft
+#    shield: npc_shield01_mark02
 stats:
   bats: 26
   bots: 26

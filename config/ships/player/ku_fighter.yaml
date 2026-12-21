@@ -32,10 +32,10 @@ loadouts:
     shield: npc_shield01_mark05
   - name: MSN08_Nomad_Kusari_Light_Fighter
     shield: npc_shield01_mark05
-  - name: MSN09_Nomad_Kusari_Light_Fighter
-    shield: npc_shield01_mark06
-  - name: MSN09_Nomad_Kusari_Light_Fighter_Scout
-    shield: npc_shield01_mark06
+#  - name: MSN09_Nomad_Kusari_Light_Fighter
+#    shield: npc_shield01_mark06
+#  - name: MSN09_Nomad_Kusari_Light_Fighter_Scout
+#    shield: npc_shield01_mark06
 stats:
   bats: 23
   bots: 23

@@ -30,12 +30,12 @@ balances:
 loadouts:
   - name: br_p_br_fighter_loadout01
     shield: npc_shield03_mark07
-  - name: MSN04_Bounty_Hunter_Bretonia_Light_Fighter
-    shield: npc_shield03_mark02
-  - name: MSN04_Trents_Friend
-    shield: npc_shield03_mark02
-  - name: MSN10_Bountyhunter_Bretonia_Light_Fighter
-    shield: npc_shield03_mark05
+#  - name: MSN04_Bounty_Hunter_Bretonia_Light_Fighter
+#    shield: npc_shield03_mark02
+#  - name: MSN04_Trents_Friend
+#    shield: npc_shield03_mark02
+#  - name: MSN10_Bountyhunter_Bretonia_Light_Fighter
+#    shield: npc_shield03_mark05
 stats:
   bats: 15
   bots: 15

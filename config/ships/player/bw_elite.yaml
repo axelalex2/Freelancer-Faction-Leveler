@@ -42,14 +42,14 @@ loadouts:
     shield: npc_shield02_mark06
   - name: fc_b_bw_elite_loadout02
     shield: npc_shield02_mark06
-  - name: MSN07_Kress_Leader
-    shield: npc_shield01_mark04
-  - name: MSN07_Kress_Bomber
-    shield: npc_shield01_mark04
-  - name: MSN09_Tekagi_Defense_Heavy_Fighter
-    shield: npc_shield01_mark05
-  - name: MSN10_Bundschuh_Ace
-    shield: npc_shield01_mark06
+#  - name: MSN07_Kress_Leader
+#    shield: npc_shield01_mark04
+#  - name: MSN07_Kress_Bomber
+#    shield: npc_shield01_mark04
+#  - name: MSN09_Tekagi_Defense_Heavy_Fighter
+#    shield: npc_shield01_mark05
+#  - name: MSN10_Bundschuh_Ace
+#    shield: npc_shield01_mark06
 stats:
   bats: 33
   bots: 33
