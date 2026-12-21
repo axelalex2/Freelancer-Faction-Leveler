@@ -1,0 +1,19 @@
+{% macro mod_ship_default_equip(ship, level_orig, level_mod, option_id) %}
+    <data file="DATA\EQUIPMENT\goods.ini" method="sectionreplace" options="{{ option_id }}">
+        <section>
+            [Good]
+            nickname = {{ ship.names.package }}
+        </section>
+        <dest>
+            addon = {{ ship.default_equip.shield }}, HpShield01, 1
+        </dest>
+        <source>
+            {% set i = ship.default_equip.shield.find('mark') + 4 %}
+            {% set shield_orig_level = ship.default_equip.shield[i:i+2] | int %}
+            {% set shield_mod_level = shield_orig_level - level_orig.strength + level_mod.strength %}
+            {% set shield_mod_level = [1, [shield_mod_level, 10] | min] | max %}
+            {% set shield_mod = ship.default_equip.shield[:i] ~ (shield_mod_level | string).rjust(2, '0') ~ ship.default_equip.shield[i+2:] %}
+            addon = {{ shield_mod }}, HpShield01, 1
+        </source>
+    </data>
+{% endmacro %}

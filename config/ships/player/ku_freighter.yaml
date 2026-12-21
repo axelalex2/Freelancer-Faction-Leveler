@@ -27,6 +27,8 @@ balances:
   rank: 1.56
   shield_max_class: 1
   turret_max_classes: 1
+default_equip:
+  shield: shield01_mark04_fr
 loadouts:
   - name: co_ku_freighter_loadout01
     shield: npc_shield01_mark02

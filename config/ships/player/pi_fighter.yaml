@@ -27,6 +27,8 @@ balances:
   rank: 1.90
   shield_max_class: 1
   turret_max_classes: 1
+default_equip:
+  shield: shield01_mark02_lf
 loadouts:
   - name: fc_m_pi_fighter_loadout01
     shield: npc_shield01_mark03

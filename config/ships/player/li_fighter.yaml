@@ -27,6 +27,8 @@ balances:
   rank: 2.05
   shield_max_class: 1
   turret_max_classes: 0
+default_equip:
+  shield: shield01_mark01_lf
 loadouts:
 #  - name: MSN01a_King
 #    shield: shield01_mark02_lf

@@ -27,6 +27,8 @@ balances:
   rank: 1.42
   shield_max_class: 1
   turret_max_classes: 0
+default_equip:
+  shield: shield01_mark02_lf
 loadouts:
   - name: co_ge_fighter2_loadout01
     shield: npc_shield01_mark02

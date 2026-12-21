@@ -1,5 +1,6 @@
 {% macro mod_ship(config_ship_main, ship) %}
 	{% from 'templates/mod/any/attributes.xml.jinja' import mod_any_attributes %}
+	{% from 'templates/mod/ship/default_equip.xml.jinja' import mod_ship_default_equip %}
 	{% from 'templates/mod/ship/equip_levels.xml.jinja' import mod_ship_equip_levels %}
 	{% from 'templates/mod/ship/infocard/stats.xml.jinja' import mod_ship_infocard_stats %}
 	{% from 'templates/mod/ship/loadouts.xml.jinja' import mod_ship_loadouts %}
@@ -21,6 +22,10 @@
 		<!-- {{ ship.names.display }} - {{ level_mod.name }} -->
 		{{ mod_any_attributes(config_ship_main, ship, ship_mod_stats, option_id) }}
 
+		{% if ship.default_equip is defined %}
+			{{ mod_ship_default_equip(ship, level_orig, level_mod, option_id) }}
+		{% endif %}
+		
 		{{ mod_ship_equip_levels(ship, ship_mod_stats, option_id) }}
 		
 		{% if ship.ids.info3 is defined %}

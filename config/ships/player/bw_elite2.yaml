@@ -27,6 +27,8 @@ balances:
   rank: 1.19
   shield_max_class: 1
   turret_max_classes: 1
+default_equip:
+  shield: shield01_mark07_hf
 loadouts:
   - name: fc_ou_bw_elite2_loadout01
     shield: npc_shield01_mark09
