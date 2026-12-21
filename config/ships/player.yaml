@@ -1,16 +1,3 @@
-groups:
-  bw:  [bw_elite, bw_elite2, bw_fighter, bw_freighter]
-  bh:  [bh_elite, bh_elite2, bh_fighter]
-  br:  [br_elite, br_fighter, br_freighter]
-  cv1: [ge_fighter, ge_fighter2]
-  cv2: [ge_fighter4, ge_fighter5, ge_fighter6]
-  co:  [co_elite, co_elite2, co_fighter]
-  ku:  [ku_elite, ku_fighter, ku_freighter]
-  li:  [li_elite, li_fighter, li_freighter]
-  no:  []
-  or:  [or_elite]
-  pi:  [pi_elite, pi_fighter, pi_freighter]
-  rh:  [rh_elite, rh_fighter, rh_freighter]
 attributes:
   - file: DATA\EQUIPMENT\goods.ini
     section: Good
@@ -50,37 +37,6 @@ attributes:
       - hold_size = <cargo>
       - nanobot_limit = <bots>
       - shield_battery_limit = <bats>
-market_bases:
-  be_package: [Br01_03_base, Br03_03_base, Br04_03_base, Br05_04_base]
-  bf_package: [Br01_01_base, Br03_01_base, Br04_01_base, Br05_01_base]
-  bfr_package: [Br01_01_base, Br03_01_base, Br04_01_base]
-  bhe2_package: [Bw03_01_base]
-  bhe_package: [Iw04_01_base, Ku01_01_base, Ku03_01_base, Ku04_01_base]
-  bhf_package: [Br01_01_base, Br02_03_base, Br02_04_base, Br03_01_base, Br04_01_base]
-  bwe2_package: [Hi01_01_base, Rh05_04_base]
-  bwe_package: [Rh04_05_base]
-  bwf_package: [Li01_12_base]
-  bwfr_package: [Iw03_02_base]
-  coe2_package: [Ew03_01_base, Hi02_01_base]
-  coe_package: [Bw02_01_base]
-  cof_package: [Br01_08_base]
-  gf2_package: [Li01_01_base, Li02_01_base, Li03_01_base, Li04_01_base]
-  gf4_package: [Ku03_01_base, Ku04_01_base, Ku06_01_base]
-  gf5_package: [Bw06_01_base, Rh01_01_base, Rh02_01_base, Rh03_01_base, Rh03_02_base]
-  gf6_package: [Ew04_01_base]
-  ke_package: [Ku02_02_base, Ku03_03_base, Ku05_01_base]
-  kf_package: [Ku01_01_base, Ku03_01_base, Ku04_01_base]
-  kfr_package: [Ku01_01_base, Ku02_04_base]
-  le_package: [Li01_03_base, Li02_03_base, Li03_02_base, Li04_03_base]
-  lf_package: [Li01_01_base, Li02_01_base, Li02_02_base, Li03_01_base, Li04_01_base]
-  lfr_package: [Li01_01_base, Li01_02_base, Li02_01_base, Li03_01_base, Li04_01_base]
-  oe_package: [Iw02_03_base, Li01_15_base, Li04_06_base, Rh02_07_base, St01_01_base, St01_02_base, St02_01_base]
-  pe_package: [Br05_05_base, Iw04_02_base]
-  pf_package: [Li01_13_base]
-  pfr_package: [Li02_06_base]
-  re_package: [Rh02_02_base]
-  rf_package: [Rh01_01_base, Rh02_01_base, Rh03_01_base]
-  rfr_package: [Bw10_01_base, Rh01_01_base, Rh02_01_base, Rh03_01_base, Rh04_01_base]
 stats:
   factors:
     bats: exp
