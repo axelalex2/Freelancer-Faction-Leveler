@@ -27,6 +27,11 @@ balances:
   rank: 1.43
   shield_max_class: 1
   turret_max_classes: 0
+loadouts:
+  - name: gd_bh_bh_elite_loadout01
+    shield: npc_shield02_mark05
+  - name: gd_bh_bh_elite_loadout02
+    shield: npc_shield02_mark06
 stats:
   bats: 26
   bots: 26

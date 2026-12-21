@@ -27,6 +27,21 @@ balances:
   rank: 1.42
   shield_max_class: 1
   turret_max_classes: 0
+loadouts:
+  - name: msn_playerloadout
+    shield: shield01_mark01_lf
+  - name: msn_playerloadout_faux
+    shield: shield01_mark01_lf
+  - name: MP_ge_fighter
+    shield: shield01_mark01_lf
+  - name: co_ge_fighter_loadout01
+    shield: npc_shield01_mark01
+  - name: fc_x_ge_fighter_loadout01
+    shield: npc_shield02_mark01
+  - name: fc_gc_ge_fighter_loadout01
+    shield: npc_shield01_mark02
+#  - name: MSN04_Trents_Friend_Escort
+#    shield: npc_shield01_mark03
 stats:
   bats: 10
   bots: 10

@@ -27,6 +27,19 @@ balances:
   rank: 1.19
   shield_max_class: 1
   turret_max_classes: 1
+loadouts:
+  - name: fc_ou_bw_elite2_loadout01
+    shield: npc_shield01_mark09
+  - name: fc_ou_bw_elite2_loadout02
+    shield: npc_shield01_mark10
+  - name: fc_rh_bw_elite2_loadout01
+    shield: npc_shield01_mark09
+#  - name: MSN10_Hakkera
+#    shield: shield01_mark06_hf
+#  - name: MSN10_Cobo
+#    shield: shield01_mark06_hf
+#  - name: MSN13_Akira
+#    shield: shield01_mark07_hf
 stats:
   bats: 63
   bots: 63

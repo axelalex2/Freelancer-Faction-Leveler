@@ -19,13 +19,13 @@ Full builds of the mod can be found [here](https://github.com/axelalex2/Freelanc
     - Price
     - Rank requirement
     - Wing strength
-- Nomad Fighters & all Gunboats
+- NPC ships (all Gunboats + Nomad Fighter)
     - Armor
+    - Shield class
 
 Not yet supported:
 - Weapons
 - Standard ship equipment when buying
-- NPCs ship stats (not Weapons) adjust accordingly
 
 Not (yet) included:
 - Ship handling
@@ -40,6 +40,7 @@ Unchanged:
 - Civilian Transports, Trains etc.
 
 Known Issues:
+- Shield classes of loadouts can be higher than the max allowed Shield class of the ship
 - Wings of Pirate ships are unadjusted relative to the ships `hit_pts` (they are not uniquely identifiable)
 
 ## Repo Structure

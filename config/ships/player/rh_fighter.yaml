@@ -27,6 +27,39 @@ balances:
   rank: 1.30
   shield_max_class: 1
   turret_max_classes: 0
+loadouts:
+  - name: rh_p_rh_fighter_loadout01
+    shield: npc_shield02_mark06
+#  - name: MSN04_Rheinland_Light_Fighter_Easy
+#    shield: npc_shield02_mark02
+#  - name: MSN04_Rheinland_Light_Fighter_Medium
+#    shield: npc_shield02_mark02
+#  - name: MSN04_Rheinland_Light_Fighter_Difficult
+#    shield: npc_shield02_mark02
+#  - name: MSN06_Nomad_Rheinland_Light_Fighter
+#    shield: npc_shield02_mark03
+#  - name: MSN07_Nomad_Rheinland_Light_Fighter
+#    shield: npc_shield02_mark04
+#  - name: MSN07_Nomad_Rheinland_Light_Fighter_Leader
+#    shield: npc_shield02_mark04
+#  - name: MSN10_Nomad_Rheinland_Light_Fighter
+#    shield: npc_shield02_mark05
+#  - name: MSN10_Nomad_Rheinland_Light_Fighter_Ace
+#    shield: npc_shield02_mark05
+#  - name: MSN10_Nomad_Rheinland_Light_Fighter_Leader
+#    shield: npc_shield02_mark05
+#  - name: MSN10_Fischer
+#    shield: npc_shield02_mark05
+#  - name: MSN10_Rheinland_Light_Ace
+#    shield: npc_shield02_mark04
+#  - name: MSN10_Rheinland_Light_Difficult
+#    shield: npc_shield02_mark04
+#  - name: MSN11_Nomad_Rheinland_Light_Fighter
+#    shield: npc_shield02_mark06
+#  - name: MSN11_Nomad_Rheinland_Light_Fighter_Ace
+#    shield: npc_shield02_mark06
+#  - name: MSN11_Nomad_Rheinland_Light_Fighter_Leader
+#    shield: npc_shield02_mark06
 stats:
   bats: 33
   bots: 33

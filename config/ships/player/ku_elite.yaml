@@ -27,6 +27,13 @@ balances:
   rank: 1.42
   shield_max_class: 1
   turret_max_classes: 0
+loadouts:
+  - name: ku_n_ku_elite_loadout01
+    shield: npc_shield01_mark06
+#  - name: MSN08_Nomad_Kusari_Heavy_Fighter
+#    shield: npc_shield01_mark04
+#  - name: MSN09_Nomad_Kusari_Heavy_Fighter
+#    shield: npc_shield01_mark05
 stats:
   bats: 26
   bots: 26

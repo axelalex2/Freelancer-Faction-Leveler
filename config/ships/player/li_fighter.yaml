@@ -27,6 +27,49 @@ balances:
   rank: 2.05
   shield_max_class: 1
   turret_max_classes: 0
+loadouts:
+#  - name: MSN01a_King
+#    shield: shield01_mark02_lf
+#  - name: MSN01b_King
+#    shield: shield01_mark02_lf
+#  - name: MSN01b_Epsilon
+#    shield: shield01_mark02_lf
+#  - name: MSN01b_Epsilon_Leader
+#    shield: shield01_mark02_lf
+#  - name: MSN01b_Liberty_Bomber_Escort
+#    shield: shield01_mark01_lf
+#  - name: MSN02_King
+#    shield: shield01_mark02_lf
+#  - name: MSN02_Cosmo
+#    shield: npc_shield01_mark03
+#  - name: MSN02_Liberty_Police
+#    shield: npc_shield01_mark02
+#  - name: MSN03_King
+#    shield: shield01_mark02_lf
+#  - name: MSN03_Gamma_Wing
+#    shield: npc_shield01_mark02
+#  - name: MSN03_Gamma_Wing_Leader
+#    shield: npc_shield01_mark02
+#  - name: MSN04_Bounty_Hunter_Liberty_Light_Fighter
+#    shield: npc_shield01_mark03
+#  - name: MSN04_Liberty_Police_Light_Fighter_Easy
+#    shield: npc_shield01_mark02
+#  - name: MSN04_Liberty_Police_Light_Fighter_Medium
+#    shield: npc_shield01_mark02
+#  - name: MSN04_Liberty_Police_Light_Fighter_Difficult
+#    shield: npc_shield01_mark03
+#  - name: MSN11_King
+#    shield: shield01_mark06_lf
+#  - name: MSN11_Liberty_Light_Fighter
+#    shield: npc_shield01_mark06
+#  - name: MSN11_Nomad_Liberty_Light_Fighter
+#    shield: npc_shield01_mark06
+#  - name: MSN11_Nomad_Liberty_Light_Fighter_Leader
+#    shield: npc_shield01_mark06
+#  - name: MSN11_Nomad_Liberty_Light_Fighter_Ace
+#    shield: npc_shield01_mark06
+  - name: li_p_li_fighter_loadout01
+    shield: npc_shield01_mark02
 stats:
   bats: 12
   bots: 12

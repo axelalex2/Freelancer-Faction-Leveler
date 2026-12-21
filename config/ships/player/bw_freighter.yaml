@@ -27,6 +27,13 @@ balances:
   rank: 1.95
   shield_max_class: 1
   turret_max_classes: 1
+loadouts:
+  - name: gd_z_bw_freighter_loadout01
+    shield: npc_shield02_mark04
+  - name: gd_z_bw_freighter_loadout02
+    shield: npc_shield02_mark06
+  - name: gd_z_bw_freighter_loadout03
+    shield: npc_shield02_mark08
 stats:
   bats: 23
   bots: 23

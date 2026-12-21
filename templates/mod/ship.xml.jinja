@@ -2,6 +2,7 @@
 	{% from 'templates/mod/any/attributes.xml.jinja' import mod_any_attributes %}
 	{% from 'templates/mod/ship/equip_levels.xml.jinja' import mod_ship_equip_levels %}
 	{% from 'templates/mod/ship/infocard/stats.xml.jinja' import mod_ship_infocard_stats %}
+	{% from 'templates/mod/ship/loadouts.xml.jinja' import mod_ship_loadouts %}
 	{% from 'templates/mod/ship/market_bases.xml.jinja' import mod_ship_market_bases %}
 	{% from 'templates/mod/ship/wings.xml.jinja' import mod_ship_wings %}
 
@@ -19,15 +20,21 @@
 
 		<!-- {{ ship.names.display }} - {{ level_mod.name }} -->
 		{{ mod_any_attributes(config_ship_main, ship, ship_mod_stats, option_id) }}
+
 		{{ mod_ship_equip_levels(ship, ship_mod_stats, option_id) }}
-		{{ mod_ship_wings(ship.wings, wings_mod_stats, option_id) }}
 		
 		{% if ship.ids.info3 is defined %}
 			{{ mod_ship_infocard_stats(ship, ship_mod_stats, option_id) }}
 		{% endif %}
 
+		{% if ship.loadouts is defined %}
+			{{ mod_ship_loadouts(ship, level_orig, level_mod, option_id) }}
+		{% endif %}
+
 		{% if ship.config.market_bases is defined %}
 			{{ mod_ship_market_bases(ship, ship_mod_stats, option_id) }}
 		{% endif %}
+		
+		{{ mod_ship_wings(ship.wings, wings_mod_stats, option_id) }}
 	{% endfor %}
 {% endmacro %}
