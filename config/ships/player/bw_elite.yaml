@@ -27,6 +27,29 @@ balances:
   rank: 1.44
   shield_max_class: 1
   turret_max_classes: 0
+loadouts:
+  - name: fc_lh_bw_elite_loadout01
+    shield: npc_shield01_mark05
+  - name: fc_ou_bw_elite_loadout01
+    shield: npc_shield03_mark06
+  - name: fc_ou_bw_elite_loadout02
+    shield: npc_shield03_mark07
+  - name: fc_rh_bw_elite_loadout01
+    shield: npc_shield03_mark06
+  - name: fc_rh_bw_elite_loadout02
+    shield: npc_shield03_mark07
+  - name: fc_b_bw_elite_loadout01
+    shield: npc_shield02_mark06
+  - name: fc_b_bw_elite_loadout02
+    shield: npc_shield02_mark06
+  - name: MSN07_Kress_Leader
+    shield: npc_shield01_mark04
+  - name: MSN07_Kress_Bomber
+    shield: npc_shield01_mark04
+  - name: MSN09_Tekagi_Defense_Heavy_Fighter
+    shield: npc_shield01_mark05
+  - name: MSN10_Bundschuh_Ace
+    shield: npc_shield01_mark06
 stats:
   bats: 33
   bots: 33

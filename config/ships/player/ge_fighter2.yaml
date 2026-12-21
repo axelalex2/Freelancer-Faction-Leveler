@@ -27,6 +27,23 @@ balances:
   rank: 1.42
   shield_max_class: 1
   turret_max_classes: 0
+loadouts:
+  - name: co_ge_fighter2_loadout01
+    shield: npc_shield01_mark02
+  - name: gd_im_ge_fighter2_loadout01
+    shield: npc_shield03_mark04
+  - name: fc_gc_ge_fighter2_loadout01
+    shield: npc_shield01_mark02
+  - name: fc_x_ge_fighter2_loadout01
+    shield: npc_shield02_mark02
+  - name: gd_z_ge_fighter2_loadout01
+    shield: npc_shield02_mark04
+  - name: fc_g_ge_fighter2_loadout01
+    shield: npc_shield01_mark04
+  - name: fc_fa_ge_fighter2_loadout01
+    shield: npc_shield01_mark04
+  - name: MSN04_IMG
+    shield: npc_shield01_mark03
 stats:
   bats: 15
   bots: 15

@@ -27,6 +27,9 @@ balances:
   rank: 1.35
   shield_max_class: 1
   turret_max_classes: 1
+loadouts:
+  - name: co_rh_freighter_loadout01
+    shield: npc_shield02_mark02
 stats:
   bats: 33
   bots: 33

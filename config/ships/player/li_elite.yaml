@@ -27,6 +27,49 @@ balances:
   rank: 1.81
   shield_max_class: 1
   turret_max_classes: 1
+loadouts:
+  - name: li_n_li_elite_loadout01
+    shield: npc_shield01_mark03
+  - name: li_n_li_elite_loadout02
+    shield: npc_shield01_mark04
+  - name: li_n_li_elite_loadout03
+    shield: npc_shield01_mark06
+  - name: SETSCENE_M03_Navy_Fighter
+    shield: npc_shield01_mark05
+  - name: MSN01a_Liberty_Cruiser_Escort
+    shield: npc_shield01_mark01
+  - name: MSN01b_Liberty_Heavy
+    shield: npc_shield01_mark01
+  - name: MSN01b_Liberty_Bomber
+    shield: npc_shield01_mark01
+  - name: MSN03_Liberty_Cruiser_Escort
+    shield: npc_shield01_mark02
+  - name: MSN04_King
+    shield: shield01_mark02_hf
+  - name: MSN04_Kings_Escort
+    shield: shield01_mark02_hf
+  - name: MSN04_Nomad_Liberty_Heavy_Fighter_Aggressor
+    shield: npc_shield01_mark04
+  - name: MSN04_Nomad_Liberty_Heavy_Fighter_Pursuer
+    shield: npc_shield01_mark04
+  - name: MSN04_Nomad_Liberty_Heavy_Fighter_Station_Attacker
+    shield: npc_shield01_mark04
+  - name: MSN04_Liberty_Navy_Heavy_Fighter_Easy
+    shield: npc_shield01_mark02
+  - name: MSN04_Liberty_Navy_Heavy_Fighter_Medium
+    shield: npc_shield01_mark02
+  - name: MSN04_Liberty_Navy_Heavy_Fighter_Difficult
+    shield: npc_shield01_mark03
+  - name: MSN11_Liberty_Heavy_Fighter
+    shield: npc_shield01_mark06
+  - name: MSN11_Nomad_Liberty_Heavy_Fighter
+    shield: npc_shield01_mark06
+  - name: MSN11_Nomad_Liberty_Heavy_Fighter_Ace
+    shield: npc_shield01_mark06
+  - name: MSN11_Nomad_Liberty_Heavy_Fighter_Leader
+    shield: npc_shield01_mark06
+  - name: MSN11_Nomad_Liberty_Heavy_Fighter_Prototype
+    shield: npc_shield01_mark06
 stats:
   bats: 14
   bots: 14

@@ -27,6 +27,31 @@ balances:
   rank: 1.00
   shield_max_class: 1
   turret_max_classes: 1
+loadouts:
+  - name: MSN01a_Order_Heavy_Fighter
+    shield: npc_shield01_mark02
+  - name: MSN12_Order_Heavy_Fighter
+    shield: npc_shield01_mark07
+  - name: MSN13_Order_Heavy_Fighter
+    shield: npc_shield01_mark07
+  - name: MSN13_Order_Heavy_Fighter_Alpha_Wing
+    shield: npc_shield01_mark07
+  - name: MSN13_Order_Heavy_Fighter_Beta_Wing
+    shield: npc_shield01_mark07
+  - name: MSN13_Order_Heavy_Fighter_Delta_Wing
+    shield: npc_shield01_mark07
+  - name: MSN13_Order_Heavy_Fighter_Epsilon_Wing
+    shield: npc_shield01_mark07
+  - name: MSN13_Order_Heavy_Fighter_Gamma_Wing
+    shield: npc_shield01_mark07
+  - name: MSN13_Orillian
+    shield: shield01_mark07_hf
+  - name: MSN12_King
+    shield: shield01_mark07_hf
+  - name: MSN13_King
+    shield: shield01_mark07_hf
+  - name: MSN13_Playership
+    shield: shield01_mark07_hf
 stats:
   bats: 29
   bots: 29

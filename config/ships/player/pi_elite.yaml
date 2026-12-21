@@ -27,6 +27,19 @@ balances:
   rank: 1.36
   shield_max_class: 1
   turret_max_classes: 1
+loadouts:
+  - name: fc_lr_pi_elite_loadout01
+    shield: npc_shield02_mark05
+  - name: fc_lr_pi_elite_loadout02
+    shield: npc_shield02_mark06
+  - name: fc_lr_pi_elite_loadout01s
+    shield: npc_shield02_mark05
+  - name: fc_lr_pi_elite_loadout02s
+    shield: npc_shield02_mark06
+  - name: fc_m_pi_elite_loadout01
+    shield: npc_shield01_mark04
+  - name: MSN02_Ashcroft
+    shield: npc_shield01_mark02
 stats:
   bats: 26
   bots: 26

@@ -27,6 +27,13 @@ balances:
   rank: 1.70
   shield_max_class: 1
   turret_max_classes: 1
+loadouts:
+  - name: fc_lr_pi_freighter_loadout01
+    shield: npc_shield02_mark02
+  - name: fc_lr_pi_freighter_loadout02
+    shield: npc_shield02_mark05
+  - name: fc_lr_pi_freighter_loadout03
+    shield: npc_shield02_mark06
 stats:
   bats: 15
   bots: 15

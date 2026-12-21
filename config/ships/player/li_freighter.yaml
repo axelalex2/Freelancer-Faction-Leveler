@@ -27,6 +27,11 @@ balances:
   rank: 2.05
   shield_max_class: 1
   turret_max_classes: 1
+loadouts:
+  - name: co_li_freighter_loadout01
+    shield: npc_shield01_mark03
+  - name: SETSCENE_M03_Liberty_Freighter
+    shield: npc_shield01_mark03
 stats:
   bats: 12
   bots: 12

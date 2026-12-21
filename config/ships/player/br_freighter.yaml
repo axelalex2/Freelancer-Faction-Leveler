@@ -27,6 +27,15 @@ balances:
   rank: 1.70
   shield_max_class: 1
   turret_max_classes: 1
+loadouts:
+  - name: co_br_freighter_loadout01
+    shield: npc_shield03_mark02
+  - name: gd_im_br_freighter_loadout01
+    shield: npc_shield03_mark03
+  - name: MSN05_Sinclair
+    shield: shield01_mark03_fr
+  - name: MSN07_Sinclair
+    shield: shield01_mark04_fr
 stats:
   bats: 15
   bots: 15

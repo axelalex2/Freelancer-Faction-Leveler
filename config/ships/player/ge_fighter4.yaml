@@ -27,6 +27,35 @@ balances:
   rank: 1.80
   shield_max_class: 1
   turret_max_classes: 0
+loadouts:
+  - name: co_ge_fighter4_loadout01
+    shield: npc_shield01_mark04
+  - name: gd_gm_ge_fighter4_loadout01
+    shield: npc_shield01_mark06
+  - name: gd_im_ge_fighter4_loadout01
+    shield: npc_shield03_mark06
+  - name: fc_x_ge_fighter4_loadout01
+    shield: npc_shield02_mark06
+  - name: fc_g_ge_fighter4_loadout01
+    shield: npc_shield01_mark06
+  - name: gd_z_ge_fighter4_loadout01
+    shield: npc_shield02_mark06
+  - name: fc_u_ge_fighter4_loadout01
+    shield: npc_shield01_mark06
+  - name: fc_gc_ge_fighter4_loadout01
+    shield: npc_shield01_mark06
+  - name: fc_lwb_ge_fighter4_loadout01
+    shield: npc_shield01_mark06
+  - name: fc_fa_ge_fighter4_loadout01
+    shield: npc_shield01_mark05
+  - name: MSN07_Tobias
+    shield: shield01_mark04_hf
+  - name: MSN07_Tobias_Escort
+    shield: npc_shield01_mark04
+  - name: MSN06_GMG
+    shield: npc_shield01_mark03
+  - name: MSN06_Quintaine_Escort
+    shield: npc_shield01_mark03
 stats:
   bats: 26
   bots: 26
