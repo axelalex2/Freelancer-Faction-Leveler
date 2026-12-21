@@ -27,8 +27,6 @@ balances:
   rank: 1.00
   shield_max_class: 1
   turret_max_classes: 1
-default_equip:
-  shield: order_shield
 loadouts: []
 #  - name: MSN01a_Order_Heavy_Fighter
 #    shield: npc_shield01_mark02
