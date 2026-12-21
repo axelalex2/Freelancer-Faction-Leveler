@@ -18,6 +18,7 @@ Full builds of the mod can be found [here](https://github.com/axelalex2/Freelanc
     - \# Nanobots/Batteries
     - Price
     - Rank requirement
+    - Standard ship equipment upon buying
     - Wing strength
 - NPC ships (all Gunboats + Nomad Fighter)
     - Armor
@@ -25,7 +26,6 @@ Full builds of the mod can be found [here](https://github.com/axelalex2/Freelanc
 
 Not yet supported:
 - Weapons
-- Standard ship equipment when buying
 
 Not (yet) included:
 - Ship handling
@@ -40,6 +40,7 @@ Unchanged:
 - Civilian Transports, Trains etc.
 
 Known Issues:
+- Order shield is not adjusted
 - Shield classes of loadouts can be higher than the max allowed Shield class of the ship
 - Wings of Pirate ships are unadjusted relative to the ships `hit_pts` (they are not uniquely identifiable)
 
