@@ -2,8 +2,8 @@
 	{% set group_ship_names = [] %}
 	{% for ship_configs in ITEMS.ships.values() %}
 		{% for ship in ship_configs.values() %}
-			{% if ship.config.group_short == group.short %}
-				{% do group_ship_names.append(ship.names.display) %}
+			{% if ship.mod.group_short == group.short %}
+				{% do group_ship_names.append(ship.original.names.display) %}
 			{% endif %}
 		{% endfor %}
 	{% endfor %}

@@ -3,12 +3,12 @@
 		<section>
 			[{{ config_attr.section }}]
 			{% if config_attr.with is defined %}
-				{{ config_attr.with | fill_placeholders(item.ids) | fill_placeholders(item.names) }}
+				{{ config_attr.with | fill_placeholders(item.original.ids) | fill_placeholders(item.original.names) }}
 			{% endif %}
 		</section>
 		{% for stat in config_attr.stats %}
 			<dest>
-				{{ stat | fill_placeholders(item.stats) }}
+				{{ stat | fill_placeholders(item.original.stats) }}
 			</dest>
 			<source>
 				{{ stat | fill_placeholders(item_mod_stats) }}
@@ -21,7 +21,7 @@
 	<data file="{{ config_attr.file }}" method="sectionmodify" options="{{ option_id }}">
 		<section>
 			[{{ config_attr.section }}]
-			{{ config_attr.with | fill_placeholders(item.ids) | fill_placeholders(item.names) }}
+			{{ config_attr.with | fill_placeholders(item.original.ids) | fill_placeholders(item.original.names) }}
 		</section>
 		<source>
 			{% for stat in config_attr.stats %}

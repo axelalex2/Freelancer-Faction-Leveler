@@ -7,7 +7,7 @@
 	{% from 'templates/mod/ship/market_bases.xml.jinja' import mod_ship_market_bases %}
 	{% from 'templates/mod/ship/wings.xml.jinja' import mod_ship_wings %}
 
-	{% set group = get_item_by(CONFIG.main.groups, 'short', ship.config.group_short) %}
+	{% set group = get_item_by(CONFIG.main.groups, 'short', ship.mod.group_short) %}
 	{% set level_orig = get_item_by(CONFIG.main.levels, 'id', group.level_id) %}
 
 	{% for level_mod in CONFIG.main.levels %}
@@ -15,31 +15,31 @@
 			{% continue %}
 		{% endif %}
 
-		{% set ship_mod_stats = calc_stat(config_ship_main, ship.stats, level_orig, ship.balances, level_mod) %}
-		{% set wings_mod_stats = calc_stats(config_ship_main, ship.wings, level_orig, ship.balances, level_mod) %}
+		{% set ship_mod_stats = calc_stat(config_ship_main, ship.original.stats, level_orig, ship.mod.balances, level_mod) %}
+		{% set wings_mod_stats = calc_stats(config_ship_main, ship.original.wings, level_orig, ship.mod.balances, level_mod) %}
 		{% set option_id = group.id ~ ':' ~ level_mod.id %}
 
-		<!-- {{ ship.names.display }} - {{ level_mod.name }} -->
+		<!-- {{ ship.original.names.display }} - {{ level_mod.name }} -->
 		{{ mod_any_attributes(config_ship_main, ship, ship_mod_stats, option_id) }}
 
-		{% if ship.default_equip is defined %}
-			{{ mod_ship_default_equip(ship, level_orig, level_mod, option_id) }}
+		{% if ship.original.default_equip is defined %}
+			{{ mod_ship_default_equip(ship.original, level_orig, level_mod, option_id) }}
 		{% endif %}
 		
-		{{ mod_ship_equip_levels(ship, ship_mod_stats, option_id) }}
+		{{ mod_ship_equip_levels(ship.original, ship_mod_stats, option_id) }}
 		
-		{% if ship.ids.info3 is defined %}
-			{{ mod_ship_infocard_stats(ship, ship_mod_stats, option_id) }}
+		{% if ship.original.ids.info3 is defined %}
+			{{ mod_ship_infocard_stats(ship.original, ship_mod_stats, option_id) }}
 		{% endif %}
 
-		{% if ship.loadouts is defined %}
-			{{ mod_ship_loadouts(ship, level_orig, level_mod, option_id) }}
+		{% if ship.original.loadouts is defined %}
+			{{ mod_ship_loadouts(ship.original, level_orig, level_mod, option_id) }}
 		{% endif %}
 
-		{% if ship.config.market_bases is defined %}
-			{{ mod_ship_market_bases(ship, ship_mod_stats, option_id) }}
+		{% if ship.original.market_bases is defined %}
+			{{ mod_ship_market_bases(ship.original, ship_mod_stats, option_id) }}
 		{% endif %}
 		
-		{{ mod_ship_wings(ship.wings, wings_mod_stats, option_id) }}
+		{{ mod_ship_wings(ship.original.wings, wings_mod_stats, option_id) }}
 	{% endfor %}
 {% endmacro %}
