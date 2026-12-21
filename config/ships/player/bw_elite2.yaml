@@ -16,6 +16,7 @@ original:
   ids:
     name: 237012
     info: 66515
+    info1: 66516
     info3: 66517
   names:
     display: Sabre
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM, CD/T]
     shield_type_long: elite
+    ship_class_id: 3
   default_equip:
     shield: shield01_mark07_hf
   loadouts:

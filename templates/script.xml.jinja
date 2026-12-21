@@ -2,11 +2,12 @@
 <script>
 {% include 'templates/script/header.xml.jinja' %}
 
-{% include 'templates/mod/ship/infocard/parameters.xml.jinja' %}
-
 {% for ship_category, ship_configs in ITEMS.ships.items() %}
 	{% for ship in ship_configs.values() %}
 		{{ mod_ship(CONFIG.ships[ship_category], ship) }}
 	{% endfor %}
 {% endfor %}
+
+{% include 'templates/mod/ship/infocard/parameters.xml.jinja' %}
+
 </script>

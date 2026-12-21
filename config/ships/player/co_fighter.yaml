@@ -16,6 +16,7 @@ original:
   ids:
     name: 237022
     info: 66548
+    info1: 66549
     info3: 66550
   names:
     display: Legionnaire
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM, CD]
     shield_type_long: fighter
+    ship_class_id: 0
   default_equip:
     shield: shield01_mark03_lf
   loadouts:

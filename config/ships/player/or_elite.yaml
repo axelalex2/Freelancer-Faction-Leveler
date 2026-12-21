@@ -16,6 +16,7 @@ original:
   ids:
     name: 237041
     info: 66581
+    info1: 66582
     info3: 66583
   names:
     display: Anubis
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM, CD/T]
     shield_type_long: elite
+    ship_class_id: 3
   loadouts: []
 #    - name: MSN01a_Order_Heavy_Fighter
 #      shield: npc_shield01_mark02

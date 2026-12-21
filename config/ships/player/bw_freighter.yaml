@@ -16,6 +16,7 @@ original:
   ids:
     name: 237014
     info: 66524
+    info1: 66525
     info3: 66526
   names:
     display: Dromedary
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM]
     shield_type_long: freighter
+    ship_class_id: 2
   default_equip:
     shield: shield01_mark04_fr
   loadouts:

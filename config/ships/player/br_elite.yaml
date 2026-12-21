@@ -16,6 +16,7 @@ original:
   ids:
     name: 237007
     info: 66505
+    info1: 66506
     info3: 66507
   names:
     display: Crusader
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM, CD/T]
     shield_type_long: elite
+    ship_class_id: 1
   default_equip:
     shield: shield01_mark03_hf
   loadouts:

@@ -16,6 +16,7 @@ original:
   ids:
     name: 237019
     info: 66539
+    info1: 66540
     info3: 66541
   names:
     display: Eagle
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM, CD/T]
     shield_type_long: elite
+    ship_class_id: 3
   default_equip:
     shield: shield01_mark07_hf
   loadouts:

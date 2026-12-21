@@ -16,6 +16,7 @@ original:
   ids:
     name: 237008
     info: 66508
+    info1: 66509
     info3: 66510
   names:
     display: Cavalier
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM, CD]
     shield_type_long: fighter
+    ship_class_id: 0
   default_equip:
     shield: shield01_mark03_lf
   loadouts:

@@ -16,6 +16,7 @@ original:
   ids:
     name: 237035
     info: 66573
+    info1: 66574
     info3: 66575
   names:
     display: Rhino
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM]
     shield_type_long: freighter
+    ship_class_id: 2
   default_equip:
     shield: shield01_mark01_fr
   loadouts:
