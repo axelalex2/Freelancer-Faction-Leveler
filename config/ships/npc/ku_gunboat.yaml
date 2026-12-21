@@ -1,37 +1,38 @@
-ids:
-  name: 237030
-  info: 66564
-names:
-  display: Kusari Gunboat
-  nick: ku_gunboat
-config:
+mod:
   group_short: ku
-balances:
-  hit_pts: 1.30
-stats:
-  hit_pts: 9000
-wings:
-  - parameter: group_dmg_obj
-    name: ku_gunboat_dmg_front_cap
+  balances:
+    hit_pts: 1.30
+original:
+  ids:
+    name: 237030
+    info: 66564
+  names:
+    display: Kusari Gunboat
+    nick: ku_gunboat
+  stats:
     hit_pts: 9000
-  - parameter: dmg_obj
-    name: ku_gunboat_dmg_port_eng_cap
-    hit_pts: 9000
-  - parameter: dmg_obj
-    name: ku_gunboat_dmg_port_spike_cap
-    hit_pts: 9000
-  - parameter: dmg_obj
-    name: ku_gunboat_dmg_port_wing_cap
-    hit_pts: 9000
-  - parameter: dmg_obj
-    name: ku_gunboat_dmg_star_eng_cap
-    hit_pts: 9000
-  - parameter: dmg_obj
-    name: ku_gunboat_dmg_star_spike_cap
-    hit_pts: 9000
-  - parameter: dmg_obj
-    name: ku_gunboat_dmg_star_wing_cap
-    hit_pts: 9000
-  - parameter: dmg_obj
-    name: ku_gunboat_dmg_tower_cap
-    hit_pts: 9000
+  wings:
+    - parameter: group_dmg_obj
+      name: ku_gunboat_dmg_front_cap
+      hit_pts: 9000
+    - parameter: dmg_obj
+      name: ku_gunboat_dmg_port_eng_cap
+      hit_pts: 9000
+    - parameter: dmg_obj
+      name: ku_gunboat_dmg_port_spike_cap
+      hit_pts: 9000
+    - parameter: dmg_obj
+      name: ku_gunboat_dmg_port_wing_cap
+      hit_pts: 9000
+    - parameter: dmg_obj
+      name: ku_gunboat_dmg_star_eng_cap
+      hit_pts: 9000
+    - parameter: dmg_obj
+      name: ku_gunboat_dmg_star_spike_cap
+      hit_pts: 9000
+    - parameter: dmg_obj
+      name: ku_gunboat_dmg_star_wing_cap
+      hit_pts: 9000
+    - parameter: dmg_obj
+      name: ku_gunboat_dmg_tower_cap
+      hit_pts: 9000

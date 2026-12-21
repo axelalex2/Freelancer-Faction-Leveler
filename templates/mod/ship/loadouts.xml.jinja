@@ -1,5 +1,5 @@
-{% macro mod_ship_loadouts(ship, level_orig, level_mod, option_id) %}
-    {% for loadout in ship.loadouts %}
+{% macro mod_ship_loadouts(ship_orig, level_orig, level_mod, option_id) %}
+    {% for loadout in ship_orig.loadouts %}
         <data file="DATA\SHIPS\loadouts.ini" method="sectionreplace" options="{{ option_id }}">
             <section>
                 [Loadout]

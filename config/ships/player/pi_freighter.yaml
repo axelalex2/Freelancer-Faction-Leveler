@@ -1,64 +1,64 @@
-ids:
-  name: 237046
-  info: 66591
-  info3: 66593
-names:
-  display: Mule
-  engine: pi_freighter_power01
-  hull: pfr_hull
-  nick: pi_freighter
-  package: pfr_package
-config:
+mod:
   group_short: pi
+  balances:
+    bats: 1.27
+    bots: 1.27
+    cargo: 1.42
+    energy_max: 1.39
+    energy_recovery: 1.39
+    gun_max_classes: 1
+    hit_pts: 1.36
+    price: 1.95
+    rank: 1.70
+    shield_max_class: 1
+    turret_max_classes: 1
+original:
+  ids:
+    name: 237046
+    info: 66591
+    info3: 66593
+  names:
+    display: Mule
+    engine: pi_freighter_power01
+    hull: pfr_hull
+    nick: pi_freighter
+    package: pfr_package
+  attributes:
+    add_equip: [M, CM]
+    shield_type_long: freighter
+  default_equip:
+    shield: shield01_mark02_fr
+  loadouts:
+    - name: fc_lr_pi_freighter_loadout01
+      shield: npc_shield02_mark02
+    - name: fc_lr_pi_freighter_loadout02
+      shield: npc_shield02_mark05
+    - name: fc_lr_pi_freighter_loadout03
+      shield: npc_shield02_mark06
   market_bases: [Li02_06_base]
-attributes:
-  add_equip: [M, CM]
-  shield_type_long: freighter
-  shield_type_short: fr
-balances:
-  bats: 1.27
-  bots: 1.27
-  cargo: 1.42
-  energy_max: 1.39
-  energy_recovery: 1.39
-  gun_max_classes: 1
-  hit_pts: 1.36
-  price: 1.95
-  rank: 1.70
-  shield_max_class: 1
-  turret_max_classes: 1
-default_equip:
-  shield: shield01_mark02_fr
-loadouts:
-  - name: fc_lr_pi_freighter_loadout01
-    shield: npc_shield02_mark02
-  - name: fc_lr_pi_freighter_loadout02
-    shield: npc_shield02_mark05
-  - name: fc_lr_pi_freighter_loadout03
-    shield: npc_shield02_mark06
-stats:
-  bats: 15
-  bots: 15
-  cargo: 90
-  drag_pitch: 60000
-  drag_roll: 60000
-  drag_yaw: 60000
-  energy_max: 1800
-  energy_recovery: 183
-  gun_max_classes: [4, 4, 3, 3]
-  hit_pts: 2200
-  inertia_pitch: 16800
-  inertia_roll: 16800
-  inertia_yaw: 16800
-  mass: 300
-  nudge_force: 30000
-  price: 18400
-  rank: 4
-  shield_max_class: 4
-  steering_pitch: 54000
-  steering_roll: 54000
-  steering_yaw: 104000
-  strafe_force: 20000
-  strafe_power_usage: 2
-  turret_max_classes: [3, 4, 4, 3]
-wings: []
+  stats:
+    bats: 15
+    bots: 15
+    cargo: 90
+    drag_pitch: 60000
+    drag_roll: 60000
+    drag_yaw: 60000
+    energy_max: 1800
+    energy_recovery: 183
+    gun_max_classes: [4, 4, 3, 3]
+    hit_pts: 2200
+    inertia_pitch: 16800
+    inertia_roll: 16800
+    inertia_yaw: 16800
+    mass: 300
+    nudge_force: 30000
+    price: 18400
+    rank: 4
+    shield_max_class: 4
+    steering_pitch: 54000
+    steering_roll: 54000
+    steering_yaw: 104000
+    strafe_force: 20000
+    strafe_power_usage: 2
+    turret_max_classes: [3, 4, 4, 3]
+  wings: []

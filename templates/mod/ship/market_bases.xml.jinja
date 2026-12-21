@@ -1,16 +1,16 @@
-{% macro mod_ship_market_bases(ship, ship_mod_stats, option_id) %}
-    {% if ship.config.market_bases != [] %}
+{% macro mod_ship_market_bases(ship_orig, ship_mod_stats, option_id) %}
+    {% if ship_orig.market_bases != [] %}
         <data file="DATA\EQUIPMENT\market_ships.ini" method="sectionreplace" options="{{ option_id }}">
-            {% for base in ship.config.market_bases %}
+            {% for base in ship_orig.market_bases %}
             <section>
                 [BaseGood]
                 base = {{ base }}
             </section>
             <dest>
-                marketgood = {{ ship.names.package }}, {{ ship.stats.rank }}, -1, 1, 1, 0, 1, 1
+                marketgood = {{ ship_orig.names.package }}, {{ ship_orig.stats.rank }}, -1, 1, 1, 0, 1, 1
             </dest>
             <source>
-                marketgood = {{ ship.names.package }}, {{ ship_mod_stats.rank }}, -1, 1, 1, 0, 1, 1
+                marketgood = {{ ship_orig.names.package }}, {{ ship_mod_stats.rank }}, -1, 1, 1, 0, 1, 1
             </source>
             {% endfor %}
         </data>

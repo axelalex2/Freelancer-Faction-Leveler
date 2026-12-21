@@ -1,81 +1,81 @@
-ids:
-  name: 237018
-  info: 66536
-  info3: 66538
-names:
-  display: Falcon
-  engine: ge_fighter5_power01
-  hull: gf5_hull
-  nick: ge_fighter5
-  package: gf5_package
-config:
+mod:
   group_short: cv2
+  balances:
+    bats: 1.29
+    bots: 1.29
+    cargo: 1.19
+    energy_max: 1.34
+    energy_recovery: 1.34
+    gun_max_classes: 1
+    hit_pts: 1.34
+    price: 1.82
+    rank: 1.53
+    shield_max_class: 1
+    turret_max_classes: 1
+original:
+  ids:
+    name: 237018
+    info: 66536
+    info3: 66538
+  names:
+    display: Falcon
+    engine: ge_fighter5_power01
+    hull: gf5_hull
+    nick: ge_fighter5
+    package: gf5_package
+  attributes:
+    add_equip: [M, CM, CD/T]
+    shield_type_long: elite
+  default_equip:
+    shield: shield01_mark06_hf
+  loadouts:
+    - name: co_ge_fighter5_loadout01
+      shield: npc_shield01_mark05
+    - name: gd_gm_ge_fighter5_loadout01
+      shield: npc_shield01_mark07
+    - name: gd_im_ge_fighter5_loadout01
+      shield: npc_shield03_mark07
+    - name: gd_z_ge_fighter5_loadout01
+      shield: npc_shield02_mark07
+    - name: fc_lwb_ge_fighter5_loadout01
+      shield: npc_shield01_mark07
+    - name: fc_gc_ge_fighter5_loadout01
+      shield: npc_shield01_mark06
+    - name: fc_u_ge_fighter5_loadout01
+      shield: npc_shield01_mark06
   market_bases: [Bw06_01_base, Rh01_01_base, Rh02_01_base, Rh03_01_base, Rh03_02_base]
-attributes:
-  add_equip: [M, CM, CD/T]
-  shield_type_long: elite
-  shield_type_short: hf
-balances:
-  bats: 1.29
-  bots: 1.29
-  cargo: 1.19
-  energy_max: 1.34
-  energy_recovery: 1.34
-  gun_max_classes: 1
-  hit_pts: 1.34
-  price: 1.82
-  rank: 1.53
-  shield_max_class: 1
-  turret_max_classes: 1
-default_equip:
-  shield: shield01_mark06_hf
-loadouts:
-  - name: co_ge_fighter5_loadout01
-    shield: npc_shield01_mark05
-  - name: gd_gm_ge_fighter5_loadout01
-    shield: npc_shield01_mark07
-  - name: gd_im_ge_fighter5_loadout01
-    shield: npc_shield03_mark07
-  - name: gd_z_ge_fighter5_loadout01
-    shield: npc_shield02_mark07
-  - name: fc_lwb_ge_fighter5_loadout01
-    shield: npc_shield01_mark07
-  - name: fc_gc_ge_fighter5_loadout01
-    shield: npc_shield01_mark06
-  - name: fc_u_ge_fighter5_loadout01
-    shield: npc_shield01_mark06
-stats:
-  bats: 43
-  bots: 43
-  cargo: 60
-  drag_pitch: 41000
-  drag_roll: 41000
-  drag_yaw: 35000
-  energy_max: 6400
-  energy_recovery: 645
-  gun_max_classes: [8, 8, 7, 7, 8]
-  hit_pts: 6200
-  inertia_pitch: 8400
-  inertia_roll: 8400
-  inertia_yaw: 1000
-  mass: 150
-  nudge_force: 30000
-  price: 227000
-  rank: 24
-  shield_max_class: 8
-  steering_pitch: 55000
-  steering_roll: 55000
-  steering_yaw: 48000
-  strafe_force: 20000
-  strafe_power_usage: 2
-  turret_max_classes: [8]
-wings:
-  - parameter: dmg_obj
-    name: cv_fighter4_port_wing_cap
-    hit_pts: 1033
-  - parameter: dmg_obj
-    name: cv_fighter4_star_wing_cap
-    hit_pts: 1033
-  - parameter: dmg_obj
-    name: cv_fighter5_top_wing_cap
-    hit_pts: 1963
+  stats:
+    bats: 43
+    bots: 43
+    cargo: 60
+    drag_pitch: 41000
+    drag_roll: 41000
+    drag_yaw: 35000
+    energy_max: 6400
+    energy_recovery: 645
+    gun_max_classes: [8, 8, 7, 7, 8]
+    hit_pts: 6200
+    inertia_pitch: 8400
+    inertia_roll: 8400
+    inertia_yaw: 1000
+    mass: 150
+    nudge_force: 30000
+    price: 227000
+    rank: 24
+    shield_max_class: 8
+    steering_pitch: 55000
+    steering_roll: 55000
+    steering_yaw: 48000
+    strafe_force: 20000
+    strafe_power_usage: 2
+    turret_max_classes: [8]
+  wings:
+    - parameter: dmg_obj
+      name: cv_fighter4_port_wing_cap
+      hit_pts: 1033
+    - parameter: dmg_obj
+      name: cv_fighter4_star_wing_cap
+      hit_pts: 1033
+    - parameter: dmg_obj
+      name: cv_fighter5_top_wing_cap
+      hit_pts: 1963

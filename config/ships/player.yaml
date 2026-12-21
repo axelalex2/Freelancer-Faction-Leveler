@@ -2,20 +2,17 @@ attributes:
   - file: DATA\EQUIPMENT\goods.ini
     section: Good
     with: nickname = <hull>
-    match: simple
     stats:
       - price = <price>
   - file: DATA\EQUIPMENT\misc_equip.ini
     section: Power
     with: nickname = <engine>
-    match: simple
     stats:
       - capacity = <energy_max>
       - charge_rate = <energy_recovery>
   - file: DATA\SHIPS\shiparch.ini
     section: Ship
     with: nickname = <nick>
-    match: simple
     stats:
       - hit_pts = <hit_pts>
       - hold_size = <cargo>

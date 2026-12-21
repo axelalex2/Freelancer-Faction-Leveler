@@ -1,92 +1,92 @@
-ids:
-  name: 237017
-  info: 66533
-  info3: 66535
-names:
-  display: Hawk
-  engine: ge_fighter4_power01
-  hull: gf4_hull
-  nick: ge_fighter4
-  package: gf4_package
-config:
+mod:
   group_short: cv2
+  balances:
+    bats: 1.30
+    bots: 1.30
+    cargo: 1.22
+    energy_max: 1.35
+    energy_recovery: 1.35
+    gun_max_classes: 1
+    hit_pts: 1.35
+    price: 1.90
+    rank: 1.80
+    shield_max_class: 1
+    turret_max_classes: 0
+original:
+  ids:
+    name: 237017
+    info: 66533
+    info3: 66535
+  names:
+    display: Hawk
+    engine: ge_fighter4_power01
+    hull: gf4_hull
+    nick: ge_fighter4
+    package: gf4_package
+  attributes:
+    add_equip: [M, CM, CD]
+    shield_type_long: fighter
+  default_equip:
+    shield: shield01_mark04_lf
+  loadouts:
+    - name: co_ge_fighter4_loadout01
+      shield: npc_shield01_mark04
+    - name: gd_gm_ge_fighter4_loadout01
+      shield: npc_shield01_mark06
+    - name: gd_im_ge_fighter4_loadout01
+      shield: npc_shield03_mark06
+    - name: fc_x_ge_fighter4_loadout01
+      shield: npc_shield02_mark06
+    - name: fc_g_ge_fighter4_loadout01
+      shield: npc_shield01_mark06
+    - name: gd_z_ge_fighter4_loadout01
+      shield: npc_shield02_mark06
+    - name: fc_u_ge_fighter4_loadout01
+      shield: npc_shield01_mark06
+    - name: fc_gc_ge_fighter4_loadout01
+      shield: npc_shield01_mark06
+    - name: fc_lwb_ge_fighter4_loadout01
+      shield: npc_shield01_mark06
+    - name: fc_fa_ge_fighter4_loadout01
+      shield: npc_shield01_mark05
+#    - name: MSN07_Tobias
+#      shield: shield01_mark04_hf
+#    - name: MSN07_Tobias_Escort
+#      shield: npc_shield01_mark04
+#    - name: MSN06_GMG
+#      shield: npc_shield01_mark03
+#    - name: MSN06_Quintaine_Escort
+#      shield: npc_shield01_mark03
   market_bases: [Ku03_01_base, Ku04_01_base, Ku06_01_base]
-attributes:
-  add_equip: [M, CM, CD]
-  shield_type_long: fighter
-  shield_type_short: lf
-balances:
-  bats: 1.30
-  bots: 1.30
-  cargo: 1.22
-  energy_max: 1.35
-  energy_recovery: 1.35
-  gun_max_classes: 1
-  hit_pts: 1.35
-  price: 1.90
-  rank: 1.80
-  shield_max_class: 1
-  turret_max_classes: 0
-default_equip:
-  shield: shield01_mark04_lf
-loadouts:
-  - name: co_ge_fighter4_loadout01
-    shield: npc_shield01_mark04
-  - name: gd_gm_ge_fighter4_loadout01
-    shield: npc_shield01_mark06
-  - name: gd_im_ge_fighter4_loadout01
-    shield: npc_shield03_mark06
-  - name: fc_x_ge_fighter4_loadout01
-    shield: npc_shield02_mark06
-  - name: fc_g_ge_fighter4_loadout01
-    shield: npc_shield01_mark06
-  - name: gd_z_ge_fighter4_loadout01
-    shield: npc_shield02_mark06
-  - name: fc_u_ge_fighter4_loadout01
-    shield: npc_shield01_mark06
-  - name: fc_gc_ge_fighter4_loadout01
-    shield: npc_shield01_mark06
-  - name: fc_lwb_ge_fighter4_loadout01
-    shield: npc_shield01_mark06
-  - name: fc_fa_ge_fighter4_loadout01
-    shield: npc_shield01_mark05
-#  - name: MSN07_Tobias
-#    shield: shield01_mark04_hf
-#  - name: MSN07_Tobias_Escort
-#    shield: npc_shield01_mark04
-#  - name: MSN06_GMG
-#    shield: npc_shield01_mark03
-#  - name: MSN06_Quintaine_Escort
-#    shield: npc_shield01_mark03
-stats:
-  bats: 26
-  bots: 26
-  cargo: 45
-  drag_pitch: 15000
-  drag_roll: 15000
-  drag_yaw: 35000
-  energy_max: 3400
-  energy_recovery: 345
-  gun_max_classes: [6, 6, 5, 5]
-  hit_pts: 3300
-  inertia_pitch: 2800
-  inertia_roll: 2800
-  inertia_yaw: 1000
-  mass: 100
-  nudge_force: 30000
-  price: 63200
-  rank: 13
-  shield_max_class: 6
-  steering_pitch: 18000
-  steering_roll: 18000
-  steering_yaw: 58000
-  strafe_force: 20000
-  strafe_power_usage: 2
-  turret_max_classes: []
-wings:
-  - parameter: dmg_obj
-    name: cv_fighter4_port_wing_cap
-    hit_pts: 550
-  - parameter: dmg_obj
-    name: cv_fighter4_star_wing_cap
-    hit_pts: 550
+  stats:
+    bats: 26
+    bots: 26
+    cargo: 45
+    drag_pitch: 15000
+    drag_roll: 15000
+    drag_yaw: 35000
+    energy_max: 3400
+    energy_recovery: 345
+    gun_max_classes: [6, 6, 5, 5]
+    hit_pts: 3300
+    inertia_pitch: 2800
+    inertia_roll: 2800
+    inertia_yaw: 1000
+    mass: 100
+    nudge_force: 30000
+    price: 63200
+    rank: 13
+    shield_max_class: 6
+    steering_pitch: 18000
+    steering_roll: 18000
+    steering_yaw: 58000
+    strafe_force: 20000
+    strafe_power_usage: 2
+    turret_max_classes: []
+  wings:
+    - parameter: dmg_obj
+      name: cv_fighter4_port_wing_cap
+      hit_pts: 550
+    - parameter: dmg_obj
+      name: cv_fighter4_star_wing_cap
+      hit_pts: 550

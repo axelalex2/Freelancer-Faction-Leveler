@@ -1,13 +1,14 @@
-ids:
-  name: 237039
-  info: 66579
-names:
-  display: Nomad Fighter
-  nick: no_fighter
-config:
+mod:
   group_short: no
-balances:
-  hit_pts: 1.40
-stats:
-  hit_pts: 4000
-wings: []
+  balances:
+    hit_pts: 1.40
+original:
+  ids:
+    name: 237039
+    info: 66579
+  names:
+    display: Nomad Fighter
+    nick: no_fighter
+  stats:
+    hit_pts: 4000
+  wings: []
