@@ -20,7 +20,7 @@
 		{% set option_id = group.id ~ ':' ~ level_mod.id %}
 
 		<!-- {{ ship.original.names.display }} - {{ level_mod.name }} -->
-		{{ mod_any_attributes(config_ship_main, ship, ship_mod_stats, option_id) }}
+		{{ mod_any_attributes(config_ship_main, ship.original, ship_mod_stats, option_id) }}
 
 		{% if ship.original.default_equip is defined %}
 			{{ mod_ship_default_equip(ship.original, level_orig, level_mod, option_id) }}

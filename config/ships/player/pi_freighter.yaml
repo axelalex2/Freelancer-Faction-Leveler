@@ -26,7 +26,6 @@ original:
   attributes:
     add_equip: [M, CM]
     shield_type_long: freighter
-    shield_type_short: fr
   default_equip:
     shield: shield01_mark02_fr
   loadouts:

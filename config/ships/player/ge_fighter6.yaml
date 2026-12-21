@@ -26,7 +26,6 @@ original:
   attributes:
     add_equip: [M, CM, CD/T]
     shield_type_long: elite
-    shield_type_short: hf
   default_equip:
     shield: shield01_mark07_hf
   loadouts:

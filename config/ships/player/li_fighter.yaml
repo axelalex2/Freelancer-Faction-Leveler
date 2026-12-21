@@ -26,7 +26,6 @@ original:
   attributes:
     add_equip: [M, CM, CD]
     shield_type_long: fighter
-    shield_type_short: lf
   default_equip:
     shield: shield01_mark01_lf
   loadouts:

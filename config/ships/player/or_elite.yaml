@@ -26,7 +26,6 @@ original:
   attributes:
     add_equip: [M, CM, CD/T]
     shield_type_long: elite
-    shield_type_short: hf
   loadouts: []
 #    - name: MSN01a_Order_Heavy_Fighter
 #      shield: npc_shield01_mark02
