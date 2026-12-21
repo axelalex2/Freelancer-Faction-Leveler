@@ -16,6 +16,7 @@ original:
   ids:
     name: 237016
     info: 66530
+    info1: 66531
     info3: 66532
   names:
     display: Startracker
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM, CD]
     shield_type_long: fighter
+    ship_class_id: 0
   default_equip:
     shield: shield01_mark02_lf
   loadouts:

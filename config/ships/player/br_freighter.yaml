@@ -16,6 +16,7 @@ original:
   ids:
     name: 237009
     info: 66511
+    info1: 66512
     info3: 66513
   names:
     display: Clydesdale
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM]
     shield_type_long: freighter
+    ship_class_id: 2
   default_equip:
     shield: shield01_mark03_fr
   loadouts:

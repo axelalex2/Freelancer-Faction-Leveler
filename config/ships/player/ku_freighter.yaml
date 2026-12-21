@@ -16,6 +16,7 @@ original:
   ids:
     name: 237029
     info: 66561
+    info1: 66562
     info3: 66563
   names:
     display: Drone
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM]
     shield_type_long: freighter
+    ship_class_id: 2
   default_equip:
     shield: shield01_mark04_fr
   loadouts:

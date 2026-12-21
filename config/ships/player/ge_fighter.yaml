@@ -16,7 +16,8 @@ original:
   ids:
     name: 237015
     info: 66527
-    info: 66529
+    info1: 66528
+    info3: 66529
   names:
     display: Starflier
     engine: ge_fighter_power01
@@ -26,6 +27,7 @@ original:
   attributes:
     add_equip: [M, CM]
     shield_type_long: fighter
+    ship_class_id: 0
   default_equip:
     shield: shield01_mark01_lf
   loadouts:
