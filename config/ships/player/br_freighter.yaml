@@ -23,7 +23,7 @@ original:
     engine: br_freighter_power01
     hull: bfr_hull
     nick: br_freighter
-    package: bf_package
+    package: bfr_package
   attributes:
     add_equip: [M, CM]
     shield_type_long: freighter
